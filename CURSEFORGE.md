@@ -66,6 +66,8 @@ Three guide books are waiting by the forge. They explain the basics with a smile
 
 🧩 **Addons welcome!** Smithy is open source under the LGPL-3.0: make addons, resource packs and modpacks freely, no need to ask.
 
+💻 **Source code:** [https://github.com/lapouismaximus/Smithy-GitHub](https://github.com/lapouismaximus/Smithy-GitHub) · 🐞 **Bugs and ideas:** [Issues](https://github.com/lapouismaximus/Smithy-GitHub/issues)
+
 ## 🙏 Credits
 
 Smithy stands on the shoulders of these mods. Huge thanks to their authors:

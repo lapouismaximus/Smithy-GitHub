@@ -84,6 +84,8 @@ Inspired by [Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/ti
 
 Made by **lapouismaximus**. Copyright (c) 2026 lapouismaximus. Smithy is free software under the [GNU LGPL v3](LICENSE) (`LGPL-3.0-only`), code and assets alike; the LGPL builds on the [GNU GPL v3](COPYING).
 
+Source code: <https://github.com/lapouismaximus/Smithy-GitHub>. Bugs and ideas: <https://github.com/lapouismaximus/Smithy-GitHub/issues>.
+
 **Addons are welcome.** An addon that depends on Smithy and uses its classes, tags, recipes or data can be released under any license you like, open or closed, and you do not need to ask. If you change Smithy itself and share the result, that changed version has to stay under the LGPL with its source available. Credit is appreciated.
 
 ---

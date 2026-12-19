@@ -1,12 +1,14 @@
 modLoader = "javafml"
 loaderVersion = "[1,)"
 license = "LGPL-3.0-only"
+issueTrackerURL = "https://github.com/lapouismaximus/Smithy-GitHub/issues"
 
 [[mods]]
 modId = "immersivesmithing"
 version = "0.1.0"
 displayName = "Smithy"
 authors = "lapouismaximus"
+displayURL = "https://github.com/lapouismaximus/Smithy-GitHub"
 credits = "Built on Diegesis by Pocky, GeckoLib by Gecko, Eliot, AzureDoom, DerToaster, Tslat and Witixin, and Patchouli by Vazkii. Inspired by Tinkers' Construct (SlimeKnights) and Ars Nouveau (Bailey). Thank you!"
 logoFile = "smithy_logo.png"
 logoBlur = false
