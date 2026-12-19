@@ -1,0 +1,28 @@
+{
+    "parent":  "immersivesmithing:adamantium/alloy",
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:soul_sand"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.adamantium.soul_cast.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.adamantium.soul_cast.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "cast_adamantium"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  150
+                }
+}

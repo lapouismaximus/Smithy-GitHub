@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "immersivesmithing:item/iron_shovel_head_rough" },
+  "overrides": [
+    { "predicate": { "immersivesmithing:altered": 1 }, "model": "immersivesmithing:item/iron_shovel_head_rough_altered" }
+  ]
+}

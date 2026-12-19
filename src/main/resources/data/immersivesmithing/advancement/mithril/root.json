@@ -1,0 +1,29 @@
+{
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:mithril_guide"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.mithril.root.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.mithril.root.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  false,
+                    "announce_to_chat":  false,
+                    "background":  "minecraft:textures/block/deepslate_tiles.png"
+                },
+    "criteria":  {
+                     "has_0":  {
+                                   "trigger":  "minecraft:inventory_changed",
+                                   "conditions":  {
+                                                      "items":  [
+                                                                    {
+                                                                        "items":  "immersivesmithing:mithril_guide"
+                                                                    }
+                                                                ]
+                                                  }
+                               }
+                 }
+}

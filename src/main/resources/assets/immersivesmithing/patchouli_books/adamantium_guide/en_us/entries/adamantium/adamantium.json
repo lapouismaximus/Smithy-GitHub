@@ -1,0 +1,20 @@
+{
+    "name":  "Adamantium",
+    "icon":  "immersivesmithing:adamantium_ingot",
+    "category":  "immersivesmithing:adamantium",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "If you are holding this book, you already have an adamantium ingot. That means iron, mithril, the Nether and a diamond in the mortar are behind you. Hats off.$(br2)Adamantium is forged, annealed and quenched just like mithril. This book is about how it differs."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "What\u0027s new:$(br)adamantium needs the strongest heat, so don\u0027t even try without blaze coal;$(br)it is cast and annealed only in soul sand;$(br)adamantium gear is tougher than netherite and doesn\u0027t burn in lava;$(br)its native liquids are Fire Brew and Ink."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Don\u0027t throw away the iron and mithril books: everything in them holds true here. Liquids, sets and pairs are described in detail in the mithril book; here is only what adamantium changes.$(br2)This is the last book. There is no metal beyond, only mastery."
+                  }
+              ]
+}

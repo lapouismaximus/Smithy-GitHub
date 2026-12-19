@@ -1,0 +1,26 @@
+{
+    "name":  "Adamantium Heat",
+    "icon":  "immersivesmithing:adamantium_blank",
+    "category":  "immersivesmithing:adamantium",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Adamantium is hotter than mithril in everything. The scale stretches for it by itself: adamantium reddens and yellows at its own, much stronger heat.$(br2)The colours look the same; you just need more fire."
+                  },
+                  {
+                      "type":  "immersivesmithing:heat_demo",
+                      "item":  "immersivesmithing:adamantium_blank",
+                      "windows":  "true",
+                      "text":  "$(2)Forging$(), $(6)annealing$() and $(9)quenching$() of adamantium."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(2)Forging$() starts at red heat. A coal forge with bellows reaches just the edge of the window: you can forge, but hold your breath. The comfy window is orange, and the forge gets there only on blaze coal.$(br2)Good news: adamantium never burns in the forge. Bad news: you need a lot of blaze coal."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(6)Annealing$() and $(9)quenching$() happen at red heat: annealing a little higher, quenching a little lower. The windows are as narrow as iron\u0027s.$(br2)A coal forge can\u0027t reach annealing heat; you need blaze coal. Quenching works on coal with bellows. Annealing in soul sand is in chapter 3."
+                  }
+              ]
+}

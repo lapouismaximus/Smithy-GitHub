@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": [ { "item": "minecraft:book" }, { "item": "immersivesmithing:mithril_ingot" } ], "result": { "id": "immersivesmithing:mithril_guide", "count": 1 } }

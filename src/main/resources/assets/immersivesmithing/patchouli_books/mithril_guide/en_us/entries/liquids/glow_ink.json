@@ -1,0 +1,29 @@
+{
+    "name":  "Opalescent Ink",
+    "icon":  "minecraft:glow_ink_sac",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  9,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:glow_ink_sac",
+                      "text":  "$(l)Opalescent Ink$() is a glow ink sac in a tub of water. A catalyst: no armor set of its own.$(br2)$(l)Resonance$(): string padding."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sword$(): a hit makes the target glow for 5 s.$(br)$(l)Pickaxe$(): mined ore lights up the same ore within 16 blocks, visible through stone.$(br)$(l)Shovel$(): a dirt path you make glows and shimmers.$(br)$(l)Hoe$(): harvested crops light up the same ripe crops within 16 blocks."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Axe$(): a hit makes the target glow for 5 s.$(br2)$(l)Glowing vein$(): chop one log and the whole tree falls with its leaves, up to 32 logs, up to 58 with a Grandmaster temper. Each log costs a point of durability. Sneak to chop just one."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Star wood$(): logs drop double 10% of the time, and give experience at night.$(br2)A lumberjack with this axe does the work of a whole crew. Just remember to plant new trees."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Resonance with a phantom membrane$(): glow lasts twice as long and reaches twice as far; the axe doubles logs and night experience twice as often.$(br2)$(l)Pairs$():$(br)+ Ink - Penumbra.$(br)+ Sea Brine - Deep lantern.$(br)+ Hoarfrost - Aurora."
+                  }
+              ]
+}

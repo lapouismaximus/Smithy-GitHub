@@ -1,0 +1,25 @@
+{
+    "type": "immersivesmithing:anvil_forging",
+    "ingredient": { "item": "immersivesmithing:iron_blank" },
+    "pattern": [
+        [
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "     ##         ",
+            "    ####        ",
+            "    #####       ",
+            "      #####     ",
+            "       #####    ",
+            "        ###     ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
+        ]
+    ],
+    "result": { "id": "immersivesmithing:iron_hoe_head_rough" }
+}

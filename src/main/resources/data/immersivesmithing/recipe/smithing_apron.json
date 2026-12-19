@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "S S",
+    "LIL",
+    "LLL"
+  ],
+  "key": {
+    "S": { "item": "minecraft:string" },
+    "L": { "item": "minecraft:leather" }, "I": { "tag": "c:ingots/iron" }
+  },
+  "result": { "id": "immersivesmithing:smithing_apron", "count": 1 }
+}

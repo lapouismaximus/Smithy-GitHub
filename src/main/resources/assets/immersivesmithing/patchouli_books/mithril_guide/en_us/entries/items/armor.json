@@ -1,0 +1,21 @@
+{
+    "name":  "Mithril Armor",
+    "icon":  "immersivesmithing:mithril_light_chestplate",
+    "category":  "immersivesmithing:items",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mithril armor is made just like iron: padding, plates, assembly. Plates are forged from a large mithril blank, welded with borax and amethyst, and worked.$(br2)Everything as with iron, only the metal is nobler."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "How mithril armor beats iron:$(br)it takes hits better and softens heavy blows;$(br)it lasts noticeably longer;$(br)it enchants much better;$(br)medium and heavy slow your step half as much as iron. Light metal, light step."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:mithril_chainmail_sheet",
+                      "text":  "$(l)Mithril chainmail$() is forged from a mithril blank. It is sewn into padding, and armor with it lasts longer. Which liquid it gets along with is told in the chapter on sets."
+                  }
+              ]
+}

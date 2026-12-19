@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "immersivesmithing:item/adamantium_pickaxe_head" },
+  "overrides": [
+    { "predicate": { "immersivesmithing:altered": 1 }, "model": "immersivesmithing:item/adamantium_pickaxe_head_altered" }
+  ]
+}

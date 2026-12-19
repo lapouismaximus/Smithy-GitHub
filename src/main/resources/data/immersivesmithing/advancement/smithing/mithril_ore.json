@@ -1,0 +1,53 @@
+{
+    "parent":  "immersivesmithing:smithing/cast",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:mithril_ore"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.smithing.mithril_ore.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.smithing.mithril_ore.description"
+                                    },
+                    "frame":  "goal",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "has_0":  {
+                                   "trigger":  "minecraft:inventory_changed",
+                                   "conditions":  {
+                                                      "items":  [
+                                                                    {
+                                                                        "items":  "immersivesmithing:raw_mithril"
+                                                                    }
+                                                                ]
+                                                  }
+                               },
+                     "has_1":  {
+                                   "trigger":  "minecraft:inventory_changed",
+                                   "conditions":  {
+                                                      "items":  [
+                                                                    {
+                                                                        "items":  "immersivesmithing:mithril_ore"
+                                                                    }
+                                                                ]
+                                                  }
+                               },
+                     "has_2":  {
+                                   "trigger":  "minecraft:inventory_changed",
+                                   "conditions":  {
+                                                      "items":  [
+                                                                    {
+                                                                        "items":  "immersivesmithing:deepslate_mithril_ore"
+                                                                    }
+                                                                ]
+                                                  }
+                               }
+                 },
+    "rewards":  {
+                    "experience":  50
+                },
+    "requirements": [["has_0", "has_1", "has_2"]]
+}

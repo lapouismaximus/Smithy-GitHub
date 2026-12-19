@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": { "tag": "c:stripped_logs" },
+  "result": { "id": "immersivesmithing:blank_form", "count": 1 }
+}

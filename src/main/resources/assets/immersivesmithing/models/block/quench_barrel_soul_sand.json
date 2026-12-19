@@ -1,0 +1,68 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/barrel_side",
+    "side": "minecraft:block/barrel_side",
+    "bottom": "minecraft:block/barrel_bottom",
+    "sand": "minecraft:block/soul_sand"
+  },
+  "elements": [
+    {
+      "__comment": "дно",
+      "from": [0, 0, 0], "to": [16, 1, 16],
+      "faces": {
+        "down":  { "texture": "#bottom", "cullface": "down" },
+        "up":    { "texture": "#bottom" },
+        "north": { "texture": "#side", "uv": [0, 15, 16, 16], "cullface": "north" },
+        "south": { "texture": "#side", "uv": [0, 15, 16, 16], "cullface": "south" },
+        "west":  { "texture": "#side", "uv": [0, 15, 16, 16], "cullface": "west" },
+        "east":  { "texture": "#side", "uv": [0, 15, 16, 16], "cullface": "east" }
+      }
+    },
+    {
+      "__comment": "стенка north",
+      "from": [0, 1, 0], "to": [16, 16, 1],
+      "faces": {
+        "north": { "texture": "#side", "uv": [0, 0, 16, 15], "cullface": "north" },
+        "south": { "texture": "#side", "uv": [0, 0, 16, 15] },
+        "up":    { "texture": "#side", "uv": [0, 0, 16, 1], "cullface": "up" },
+        "west":  { "texture": "#side", "uv": [15, 0, 16, 15], "cullface": "west" },
+        "east":  { "texture": "#side", "uv": [0, 0, 1, 15], "cullface": "east" }
+      }
+    },
+    {
+      "__comment": "стенка south",
+      "from": [0, 1, 15], "to": [16, 16, 16],
+      "faces": {
+        "south": { "texture": "#side", "uv": [0, 0, 16, 15], "cullface": "south" },
+        "north": { "texture": "#side", "uv": [0, 0, 16, 15] },
+        "up":    { "texture": "#side", "uv": [0, 0, 16, 1], "cullface": "up" },
+        "west":  { "texture": "#side", "uv": [0, 0, 1, 15], "cullface": "west" },
+        "east":  { "texture": "#side", "uv": [15, 0, 16, 15], "cullface": "east" }
+      }
+    },
+    {
+      "__comment": "стенка west",
+      "from": [0, 1, 1], "to": [1, 16, 15],
+      "faces": {
+        "west": { "texture": "#side", "uv": [1, 0, 15, 15], "cullface": "west" },
+        "east": { "texture": "#side", "uv": [1, 0, 15, 15] },
+        "up":   { "texture": "#side", "uv": [1, 0, 15, 1], "rotation": 90, "cullface": "up" }
+      }
+    },
+    {
+      "__comment": "стенка east",
+      "from": [15, 1, 1], "to": [16, 16, 15],
+      "faces": {
+        "east": { "texture": "#side", "uv": [1, 0, 15, 15], "cullface": "east" },
+        "west": { "texture": "#side", "uv": [1, 0, 15, 15] },
+        "up":   { "texture": "#side", "uv": [1, 0, 15, 1], "rotation": 90, "cullface": "up" }
+      }
+    },
+    {
+      "__comment": "песок",
+      "from": [1, 1, 1], "to": [15, 13, 15],
+      "faces": { "up": { "texture": "#sand", "uv": [1, 1, 15, 15] } }
+    }
+  ]
+}

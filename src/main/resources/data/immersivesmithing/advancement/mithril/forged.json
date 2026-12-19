@@ -1,0 +1,28 @@
+{
+    "parent":  "immersivesmithing:mithril/white_heat",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:mithril_pickaxe_head_rough"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.mithril.forged.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.mithril.forged.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "forged_mithril"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  50
+                }
+}

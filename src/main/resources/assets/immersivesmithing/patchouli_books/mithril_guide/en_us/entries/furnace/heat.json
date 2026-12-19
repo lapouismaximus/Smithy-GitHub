@@ -1,0 +1,20 @@
+{
+    "name":  "Furnace Heat",
+    "icon":  "immersivesmithing:blaze_coal",
+    "category":  "immersivesmithing:furnace",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The furnace\u0027s heat depends on the fuel and the bellows:$(br2)$(l)coal$(): less than iron needs;$(br)$(l)coal and bellows$(): enough for iron and mithril;$(br)$(l)blaze coal$(): mithril melts even without bellows;$(br)$(l)blaze coal and bellows$(): enough even for adamantium."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The white mark on the crucible scale shows how far the furnace will reach right now.$(br2)A clay crucible can\u0027t stand mithril heat. Pump the furnace to its limit and it cracks with everything inside. Keep the heat lower for iron, and take a quartz crucible for mithril."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Blaze coal$() is baked in a crucible: two coal dust and two blaze powder make two pieces. Plain coal is enough, even on the forge, and under bellows it bakes several times faster.$(br2)Blaze coal fuels both the forge and the furnace. It burns hotter than anything you\u0027ve tried, hot sauce included."
+                  }
+              ]
+}

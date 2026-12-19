@@ -1,0 +1,33 @@
+{
+    "parent":  "immersivesmithing:smithing/forged",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:quench_barrel",
+                                 "components":  {
+                                                    "minecraft:block_state":  {
+                                                                                  "sand":  "true"
+                                                                              }
+                                                }
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.smithing.annealed.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.smithing.annealed.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "annealed"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  20
+                }
+}

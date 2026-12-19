@@ -1,0 +1,51 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "LGPL-3.0-only"
+
+[[mods]]
+modId = "immersivesmithing"
+version = "0.1.0"
+displayName = "Smithy"
+authors = "lapouismaximus"
+credits = "Built on Diegesis by Pocky, GeckoLib by Gecko, Eliot, AzureDoom, DerToaster, Tslat and Witixin, and Patchouli by Vazkii. Inspired by Tinkers' Construct (SlimeKnights) and Ars Nouveau (Bailey). Thank you!"
+logoFile = "smithy_logo.png"
+logoBlur = false
+enumExtensions = "META-INF/enumextensions.json"
+description = '''
+Hands-on blacksmithing: heat metal in the forge, forge it on the anvil with hammer and tongs, anneal, polish and quench the parts, then assemble tools, weapons and armor by hand. Addons welcome (LGPL-3.0).
+'''
+
+[[dependencies.immersivesmithing]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.immersivesmithing]]
+modId = "diegesis"
+type = "required"
+versionRange = "[1.0.0-beta.4,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.immersivesmithing]]
+modId = "geckolib"
+type = "required"
+versionRange = "[4.9,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.immersivesmithing]]
+modId = "patchouli"
+type = "required"
+versionRange = "[0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.immersivesmithing]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"

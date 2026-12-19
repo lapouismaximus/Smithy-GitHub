@@ -1,0 +1,21 @@
+{
+    "name":  "Repair Kit",
+    "icon":  "immersivesmithing:iron_repair_kit",
+    "category":  "immersivesmithing:tools",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:iron_repair_kit",
+                      "text":  "A $(l)repair kit$() mends worn tools, weapons and armor of its own metal. An iron kit, iron things only."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "There are two ways to repair. At the table: put the worn item on an empty table and drag the kit onto it.$(br2)Or right in your hands: the kit in one hand, the item in the other, and hold right-click for five seconds. Handy down a mine, when the table is far away and the pickaxe is already groaning."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Each repair restores a good chunk of durability. When the item is as good as new, the kit will tell you.$(br2)Only items assembled on the assembly table can be repaired, and the kit won\u0027t touch an undamaged one. A kit lasts several repairs, then the pouch is empty and gone."
+                  }
+              ]
+}

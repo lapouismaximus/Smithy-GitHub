@@ -1,0 +1,29 @@
+{
+    "name":  "Annealing",
+    "icon":  "immersivesmithing:quench_barrel",
+    "category":  "immersivesmithing:annealing",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Metal fresh from the hammer is as tense as a smith before a deadline. Throw it straight into the tub and it quenches badly.$(br2)So first the part is $(l)annealed$(): left to cool slowly in sand. Annealing decides how well the part will quench later."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The order of work:$(br)$(l)1.$() forge on the anvil;$(br)$(l)2.$() anneal in the barrel;$(br)$(l)3.$() polish with a stone;$(br)$(l)4.$() quench in the tub;$(br)$(l)5.$() assemble on the table.$(br2)You can skip steps, but every skipped one comes back to bite you. Metal remembers everything and forgives nothing."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:quench_barrel",
+                      "text":  "The $(l)annealing barrel$(). Fill it with sand: right-click with any sand. Empty it with a shovel."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Heat the part to the $(6)amber window$() on the $(l:immersivesmithing:heat/windows)scale$(/l) and right-click the barrel with tongs: the part stands upright in the sand. The barrel holds four, one per quarter.$(br2)Let it lie until it cools, about two minutes. Take it out early and the annealing is interrupted. Shift + right-click with tongs takes it out."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "In $(l)gloves$() annealing goes twice as fast: done in a minute.$(br2)While the part sits in the sand, get on with the next one: the barrel works by itself, and the forge hates standing idle. A good smithy sounds like this: hammer, hiss, hammer again."
+                  }
+              ]
+}

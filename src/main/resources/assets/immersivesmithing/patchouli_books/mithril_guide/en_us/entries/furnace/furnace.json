@@ -1,0 +1,26 @@
+{
+    "name":  "Melting Furnace",
+    "icon":  "immersivesmithing:melting_furnace",
+    "category":  "immersivesmithing:furnace",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:melting_furnace",
+                      "text":  "The $(l)melting furnace$() is eight firebricks around a blast furnace. It stands two blocks tall: the firebox below, the chamber with a door above."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The furnace is for crucibles only: no blanks, no parts. Those have the forge, and it won\u0027t be offended.$(br2)Light the furnace like the forge: kindling, coal, flint and steel, and bellows at the firebox. Blaze coal needs no kindling: light it with flint and steel or blaze powder right in a cold firebox."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Right-click by hand opens and closes the door. While it is open, tongs put in and take out the crucible.$(br2)The chamber heats slowly but cools slowly too. An open door lets the heat out and keeps the furnace from warming up, so don\u0027t stand there holding it open like a fridge."
+                  },
+                  {
+                      "type":  "patchouli:smelting",
+                      "recipe":  "immersivesmithing:firebrick",
+                      "text":  "A $(l)firebrick$() is fired from quartz clay in an ordinary furnace. Quartz clay is ground in the mortar from quartz dust and clay."
+                  }
+              ]
+}

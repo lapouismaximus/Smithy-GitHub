@@ -1,0 +1,25 @@
+{
+    "type": "immersivesmithing:anvil_forging",
+    "ingredient": { "item": "immersivesmithing:adamantium_reinforced_plate_unforged" },
+    "pattern": [
+        [
+            "                ",
+            "                ",
+            "  ############  ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            "  ############  ",
+            "                ",
+            "                ",
+            "                "
+        ]
+    ],
+    "result": { "id": "immersivesmithing:adamantium_reinforced_plate_rough" }
+}

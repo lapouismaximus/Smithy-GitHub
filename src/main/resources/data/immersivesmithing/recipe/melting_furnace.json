@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["BBB", "BIB", "BBB"],
+  "key": { "B": { "item": "immersivesmithing:firebrick" }, "I": { "item": "minecraft:blast_furnace" } },
+  "result": { "id": "immersivesmithing:melting_furnace", "count": 1 }
+}

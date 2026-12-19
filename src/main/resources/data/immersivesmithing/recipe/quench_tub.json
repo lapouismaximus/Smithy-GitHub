@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S S",
+    "SSS"
+  ],
+  "key": {
+    "S": { "tag": "minecraft:wooden_slabs" }
+  },
+  "result": { "id": "immersivesmithing:quench_tub", "count": 1 }
+}

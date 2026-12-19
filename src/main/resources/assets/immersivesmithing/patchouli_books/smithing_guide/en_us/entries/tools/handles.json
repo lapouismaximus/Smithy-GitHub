@@ -1,0 +1,33 @@
+{
+    "name":  "Handles and Grips",
+    "icon":  "immersivesmithing:tool_handle",
+    "category":  "immersivesmithing:tools",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "You can\u0027t hold bare metal: a tool needs a $(l)handle$() and a sword a $(l)grip$(). Both are made right on the assembly table.$(br2)A $(l)handle$() is two matching rods. A $(l)grip$() is one rod and a wrap. Put them on the table and it will work out what you have in mind."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:tool_handle",
+                      "text":  "A wrap can go on a handle right away or later. A wooden handle or grip is oiled with a bucket of oil, and the wood lasts longer for it."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The rod decides what the handle will be:$(br2)$(l)stick$(): plain and honest;$(br)$(l)oiled stick$(): tougher;$(br)$(l)bone$(): light, so tools dig a bit faster and swords swing much faster, but brittle and lasts less;$(br)$(l)blaze rod$(): won\u0027t burn in fire or lava; digs faster in the Nether, and a sword strikes faster in the Nether or while you burn."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)breeze rod$(): faster swing, and hits toss foes up on a gust;$(br)$(l)prismarine shard$(): digs underwater without slowing down, and a sword strikes faster there.$(br2)Pick for the job: one thing for the mine, another for the sea. There is no all-purpose handle, just as there is no all-purpose smith."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Sword grip wraps:$(br2)$(l)string$(): faster swing;$(br)$(l)rabbit hide$(): crits hurt more;$(br)$(l)phantom membrane$(): slower wear;$(br)$(l)dried kelp$(): hits harder underwater and in rain;$(br)$(l)armadillo scute$(): reach foes one block further.$(br2)Leather is plain, no frills."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "On a tool handle the same wraps do something else:$(br2)$(l)string$(): digs faster;$(br)$(l)rabbit hide$(): XP for pickaxe and hoe, saplings for axe, flint for shovel;$(br)$(l)phantom membrane$(): slower wear;$(br)$(l)dried kelp$(): digs faster underwater and in rain;$(br)$(l)armadillo scute$(): reach one block further."
+                  }
+              ]
+}

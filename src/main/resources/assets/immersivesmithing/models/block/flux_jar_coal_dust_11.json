@@ -1,0 +1,4 @@
+{
+  "parent": "immersivesmithing:block/flux_jar_11",
+  "textures": { "powder": "immersivesmithing:block/flux_jar_coal_dust" }
+}

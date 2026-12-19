@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["N", "G"],
+  "key": { "N": { "tag": "minecraft:wooden_slabs" }, "G": { "item": "minecraft:glass" } },
+  "result": { "id": "immersivesmithing:flux_jar", "count": 1 }
+}

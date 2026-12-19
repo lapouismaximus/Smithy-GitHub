@@ -1,0 +1,20 @@
+{
+    "name":  "Water and Oil",
+    "icon":  "minecraft:water_bucket",
+    "category":  "immersivesmithing:temper",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Water$() is everywhere and costs nothing. But it quenches harshly, and poorly annealed parts crack in it more often.$(br2)$(l)Oil$() is gentler: cracks are rarer, and a working part quenched in oil comes out a little tougher still."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Oil is pressed in a mortar from any four seeds, which makes a bucket. The chickens will be upset, but the smith knows best.$(br2)For a well-annealed part there is hardly any difference. But a doubtful one is better trusted to oil: it forgives what water won\u0027t."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A quench stays with the part for good, unless you burn it in the forge: then both quench and annealing are lost.$(br2)$(l)Chainmail$() is never quenched.$(br2)There are liquids with special properties too; the next book will tell you about them."
+                  }
+              ]
+}

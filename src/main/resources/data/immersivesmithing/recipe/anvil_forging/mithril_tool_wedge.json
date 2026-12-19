@@ -1,0 +1,25 @@
+{
+    "type": "immersivesmithing:anvil_forging",
+    "ingredient": { "item": "immersivesmithing:small_mithril_blank" },
+    "pattern": [
+        [
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "        ##      ",
+            "      ####      ",
+            "      ###       ",
+            "       ##       ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                ",
+            "                "
+        ]
+    ],
+    "result": { "id": "immersivesmithing:mithril_tool_wedge_rough" }
+}

@@ -1,0 +1,67 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "immersivesmithing:block/smithing_anvil",
+    "body": "immersivesmithing:block/smithing_anvil",
+    "top": "immersivesmithing:block/smithing_anvil_top"
+  },
+  "elements": [
+    {
+      "__comment": "base",
+      "from": [2, 0, 4], "to": [14, 3, 12],
+      "faces": {
+        "down":  { "texture": "#body", "cullface": "down" },
+        "up":    { "texture": "#body" },
+        "north": { "texture": "#body" },
+        "south": { "texture": "#body" },
+        "west":  { "texture": "#body" },
+        "east":  { "texture": "#body" }
+      }
+    },
+    {
+      "__comment": "base cap",
+      "from": [3, 3, 5], "to": [13, 4, 11],
+      "faces": {
+        "up":    { "texture": "#body" },
+        "north": { "texture": "#body" },
+        "south": { "texture": "#body" },
+        "west":  { "texture": "#body" },
+        "east":  { "texture": "#body" }
+      }
+    },
+    {
+      "__comment": "waist",
+      "from": [5, 4, 6], "to": [11, 8, 10],
+      "faces": {
+        "north": { "texture": "#body" },
+        "south": { "texture": "#body" },
+        "west":  { "texture": "#body" },
+        "east":  { "texture": "#body" }
+      }
+    },
+    {
+      "__comment": "face (work surface)",
+      "from": [1, 8, 4], "to": [15, 12, 12],
+      "faces": {
+        "down":  { "texture": "#body" },
+        "up":    { "texture": "#top" },
+        "north": { "texture": "#body" },
+        "south": { "texture": "#body" },
+        "west":  { "texture": "#body" },
+        "east":  { "texture": "#body" }
+      }
+    },
+    {
+      "__comment": "horn",
+      "from": [15, 9, 6], "to": [16, 11, 10],
+      "faces": {
+        "down":  { "texture": "#body" },
+        "up":    { "texture": "#body" },
+        "north": { "texture": "#body" },
+        "south": { "texture": "#body" },
+        "east":  { "texture": "#body" }
+      }
+    }
+  ]
+}

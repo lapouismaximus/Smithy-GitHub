@@ -1,0 +1,28 @@
+{
+    "parent":  "immersivesmithing:mithril/root",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:melting_furnace"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.mithril.white_heat.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.mithril.white_heat.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "furnace_melt"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  50
+                }
+}

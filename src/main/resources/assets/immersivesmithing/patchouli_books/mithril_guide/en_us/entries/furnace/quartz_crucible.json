@@ -1,0 +1,25 @@
+{
+    "name":  "Quartz Crucible",
+    "icon":  "immersivesmithing:quartz_crucible",
+    "category":  "immersivesmithing:furnace",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:raw_quartz_crucible",
+                      "text":  "An $(l)unfired quartz crucible$() is shaped from quartz clay just like a clay one."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "It is fired only in the melting furnace: the forge can\u0027t get that hot. You need coal with bellows, or blaze coal. Hold the heat until the crucible is fired.$(br2)A quartz crucible never cracks, however hot. Pricey, but forever, like grandma\u0027s china."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mithril is melted only in a quartz crucible. Put in mithril ore dust and coal dust in equal amounts, up to two pairs. Mithril ingots and scrap for remelting work too.$(br2)In a clay crucible mithril simply won\u0027t melt: the powder stays powder."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The melt is poured on the casting stand, just like iron. The imprint is the same: an ingot or a wooden blank form.$(br2)A mithril casting comes out hotter than an iron one, so take it with tongs."
+                  }
+              ]
+}

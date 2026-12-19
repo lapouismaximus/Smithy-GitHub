@@ -1,0 +1,4 @@
+{
+  "parent": "immersivesmithing:item/altered_part",
+  "textures": { "particle": "immersivesmithing:item/iron_sword_blade" }
+}

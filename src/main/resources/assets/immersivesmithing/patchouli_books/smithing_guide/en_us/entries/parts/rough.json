@@ -1,0 +1,25 @@
+{
+    "name":  "Unpolished Parts",
+    "icon":  "immersivesmithing:iron_pickaxe_head_rough",
+    "category":  "immersivesmithing:parts",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A part comes off the anvil $(l)unpolished$(): dark, covered in hammer marks, with a dull edge. About as pretty as a smith first thing in the morning.$(br2)You can still assemble an item from it; the table won\u0027t refuse. But the item will be worse, and how much depends on the part."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:iron_pickaxe_head_rough",
+                      "text":  "An unpolished $(l)working part$(), a head or a blade, hits weaker, digs slower and swings heavier. Durability doesn\u0027t suffer."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A $(l)guard, pommel or wedge$() spoils the item only a little: it swings a bit slower.$(br2)An unpolished $(l)plate$() is another matter. Armor made from it takes hits worse, wears out faster, and is heavier to walk in. Each armor piece has two plates, and every rough one is another millstone round your neck."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Chainmail$() isn\u0027t polished: it is ready straight off the anvil. Nobody polishes a thousand little rings.$(br2)Troubles add up: an unpolished and unquenched part is a double disappointment.$(br2)Hover over a part while holding Shift, and the tooltip tells you what is wrong with it."
+                  }
+              ]
+}

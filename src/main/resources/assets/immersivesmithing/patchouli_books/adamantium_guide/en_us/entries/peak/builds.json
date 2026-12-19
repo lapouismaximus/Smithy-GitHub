@@ -1,0 +1,20 @@
+{
+    "name":  "Builds for the Bold",
+    "icon":  "immersivesmithing:adamantium_heavy_chestplate",
+    "category":  "immersivesmithing:peak",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Lord of the Nether$(): four heavy pieces in Fire Brew on iron chainmail. Fire hurts almost three times less, attackers burn, and you walk on lava.$(br2)$(l)Phoenix$(): Fire Brew and Nether\u0027s Lament, both native. A totem goes off and everything around flies apart in flame."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Ghost$(): four pieces in Ink on phantom membrane. Invisibility on V, and hits on those who can\u0027t see you land noticeably harder.$(br2)$(l)Underside$(): Chorus Infusion and Nether\u0027s Lament, both native. Now and then a deadly blow just moves you aside. Death misses."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Hush$() and $(l)Black widow$(): Ink with Dark Oil or with Spider Venom. For those who strike from behind and never apologize.$(br2)$(l)Shadow step$(): Ink and Chorus Infusion, both native. Throw a pearl and vanish."
+                  }
+              ]
+}

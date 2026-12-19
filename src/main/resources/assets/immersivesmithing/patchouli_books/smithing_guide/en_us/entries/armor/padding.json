@@ -1,0 +1,45 @@
+{
+    "name":  "Padding",
+    "icon":  "immersivesmithing:leather_padding_chestplate",
+    "category":  "immersivesmithing:armor",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Forged armor starts with $(l)padding$(), what goes under the metal. The padding decides which piece you get: helmet, chestplate, leggings or boots, and gives the armor its own bonus.$(br2)It is sewn on the assembly table from a paper pattern. A smith-tailor sounds odd, but it works."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:padding_pattern_helmet",
+                      "text":  "There are four patterns: helmet, chestplate, leggings and boots. A pattern is never used up."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:padding_pattern_chestplate",
+                      "text":  "Put the pattern on the table with the material stacked beside it. A helmet takes five, a chestplate eight."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:padding_pattern_leggings",
+                      "text":  "Leggings take seven, boots four. Press \"Assemble\": the padding is ready, and the pattern stays on the table."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:padding_pattern_boots",
+                      "text":  "Plain leather or chainmail armor of the same piece works as padding too: leather counts as leather, chainmail as iron chainmail."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "What padding gives for each piece worn:$(br2)$(l)leather$(): better enchanting;$(br)$(l)rabbit hide$(): faster steps, and powder snow doesn\u0027t freeze you;$(br)$(l)string$(): sculk doesn\u0027t hear every step."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)phantom membrane$(): falls hurt less;$(br)$(l)armadillo scute$(): arrows and projectiles hurt less;$(br)$(l)iron chainmail$(): a little more protection.$(br2)Padding stays in the armor for good and carries over into medium and heavy armor."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:iron_chainmail_sheet",
+                      "text":  "$(l)Chainmail$() is forged on the anvil from a regular blank. It is never polished, annealed or quenched: it goes straight into use."
+                  }
+              ]
+}

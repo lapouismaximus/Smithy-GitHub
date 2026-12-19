@@ -1,0 +1,16 @@
+{
+    "name":  "The Last Page",
+    "icon":  "immersivesmithing:adamantium_guide",
+    "category":  "immersivesmithing:peak",
+    "sortnum":  3,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "You have come from your first iron ingot to adamantium. You forged, annealed, quenched, melted in crucibles and the bloomery, stood knee-deep in soul sand and ground diamonds.$(br2)Hardly anyone in this world knows more about the smithy than you."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "There are no more books. From here there is only your smithy, your builds and your mistakes, which you will melt into scrap and start again.$(br2)Keep the forge lit."
+                  }
+              ]
+}

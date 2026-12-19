@@ -1,0 +1,20 @@
+{
+    "name":  "Building a Set",
+    "icon":  "immersivesmithing:mithril_medium_chestplate",
+    "category":  "immersivesmithing:sets",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Armor quenched in the same liquid works as a set. The more such pieces you wear, the more it can do.$(br2)2 pieces: the first bonus.$(br)3 pieces: the second bonus.$(br)4 pieces: the ability."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Only forged armor quenched in a single liquid counts: a piece with a mixed quench stays out of the set.$(br2)Eight liquids have a set of their own: Cold Water, Dark Oil, Hoarfrost, Fire Brew, Sea Brine, Ink, Chorus Infusion and Nether\u0027s Lament."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Catalysts (Jelly, Mead, Opalescent Ink and Spider Venom) have no set: they only open up in a pair.$(br2)You can also wear two liquids, two pieces each. Then both 2-piece bonuses work, and on top of that a pair property may wake up: see $(l:immersivesmithing:pairs/pairs)chapter 7$(/l)."
+                  }
+              ]
+}

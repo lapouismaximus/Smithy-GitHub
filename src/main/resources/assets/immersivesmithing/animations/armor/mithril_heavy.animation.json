@@ -1,0 +1,19 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"sway": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"body_cape": {"rotation": ["math.max(v.ism_swing * 1, -4) + v.ism_lift * 0.6 + math.sin(v.ism_gait * 2 + 0) * 2 * v.ism_move - v.ism_crouch * 22", "0", "v.ism_side * 0.7"]},
+				"head_plume0": {"rotation": ["math.max(v.ism_swing * 0.25, -4) + v.ism_lift * 0.15 + math.sin(v.ism_gait * 2 + 0) * 0.5 * v.ism_move - v.ism_crouch * 22", "0", "v.ism_side * 0.175"]},
+				"head_plume1": {"rotation": ["math.max(v.ism_swing1 * 0.45, -4) + v.ism_lift1 * 0.27 + math.sin(v.ism_gait * 2 + 35) * 0.9 * v.ism_move", "0", "v.ism_side1 * 0.315"]},
+				"head_plume2": {"rotation": ["math.max(v.ism_swing2 * 0.45, -4) + v.ism_lift2 * 0.27 + math.sin(v.ism_gait * 2 + 70) * 0.9 * v.ism_move", "0", "v.ism_side2 * 0.315"]},
+				"head_plume3": {"rotation": ["math.max(v.ism_swing3 * 0.45, -4) + v.ism_lift3 * 0.27 + math.sin(v.ism_gait * 2 + 105) * 0.9 * v.ism_move", "0", "v.ism_side3 * 0.315"]},
+				"head_plume4": {"rotation": ["math.max(v.ism_swing3 * 0.45, -4) + v.ism_lift3 * 0.27 + math.sin(v.ism_gait * 2 + 140) * 0.9 * v.ism_move", "0", "v.ism_side3 * 0.315"]},
+				"legs_tasset_r": {"rotation": ["math.min(0, math.cos(v.ism_gait) * 80 * v.ism_move) * 0.8 + v.ism_swing * 0.1", "0", "0"]},
+				"legs_tasset_l": {"rotation": ["math.min(0, math.cos(v.ism_gait + 180) * 80 * v.ism_move) * 0.8 + v.ism_swing * 0.1", "0", "0"]}
+			}
+		}
+	}
+}

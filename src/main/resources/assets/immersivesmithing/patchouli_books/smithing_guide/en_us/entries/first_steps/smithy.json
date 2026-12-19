@@ -1,0 +1,49 @@
+{
+    "name":  "The Workplace",
+    "icon":  "immersivesmithing:smithing_anvil",
+    "category":  "immersivesmithing:first_steps",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Welcome to the smithy! Here an ingot becomes a pickaxe, a sword or a chestplate. The metal has to be heated, forged, annealed, polished, quenched and assembled.$(br2)Each step gets its own chapter. You can skip ahead, but metal never forgives."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "There are three books, one per metal. This one is about $(l)iron$(): everyone starts with it, and it teaches the whole craft.$(br2)The last chapter tells you how to make the second book, about $(l)mithril$(). The mithril book tells you how to make the third, about $(l)adamantium$(). Yes, a book that teaches you to make a book. Smiths like to be prepared."
+                  },
+                  {
+                      "type":  "patchouli:multiblock",
+                      "name":  "The Forge Corner",
+                      "enable_visualize":  true,
+                      "multiblock":  {
+                                         "pattern":  [
+                                                         [
+                                                             "B0A"
+                                                         ]
+                                                     ],
+                                         "mapping":  {
+                                                         "0":  "immersivesmithing:smithing_forge[lit=true]",
+                                                         "B":  "immersivesmithing:bellows[facing=east]",
+                                                         "A":  "immersivesmithing:smithing_anvil[facing=north]"
+                                                     }
+                                     },
+                      "text":  "A forge, bellows at its side and an anvil within reach: every smithy starts here."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_forge",
+                      "text":  "The $(l)forge$() heats metal. Blanks are heated in it before forging, parts before quenching, and the crucible of iron too."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:bellows",
+                      "text":  "Put the $(l)bellows$() right against the forge, nozzle towards it. Without them the forge won\u0027t light or get past orange heat."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_anvil",
+                      "text":  "Keep the $(l)anvil$() a couple of steps from the forge: metal cools while you admire the view."
+                  }
+              ]
+}

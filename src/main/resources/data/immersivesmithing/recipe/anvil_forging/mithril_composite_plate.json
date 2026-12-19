@@ -1,0 +1,25 @@
+{
+    "type": "immersivesmithing:anvil_forging",
+    "ingredient": { "item": "immersivesmithing:mithril_composite_plate_unforged" },
+    "pattern": [
+        [
+            "                ",
+            "                ",
+            "  ############  ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            " ############## ",
+            "  ############  ",
+            "                ",
+            "                ",
+            "                "
+        ]
+    ],
+    "result": { "id": "immersivesmithing:mithril_composite_plate_rough" }
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": { "layer0": "immersivesmithing:item/tool_handle_prismarine" }
+}

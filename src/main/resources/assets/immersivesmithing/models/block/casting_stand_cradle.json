@@ -1,0 +1,87 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": { "particle": "immersivesmithing:block/casting_stand_metal", "iron": "immersivesmithing:block/casting_stand_metal", "dark": "immersivesmithing:block/casting_stand_base", "wood": "immersivesmithing:block/casting_stand_handle", "planks": "minecraft:block/dark_oak_planks" },
+  "elements": [
+    { "from": [3.25, 12, 0.25], "to": [12.75, 13, 1],
+      "faces": {
+        "north": { "texture": "#iron" },
+        "south": { "texture": "#iron" },
+        "east": { "texture": "#iron" },
+        "west": { "texture": "#iron" },
+        "up": { "texture": "#iron" },
+        "down": { "texture": "#iron" }
+      } },
+    { "from": [3.25, 12, 9], "to": [12.75, 13, 9.75],
+      "faces": {
+        "north": { "texture": "#iron" },
+        "south": { "texture": "#iron" },
+        "east": { "texture": "#iron" },
+        "west": { "texture": "#iron" },
+        "up": { "texture": "#iron" },
+        "down": { "texture": "#iron" }
+      } },
+    { "from": [3.25, 12, 1], "to": [4, 13, 9],
+      "faces": {
+        "north": { "texture": "#iron" },
+        "south": { "texture": "#iron" },
+        "east": { "texture": "#iron" },
+        "west": { "texture": "#iron" },
+        "up": { "texture": "#iron" },
+        "down": { "texture": "#iron" }
+      } },
+    { "from": [12, 12, 1], "to": [12.75, 13, 9],
+      "faces": {
+        "north": { "texture": "#iron" },
+        "south": { "texture": "#iron" },
+        "east": { "texture": "#iron" },
+        "west": { "texture": "#iron" },
+        "up": { "texture": "#iron" },
+        "down": { "texture": "#iron" }
+      } },
+    { "from": [2.5, 12.25, 4.5], "to": [3.25, 12.75, 5.5],
+      "faces": {
+        "north": { "texture": "#dark" },
+        "south": { "texture": "#dark" },
+        "east": { "texture": "#dark" },
+        "west": { "texture": "#dark" },
+        "up": { "texture": "#dark" },
+        "down": { "texture": "#dark" }
+      } },
+    { "from": [12.75, 12.25, 4.5], "to": [13.5, 12.75, 5.5],
+      "faces": {
+        "north": { "texture": "#dark" },
+        "south": { "texture": "#dark" },
+        "east": { "texture": "#dark" },
+        "west": { "texture": "#dark" },
+        "up": { "texture": "#dark" },
+        "down": { "texture": "#dark" }
+      } },
+    { "from": [15, 12.25, 4.5], "to": [16, 12.75, 5.5],
+      "faces": {
+        "north": { "texture": "#dark" },
+        "south": { "texture": "#dark" },
+        "east": { "texture": "#dark" },
+        "west": { "texture": "#dark" },
+        "up": { "texture": "#dark" },
+        "down": { "texture": "#dark" }
+      } },
+    { "from": [16, 9, 4.25], "to": [16.75, 13, 5.75],
+      "faces": {
+        "north": { "uv": [0, 3, 0.75, 7], "texture": "#iron" },
+        "south": { "uv": [0, 3, 0.75, 7], "texture": "#iron" },
+        "east": { "uv": [4.25, 3, 5.75, 7], "texture": "#iron" },
+        "west": { "uv": [4.25, 3, 5.75, 7], "texture": "#iron" },
+        "up": { "uv": [0, 4.25, 0.75, 5.75], "texture": "#iron" },
+        "down": { "uv": [0, 4.25, 0.75, 5.75], "texture": "#iron" }
+      } },
+    { "from": [16.75, 9.25, 4.5], "to": [19, 10.25, 5.5],
+      "faces": {
+        "north": { "uv": [0.75, 5.75, 3, 6.75], "texture": "#wood" },
+        "south": { "uv": [0.75, 5.75, 3, 6.75], "texture": "#wood" },
+        "east": { "uv": [4.5, 5.75, 5.5, 6.75], "texture": "#wood" },
+        "west": { "uv": [4.5, 5.75, 5.5, 6.75], "texture": "#wood" },
+        "up": { "uv": [0.75, 4.5, 3, 5.5], "texture": "#wood" },
+        "down": { "uv": [0.75, 4.5, 3, 5.5], "texture": "#wood" }
+      } }
+  ]
+}

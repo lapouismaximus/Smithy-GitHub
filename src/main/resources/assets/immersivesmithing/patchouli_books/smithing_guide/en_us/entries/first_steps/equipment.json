@@ -1,0 +1,39 @@
+{
+    "name":  "Equipment",
+    "icon":  "immersivesmithing:quench_tub",
+    "category":  "immersivesmithing:first_steps",
+    "sortnum":  3,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Forging is not the end: a part still has to be annealed, quenched and assembled.$(br2)For that, an annealing barrel, a quench tub and an assembly table stand near the forge. Without them a smithy is just a very warm room."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:quench_barrel",
+                      "text":  "$(l)Annealing barrel$(): fill it with sand and put a part in; it will cool down slowly."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:quench_tub",
+                      "text":  "$(l)Quench tub$(): fill it with water or oil. Drop a red-hot part in and it is quenched."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:assembly_table",
+                      "text":  "On the $(l)assembly table$() parts become a finished item, and the same table takes it apart and repairs it."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Right-click the table to step up to it. Parts from your bag lie below: grab one with the mouse and drag it onto the table.$(br2)A pickaxe, axe, shovel or hoe is made of a head, a wedge and a handle. A sword is a blade, a guard, a grip and a pommel. You can\u0027t swing a head on its own, however you hold it."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The table takes only finished parts: polished, free of scale and cooled. When everything is in place, the table shows what you will get, with durability and properties, and puts it together.$(br2)An item remembers its parts. Put it in the middle of an empty table to take it apart again; the wear goes into the working part."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The same table makes handles and grips from a rod and a wrap, assembles armor from plates and padding, and repairs items with a repair kit.$(br2)Each of these jobs has its own chapter. For now remember the main thing: the table is the last step. After it, there is only bragging."
+                  }
+              ]
+}

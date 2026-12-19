@@ -1,0 +1,25 @@
+{
+    "name":  "Chorus Infusion",
+    "icon":  "minecraft:chorus_fruit",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  11,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:chorus_fruit",
+                      "text":  "$(l)Chorus Infusion$() is chorus fruit in a tub of water. Native liquid of both mithril and adamantium.$(br2)$(l)Resonance$(): phantom membrane padding."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sword$(): pierces 25% of the target\u0027s armor. Twice that with a breeze rod, up to 60%.$(br)$(l)Pickaxe, shovel, hoe$(): drops and experience go straight into your inventory.$(br)$(l)Axe$(): pierces 25% of armor, and chopped blocks go straight into your inventory."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Armor$():$(br)2 - One of the End: endermen ignore your gaze, pearls don\u0027t hurt, chorus fruit cools down 25% faster.$(br)3 - Step behind: hit or shot, you appear behind the attacker, once per 12 s.$(br)4 - [V] Leap: teleport where you look, up to 8 blocks. Cooldown 30 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Pairs$():$(br)+ Ink - Shadow step.$(br)+ Hoarfrost - North wind.$(br)+ Jelly - Rubber step.$(br)+ Nether\u0027s Lament - Underside: a killing blow teleports you 8 blocks instead of death, once per 15 min."
+                  }
+              ]
+}

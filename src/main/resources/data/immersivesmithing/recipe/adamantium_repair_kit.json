@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [ "LLL", "III", "LLL" ],
+  "key": { "L": { "item": "minecraft:leather" }, "I": { "item": "immersivesmithing:adamantium_ingot" } },
+  "result": { "id": "immersivesmithing:adamantium_repair_kit", "count": 1 }
+}

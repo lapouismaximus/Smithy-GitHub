@@ -1,0 +1,21 @@
+{
+    "name":  "Mithril",
+    "icon":  "immersivesmithing:raw_mithril",
+    "category":  "immersivesmithing:next_book",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "You have mastered iron. Next comes $(l)mithril$(): light, strong and fussy. The second book is about it, and it can only be made from mithril.$(br2)This chapter is the road to your first mithril ingot. From there the mithril book takes over."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:mithril_ore",
+                      "text":  "$(l)Mithril ore$() lies deep, most often in deepslate. Mine it with an iron pickaxe or better."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The ore drops raw mithril. A furnace can\u0027t smelt it: grind it into dust in the mortar, and have coal dust ready.$(br2)Mithril ore dust and coal dust, one of each, make a mithril ingot in a crucible. But a clay crucible won\u0027t survive that heat."
+                  }
+              ]
+}

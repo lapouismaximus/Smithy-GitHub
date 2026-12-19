@@ -1,0 +1,28 @@
+{
+    "parent":  "immersivesmithing:mithril/special",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:mithril_light_chestplate"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.mithril.set.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.mithril.set.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "set2"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  100
+                }
+}

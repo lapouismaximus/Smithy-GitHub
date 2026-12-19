@@ -1,0 +1,9 @@
+{
+  "type": "immersivesmithing:tool_damaging",
+  "category": "equipment",
+  "ingredients": [
+    { "item": "minecraft:shears" },
+    { "item": "minecraft:wheat" }
+  ],
+  "result": { "id": "immersivesmithing:broom", "count": 1 }
+}

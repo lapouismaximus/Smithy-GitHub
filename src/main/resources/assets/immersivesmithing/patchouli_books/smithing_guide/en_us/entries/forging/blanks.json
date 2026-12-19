@@ -1,0 +1,31 @@
+{
+    "name":  "Blanks",
+    "icon":  "immersivesmithing:iron_blank",
+    "category":  "immersivesmithing:forging",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "An ingot never goes under the hammer: it is too small and too stubborn. It is melted down and cast into a $(l)blank$(), a bar that is easy to grip with tongs.$(br2)Blanks come in three sizes, and each has its own use. Pick the wrong one and the shape you want won\u0027t be there."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:iron_blank",
+                      "text":  "A $(l)blank$() is one ingot. Tool heads, a blade, a guard and chainmail are forged from it."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:small_iron_blank",
+                      "text":  "A $(l)small blank$() is half an ingot. A sword pommel and a handle wedge are forged from it. Small stuff, but no sword or pickaxe without it."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:large_iron_blank",
+                      "text":  "A $(l)large blank$() is two ingots. An armor plate is forged from it. Heavy, but the chestplate it makes is solid."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Blanks are only cast: molten metal from a crucible is poured into a sand mould. How that is done is in the melting chapter.$(br2)Treat a blank like any metal: heat it in the forge, read its heat on the $(l:immersivesmithing:heat/scale)scale$(/l), and take it hot only with tongs. A cold blank is just a very expensive brick."
+                  }
+              ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:block",
+  "pools": [ { "rolls": 1, "entries": [ { "type": "minecraft:item", "name": "immersivesmithing:quartz_crucible",
+    "functions": [ { "function": "minecraft:copy_components", "source": "block_entity",
+                     "include": [ "immersivesmithing:crucible", "immersivesmithing:heat" ] } ] } ],
+    "conditions": [ { "condition": "minecraft:survives_explosion" } ] } ]
+}

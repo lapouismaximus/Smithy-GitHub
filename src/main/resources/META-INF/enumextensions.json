@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/client/model/HumanoidModel$ArmPose",
+      "name": "IMMERSIVESMITHING_TWO_HANDED_CARRY",
+      "constructor": "(ZLnet/neoforged/neoforge/client/IArmPoseTransformer;)V",
+      "parameters": {
+        "class": "com/immersivesmithing/client/TongsCarryPose",
+        "field": "ARM_POSE"
+      }
+    },
+    {
+      "enum": "net/minecraft/client/model/HumanoidModel$ArmPose",
+      "name": "IMMERSIVESMITHING_POLISH",
+      "constructor": "(ZLnet/neoforged/neoforge/client/IArmPoseTransformer;)V",
+      "parameters": {
+        "class": "com/immersivesmithing/client/PolishPose",
+        "field": "ARM_POSE"
+      }
+    },
+    {
+      "enum": "net/minecraft/client/model/HumanoidModel$ArmPose",
+      "name": "IMMERSIVESMITHING_STATION",
+      "constructor": "(ZLnet/neoforged/neoforge/client/IArmPoseTransformer;)V",
+      "parameters": {
+        "class": "com/immersivesmithing/client/StationArmPose",
+        "field": "ARM_POSE"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+    "name":  "Liquids and Their Strength",
+    "icon":  "immersivesmithing:quench_tub",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Water and oil only make a part tougher. Other liquids also give an item a special property: weapons on hit, tools when mining, armor set bonuses.$(br2)They aren\u0027t poured from a bucket but brewed right in the tub. The smithy turns into a kitchen, only here the soup is eaten with swords."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Fill the tub with water and right-click it with the right item: the water turns into a new liquid. A full tub is good for two quenches. An empty bucket scoops the liquid up to pour into another tub.$(br2)Parts crack in these liquids just as in water."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The strength depends on the temper grade:$(br)Novice ×0.6;$(br)Basic ×0.8;$(br)Improved ×1;$(br)Excellent ×1.2;$(br)Master ×1.4;$(br)Grandmaster ×1.8;$(br)Surface ×0.4.$(br2)All numbers for weapons and tools here are for an Improved temper."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Full strength comes from the $(l)working part$(). A guard, pommel or wedge gives a quarter of its liquid\u0027s strength. Parts quenched in the same liquid add up.$(br2)An axe both strikes and chops, so it takes the properties of both a sword and a tool."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Armor gets $(l)set bonuses$() for 2, 3 and 4 pieces of one liquid. Armor numbers are for strength ×1, which is light mithril armor. How strength is counted is in the chapter $(l:immersivesmithing:sets/strength)\"Armor Sets\"$(/l).$(br2)$(l)Resonance$(): a handle or padding that suits the liquid makes it stronger."
+                  }
+              ]
+}

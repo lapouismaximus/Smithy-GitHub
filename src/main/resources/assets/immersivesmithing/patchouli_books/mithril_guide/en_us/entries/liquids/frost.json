@@ -1,0 +1,29 @@
+{
+    "name":  "Hoarfrost",
+    "icon":  "minecraft:powder_snow_bucket",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  3,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:powder_snow_bucket",
+                      "text":  "$(l)Hoarfrost$() is a bucket of powder snow in a tub of water. Mithril\u0027s native liquid.$(br2)$(l)Resonance$(): rabbit hide padding."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sword$(): a hit slows the target for 2 s.$(br)$(l)Pickaxe$(): lava within 1 block of the mined block sets: sources into obsidian, flows into cobblestone. With a Master temper, within 2 blocks.$(br)$(l)Axe$(): a hit slows the target for 2 s. Beehives and bee nests can be chopped, and the bees stay calm: cold soothes them."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Shovel$(): lava around dug blocks sets like the pickaxe\u0027s.$(br)$(l)Hoe$(): tills a strip 2 more blocks ahead, 3 with a Master temper.$(br2)With this hoe the garden is tilled before your tea gets cold."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Armor$():$(br)2 - Crust: +20% speed on ice and snow, powder snow holds you.$(br)3 - Rime: attackers are slowed for 2 s.$(br)4 - [V] Ice path: for 8 s water freezes underfoot. Cooldown 60 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Pairs$():$(br)+ Fire Brew - Steam: when hurt, a steam cloud of radius 3 blinds mobs for 3 s and they lose you; once per 20 s.$(br)+ Chorus Infusion - North wind: after a teleport, mobs within 3 blocks freeze for 2 s.$(br)+ Sea Brine - Icy sea: water freezes underfoot.$(br)+ Opalescent Ink - Aurora: a flash in the dark, foes within 6 blocks glow and slow."
+                  }
+              ]
+}

@@ -1,0 +1,16 @@
+{
+    "name":  "Alloy in the Bloomery",
+    "icon":  "immersivesmithing:firebrick_masonry",
+    "category":  "immersivesmithing:alloy",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The bloomery takes the same charge, only on a grander scale. Each set is two mithril ingots, diamond dust and prismarine dust. Up to four sets: eight adamantium ingots in one smelt.$(br2)Eight mithril ingots in, eight adamantium out. The diamonds, sadly, are not coming back."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The heat is the same as in the furnace: blaze coal and bellows. The shaft is big and heats slowly, so stock up on patience and coal.$(br2)The melt is tapped into a quartz crucible, two ingots at a time."
+                  }
+              ]
+}

@@ -1,0 +1,24 @@
+{
+    "name":  "Quench Grades",
+    "icon":  "immersivesmithing:iron_pickaxe_head",
+    "category":  "immersivesmithing:temper",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "How much tougher the item gets depends on the $(l)quench grade$(). And the grade follows the annealing: as the annealing, so the quench.$(br2)So a good smith tries hard at the barrel, not at the tub. At the tub it is too late to try."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "No annealing or poor: $(l)novice$();$(br)mediocre: $(l)basic$();$(br)acceptable: $(l)improved$();$(br)good: $(l)excellent$();$(br)perfect: $(l)master$().$(br2)And after perfect annealing the quench sometimes comes out $(l)grandmaster$(), the best there is. Fortune favours the prepared."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Quenching the working part, the head or blade, adds the most durability. A guard, pommel and wedge add a little each, which still helps.$(br2)The bonuses of all an item\u0027s parts add up. Quench everything, and your pickaxe will outlive a couple of your chests."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A poorly annealed part can $(4)crack$(): scrap is left in the tub, and from a pommel or wedge just a scrap of iron. Smiths prefer not to remember the sound it makes.$(br2)The worse the annealing, the higher the chance. Parts with good or perfect annealing never crack."
+                  }
+              ]
+}

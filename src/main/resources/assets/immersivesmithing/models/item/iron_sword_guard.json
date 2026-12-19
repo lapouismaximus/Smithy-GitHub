@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "immersivesmithing:item/iron_sword_guard" },
+  "overrides": [
+    { "predicate": { "immersivesmithing:altered": 1 }, "model": "immersivesmithing:item/iron_sword_guard_altered" }
+  ]
+}

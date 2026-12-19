@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": ["MMM", "MMM"],
+  "key": { "M": { "item": "immersivesmithing:firebrick_masonry" } },
+  "result": { "id": "immersivesmithing:firebrick_wall", "count": 6 }
+}

@@ -1,0 +1,25 @@
+{
+    "name":  "Fire Brew",
+    "icon":  "minecraft:magma_cream",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  4,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:magma_cream",
+                      "text":  "$(l)Fire Brew$() is magma cream in a tub of water. Adamantium\u0027s native liquid.$(br2)$(l)Resonance$(): iron chainmail padding."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sword$(): a hit sets the target on fire for 3 s.$(br)$(l)Pickaxe$(): mined ore comes out as an ingot 50% of the time.$(br)$(l)Axe$(): a hit sets the target on fire for 3 s, and chopped logs come out as charcoal 50% of the time.$(br)$(l)Shovel$(): dug blocks smelt 50% of the time: sand into glass, clay into bricks.$(br)$(l)Hoe$(): crops come out cooked 50% of the time."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Resonance with a blaze rod$(): fire lasts twice as long; the pickaxe in the Nether, the axe, the shovel and the hoe smelt and cook twice as often.$(br2)$(l)Armor$():$(br)2 - Fireproof: fire and lava damage -25%.$(br)3 - Blazing armor: attackers burn for 3 s.$(br)4 - [V] Lava stride: for 6 s lava crusts over underfoot. Cooldown 90 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Pairs$():$(br)+ Hoarfrost - Steam.$(br)+ Water - Obsidian.$(br)+ Oil - Burning oil.$(br)+ Nether\u0027s Lament - Phoenix: when a totem of undying fires, a fiery blast of radius 4, damage 6.$(br)+ Mead - Mulled mead: eating gives 10 s of fire resistance, and cold can\u0027t touch you."
+                  }
+              ]
+}

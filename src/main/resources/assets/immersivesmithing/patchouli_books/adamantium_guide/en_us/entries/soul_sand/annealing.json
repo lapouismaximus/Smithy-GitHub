@@ -1,0 +1,17 @@
+{
+    "name":  "Annealing",
+    "icon":  "immersivesmithing:quench_barrel",
+    "category":  "immersivesmithing:soul_sand",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:quench_barrel",
+                      "text":  "Adamantium is annealed only in soul sand too. Fill the $(l)annealing barrel$() with it (right-click with sand). Empty out ordinary sand with a shovel first, while the barrel is empty."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Good news: soul sand suits iron and mithril too. One barrel of it covers all annealing in the smithy, and the ordinary sand can go back to the beach.$(br2)The annealing itself is the same: the part goes in at annealing heat and slowly cools in the sand. The annealing window is in $(l:immersivesmithing:adamantium/heat)chapter 1$(/l)."
+                  }
+              ]
+}

@@ -1,0 +1,21 @@
+{
+    "name":  "Alloy in the Crucible",
+    "icon":  "immersivesmithing:quartz_crucible",
+    "category":  "immersivesmithing:alloy",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:adamantium_ingot",
+                      "text":  "Into a quartz crucible: two mithril ingots, diamond dust and prismarine dust. You get two adamantium ingots. No more fits: adamantium values its personal space."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The crucible tooltip lists everything you need:$(br)a melting furnace;$(br)heat up to the white mark on the scale;$(br)blaze coal and bellows at full;$(br)a quartz crucible.$(br2)Miss even one, and the charge will just lie there, looking at you reproachfully."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The forge won\u0027t do for the alloy: it can\u0027t give that much heat. Neither will a clay crucible: it cracks long before adamantium deigns to melt.$(br2)Pour the melt into a mold quickly. More on that in $(l:immersivesmithing:soul_sand/casting)chapter 3$(/l)."
+                  }
+              ]
+}

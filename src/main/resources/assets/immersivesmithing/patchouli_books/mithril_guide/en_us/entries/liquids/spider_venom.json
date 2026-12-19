@@ -1,0 +1,21 @@
+{
+    "name":  "Spider Venom",
+    "icon":  "minecraft:spider_eye",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  10,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:spider_eye",
+                      "text":  "$(l)Spider Venom$() is a spider eye in a tub of water. A catalyst: no armor set of its own.$(br2)$(l)Resonance$(): armadillo scute padding."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sword$(): poisons the target for 3 s, +1.5 damage to arthropods.$(br)$(l)Pickaxe$(): stone and deepslate mine 25% faster.$(br)$(l)Axe$(): poisons the target for 3 s, +1.5 damage to arthropods, and the leaves of a felled tree drop at once.$(br)$(l)Shovel$(): sand and gravel above a dug block don\u0027t fall.$(br)$(l)Hoe$(): farmland can\u0027t be trampled, ripe crops replant themselves and get fertilized once."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Resonance with a string wrap$(): poison lasts twice as long.$(br2)$(l)Pairs$():$(br)+ Ink - Black widow.$(br)+ Oil - Toxic grease.$(br)+ Nether\u0027s Lament - Immunity: poison doesn\u0027t work, wither is 50% shorter."
+                  }
+              ]
+}

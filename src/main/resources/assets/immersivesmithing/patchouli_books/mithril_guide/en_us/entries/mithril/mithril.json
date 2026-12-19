@@ -1,0 +1,20 @@
+{
+    "name":  "Mithril",
+    "icon":  "immersivesmithing:mithril_ingot",
+    "category":  "immersivesmithing:mithril",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "If you are holding this book, you already have a mithril ingot. Congratulations: the hardest part is behind you. Well, almost.$(br2)Mithril is forged, annealed, polished and quenched just like iron. This book is about how it differs, and about what iron can\u0027t do."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "What\u0027s new:$(br)mithril needs more heat, which means bellows;$(br)it is melted in the melting furnace and the bloomery, in a quartz crucible;$(br)mithril tools, weapons and armor are tougher than iron ones;$(br)special quenching liquids give items properties, and armor sets."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "At the end of the book begins the road to $(l)adamantium$(). It is the most stubborn metal smiths know, and the third book is about it.$(br2)Don\u0027t throw away the iron book: everything in it holds here too. We won\u0027t repeat ourselves, except for a joke."
+                  }
+              ]
+}

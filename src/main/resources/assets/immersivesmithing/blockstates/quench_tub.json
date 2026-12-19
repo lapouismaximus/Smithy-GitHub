@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "immersivesmithing:block/quench_tub" },
+    "facing=east": { "model": "immersivesmithing:block/quench_tub", "y": 90 },
+    "facing=south": { "model": "immersivesmithing:block/quench_tub", "y": 180 },
+    "facing=west": { "model": "immersivesmithing:block/quench_tub", "y": 270 }
+  }
+}

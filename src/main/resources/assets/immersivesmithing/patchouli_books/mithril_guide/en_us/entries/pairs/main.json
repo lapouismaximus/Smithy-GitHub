@@ -1,0 +1,28 @@
+{
+    "name":  "Main Liquid Pairs",
+    "icon":  "immersivesmithing:mithril_medium_leggings",
+    "category":  "immersivesmithing:pairs",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Twelve pairs of main liquids. Exact numbers are in the liquid entries of $(l:immersivesmithing:liquids/intro)chapter 5$(/l).$(br2)$(l)Steam$(): Fire Brew + Hoarfrost. Take damage and a steam cloud blinds mobs, making them lose you.$(br2)$(l)Emulsion$(): Cold Water + Dark Oil. Harmful effects on you are shorter."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Shadow step$(): Ink + Chorus Infusion. After an ender pearl or chorus fruit you turn invisible.$(br2)$(l)Sea tears$(): Sea Brine + Nether\u0027s Lament. Heals in water and rain; armor mends in water.$(br2)$(l)Obsidian$(): Fire Brew + Cold Water. Explosions hit softer."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Burning oil$(): Fire Brew + Dark Oil. Burning foes take more damage from you.$(br2)$(l)Phoenix$(): Fire Brew + Nether\u0027s Lament. A totem of undying goes off with a fiery blast.$(br2)$(l)North wind$(): Hoarfrost + Chorus Infusion. After a teleport, mobs around you freeze."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Icy sea$(): Hoarfrost + Sea Brine. Water freezes under your feet.$(br2)$(l)Depth$(): Ink + Sea Brine. Invisible under water, and an ink cloud blinds whoever hits you.$(br2)$(l)Hush$(): Ink + Dark Oil. Back attacks hit harder."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Underside$(): Chorus Infusion + Nether\u0027s Lament. Now and then a deadly blow turns into a teleport.$(br2)Other combinations have no property of their own: only both liquids\u0027 2-piece bonuses work. Not bad, just no tricks."
+                  }
+              ]
+}

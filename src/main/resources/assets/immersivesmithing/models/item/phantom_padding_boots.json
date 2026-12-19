@@ -1,0 +1,4 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": { "layer0": "immersivesmithing:item/phantom_padding_boots" }
+}

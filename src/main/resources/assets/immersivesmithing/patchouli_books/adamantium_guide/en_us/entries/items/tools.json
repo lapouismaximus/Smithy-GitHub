@@ -1,0 +1,21 @@
+{
+    "name":  "Tools and Weapons",
+    "icon":  "immersivesmithing:adamantium_pickaxe",
+    "category":  "immersivesmithing:items",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Adamantium parts are forged from the same blanks and assembled on the same table as mithril ones. Same handle, same wedge, same guard and pommel.$(br2)Only the metal changes, and here it is the best."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "How adamantium is better:$(br)it mines everything a netherite pickaxe does, and faster;$(br)it lasts noticeably longer than netherite;$(br)it cuts and chops harder than anything you have held;$(br)it doesn\u0027t burn in lava, like everything adamantium, this book included.$(br2)It enchants worse than mithril, about like netherite. Everything has a price."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:adamantium_repair_kit",
+                      "text":  "An $(l)adamantium repair kit$() is made from leather and adamantium ingots. It repairs adamantium tools, weapons and forged armor."
+                  }
+              ]
+}

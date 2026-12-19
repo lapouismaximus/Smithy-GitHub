@@ -1,0 +1,82 @@
+{
+    "name":  "Bloomery",
+    "icon":  "immersivesmithing:firebrick_masonry",
+    "category":  "immersivesmithing:bloomery",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The $(l)bloomery$() is a big furnace for big melts. Its recipes are the same as in a crucible, but it takes many times more charge: a whole heap of ore and coal at once.$(br2)It takes a while to build, but then your smithy runs like a small factory. Minus the union."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:firebrick_masonry",
+                      "text":  "$(l)Firebrick masonry$() is four firebricks. The shaft is built from it."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:firebrick_wall",
+                      "text":  "A $(l)firebrick wall$() can stand at the shaft\u0027s corners instead of masonry, whichever you find prettier."
+                  },
+                  {
+                      "type":  "patchouli:multiblock",
+                      "name":  "Bloomery",
+                      "text":  "A smooth stone base, a four-tier shaft of firebrick masonry, a ring of slabs on top. Hollow inside.",
+                      "enable_visualize":  true,
+                      "multiblock":  {
+                                         "pattern":  [
+                                                         [
+                                                             "   ",
+                                                             "   ",
+                                                             "   "
+                                                         ],
+                                                         [
+                                                             "SSS",
+                                                             "S0S",
+                                                             "SSS"
+                                                         ],
+                                                         [
+                                                             "WMW",
+                                                             "M M",
+                                                             "WMW"
+                                                         ],
+                                                         [
+                                                             "WMW",
+                                                             "M M",
+                                                             "WMW"
+                                                         ],
+                                                         [
+                                                             "WMW",
+                                                             "M M",
+                                                             "WMW"
+                                                         ],
+                                                         [
+                                                             "WMW",
+                                                             "M M",
+                                                             "WMW"
+                                                         ],
+                                                         [
+                                                             "BBB",
+                                                             "BBB",
+                                                             "BBB"
+                                                         ],
+                                                         [
+                                                             "   ",
+                                                             "   ",
+                                                             "   "
+                                                         ]
+                                                     ],
+                                         "mapping":  {
+                                                         "S":  "minecraft:smooth_stone_slab[type=bottom]",
+                                                         "M":  "immersivesmithing:firebrick_masonry",
+                                                         "W":  "immersivesmithing:firebrick_wall",
+                                                         "B":  "minecraft:smooth_stone"
+                                                     }
+                                     }
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Once built, strike any of its blocks with a hammer. A $(l)tap$() with an iron spout appears in the wall facing you.$(br2)Bellows go against the smooth stone base on any side but the front. They punch their own tuyere."
+                  }
+              ]
+}

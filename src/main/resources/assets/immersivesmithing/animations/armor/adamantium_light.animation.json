@@ -1,0 +1,13 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"sway": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"body_scarf": {"rotation": ["math.max(v.ism_swing * 1.2, -4) + v.ism_lift * 0.72 + math.sin(v.ism_gait * 2 + 0) * 2.4 * v.ism_move - v.ism_crouch * 22", "0", "v.ism_side * 0.84"]},
+				"body_sashend": {"rotation": ["v.ism_swing * 0.6 + math.sin(v.ism_gait + 40) * 6 * v.ism_move + v.ism_lift * 0.3 - v.ism_crouch * 15", "0", "v.ism_side * 0.6 + math.cos(v.ism_gait + 40) * 4 * v.ism_move"]}
+			}
+		}
+	}
+}

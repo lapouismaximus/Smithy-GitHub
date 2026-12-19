@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": { "item": "minecraft:smooth_stone_slab" },
+  "result": { "id": "immersivesmithing:cooling_rack", "count": 2 }
+}

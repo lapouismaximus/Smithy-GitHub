@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "L L"
+  ],
+  "key": {
+    "S": { "tag": "minecraft:wooden_slabs" },
+    "L": { "tag": "minecraft:logs" }
+  },
+  "result": { "id": "immersivesmithing:assembly_table", "count": 1 }
+}

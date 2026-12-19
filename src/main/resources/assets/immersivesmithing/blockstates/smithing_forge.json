@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "lit=false": { "model": "immersivesmithing:block/smithing_forge" },
+    "lit=true":  { "model": "immersivesmithing:block/smithing_forge_lit" }
+  }
+}

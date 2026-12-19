@@ -1,0 +1,25 @@
+{
+    "name":  "Cold Water",
+    "icon":  "minecraft:water_bucket",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:water_bucket",
+                      "text":  "$(l)Cold Water$() is plain water in the tub. That is its name when armor sets are concerned.$(br2)$(l)Resonance$(): string padding."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sword, pickaxe, axe, shovel$(): only the toughness from tempering.$(br)$(l)Hoe$(): tilled farmland is moist at once.$(br2)Water is the humblest liquid in the smithy. At least you don\u0027t have to fetch it from the Nether."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Armor$():$(br)2 - Freshness: hunger drains 15% slower.$(br)3 - Cold skin: burning goes out in 2 s.$(br)4 - [V] Icy shower: puts out fire, clears harmful effects, 4 s of regeneration. Cooldown 90 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Pairs$():$(br)+ Dark Oil - Emulsion: harmful effects 30% shorter.$(br)+ Fire Brew - Obsidian: explosion damage -30%.$(br)+ Mead - Honey cordial: food gives 30% more saturation."
+                  }
+              ]
+}

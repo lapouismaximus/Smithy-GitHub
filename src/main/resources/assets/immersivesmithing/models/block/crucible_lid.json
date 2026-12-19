@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": { "particle": "immersivesmithing:block/crucible_clay", "clay": "immersivesmithing:block/crucible_clay", "inside": "immersivesmithing:block/crucible_inside" },
+  "elements": [
+    { "from": [3.75, 7.5, 3.75], "to": [12.25, 8.25, 12.25],
+      "faces": {
+        "north": { "texture": "#clay" },
+        "south": { "texture": "#clay" },
+        "east": { "texture": "#clay" },
+        "west": { "texture": "#clay" },
+        "up": { "texture": "#clay" },
+        "down": { "texture": "#clay" }
+      } },
+    { "from": [7, 8.25, 7], "to": [9, 9, 9],
+      "faces": {
+        "north": { "texture": "#clay" },
+        "south": { "texture": "#clay" },
+        "east": { "texture": "#clay" },
+        "west": { "texture": "#clay" },
+        "up": { "texture": "#clay" },
+        "down": { "texture": "#clay" }
+      } }
+  ]
+}

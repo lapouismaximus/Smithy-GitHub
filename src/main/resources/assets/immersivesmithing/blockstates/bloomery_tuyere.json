@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "immersivesmithing:block/bloomery_tuyere", "y": 0 },
+    "facing=east": { "model": "immersivesmithing:block/bloomery_tuyere", "y": 90 },
+    "facing=south": { "model": "immersivesmithing:block/bloomery_tuyere", "y": 180 },
+    "facing=west": { "model": "immersivesmithing:block/bloomery_tuyere", "y": 270 }
+  }
+}

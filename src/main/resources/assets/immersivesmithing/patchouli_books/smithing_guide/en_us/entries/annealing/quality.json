@@ -1,0 +1,28 @@
+{
+    "name":  "Annealing Quality",
+    "icon":  "immersivesmithing:iron_pickaxe_head_rough",
+    "category":  "immersivesmithing:annealing",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The quality of annealing depends on how close to the middle of the amber window you were:$(br)$(l)perfect$(),$(br)$(l)good$(),$(br)$(l)acceptable$(),$(br)$(l)mediocre$(),$(br)$(l)poor$().$(br2)Miss the window and the annealing fails altogether."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The scale over a hot part tells you in advance what annealing you will get, so no guessing.$(br2)Marker in the middle of the window? Into the barrel. At the edge? Wait or heat it a bit. It is like tea: a moment early and it hasn\u0027t brewed, a moment late and it has gone cold."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The better the annealing, the higher the quench grade and the lower the chance the part cracks in the tub. After good or perfect annealing a part never cracks.$(br2)The grades are covered in the quenching chapter. For now remember: never skimp on annealing."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Annealing stays on the part until it is quenched; polishing doesn\u0027t affect it.$(br2)But heat an annealed part above the amber window again and the annealing is lost: anneal it again. So after the barrel it doesn\u0027t go back in the forge, except to heat it for quenching, and carefully."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Chainmail$() is never annealed: it is flexible enough already and has no time for subtleties.$(br2)A quenched part can\u0027t be annealed any more; the barrel won\u0027t take it. What\u0027s done is done, which is why the order of work opens this chapter."
+                  }
+              ]
+}

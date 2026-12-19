@@ -1,0 +1,24 @@
+{
+    "name":  "Smelting in the Bloomery",
+    "icon":  "immersivesmithing:quartz_crucible",
+    "category":  "immersivesmithing:bloomery",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Coal and charge go in through the tap or are thrown in from above, through the throat. Light it through the tap with flint and steel or blaze powder.$(br2)The heat is the same as the melting furnace\u0027s: coal, bellows, blaze coal. It just builds up slower: the shaft is big and hard to warm."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Charge recipes are the same as in a crucible:$(br)ore and coal dust in equal amounts;$(br)ingots and scrap for remelting;$(br)the adamantium alloy;$(br)blaze coal.$(br2)The charge melts slower, but all at once. Don\u0027t mix things: the bloomery won\u0027t take what doesn\u0027t fit with what\u0027s already inside."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The melt is tapped into a crucible. Put the crucible on the ground in front of the tap, under the spout, and right-click the tap by hand: up to two ingots flow into the crucible.$(br2)Baked blaze coal is taken out of the tap with an empty hand."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Tap mithril only into a quartz crucible. A clay one will most likely crack, and half the metal turns to scrap.$(br2)And don\u0027t climb into the throat of a lit bloomery. We get it, you\u0027re curious what\u0027s inside. It\u0027s hot."
+                  }
+              ]
+}

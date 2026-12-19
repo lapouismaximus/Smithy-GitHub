@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [ "LLL", "III", "LLL" ],
+  "key": { "L": { "item": "minecraft:leather" }, "I": { "tag": "c:ingots/iron" } },
+  "result": { "id": "immersivesmithing:iron_repair_kit", "count": 1 }
+}

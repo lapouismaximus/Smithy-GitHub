@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:builtin/entity",
+  "gui_light": "side",
+  "textures": { "particle": "immersivesmithing:item/small_adamantium_blank" },
+  "display": {
+    "gui": { "rotation": [30, 225, 0], "translation": [0, 0, 0], "scale": [0.625, 0.625, 0.625] },
+    "ground": { "rotation": [0, 0, 0], "translation": [0, 1, 0], "scale": [0.5, 0.5, 0.5] },
+    "fixed": { "rotation": [90, 0, 0], "translation": [0, 0, 0], "scale": [1, 1, 1] },
+    "head": { "rotation": [0, 0, 0], "translation": [0, 13, 0], "scale": [1, 1, 1] },
+    "thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [0, 2.5, 0], "scale": [1, 1, 1] },
+    "thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [0, 2.5, 0], "scale": [1, 1, 1] },
+    "firstperson_righthand": { "rotation": [0, 45, 0], "translation": [0, 2, 0], "scale": [1, 1, 1] },
+    "firstperson_lefthand": { "rotation": [0, 225, 0], "translation": [0, 2, 0], "scale": [1, 1, 1] }
+  }
+}

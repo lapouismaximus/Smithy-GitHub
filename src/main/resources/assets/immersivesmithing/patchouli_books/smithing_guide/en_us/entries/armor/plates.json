@@ -1,0 +1,29 @@
+{
+    "name":  "Plates",
+    "icon":  "immersivesmithing:iron_armor_plate",
+    "category":  "immersivesmithing:armor",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Armor rests on $(l)plates$(). There are three kinds, and each is welded from two of the previous:$(br2)a $(l)plate$() for light armor;$(br)a $(l)reinforced$() one for medium;$(br)a $(l)composite$() one for heavy."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:iron_armor_plate",
+                      "text":  "A $(l)plate$() is forged on the anvil from a large blank. It comes off rough: polish it like any part."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Reinforced$(): two plates on the assembly table with borax in the middle.$(br2)$(l)Composite$(): two reinforced plates and amethyst dust. Amethyst is ground in the $(l:immersivesmithing:casting/mortar)mortar$(/l). Pretty, pricey and very smithly."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Both come off the table $(l)unforged$(). Heat them and take them to the anvil: here you don\u0027t draw metal out, you work the whole surface. Strike the highlighted spot; after a clean hit the next one lights up.$(br2)A composite plate takes longer: patience is a metal too."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Crooked strikes and misses don\u0027t count. Take off an unfinished plate and it remembers the strikes.$(br2)A worked plate also comes out rough and gets polished. The table won\u0027t take an unforged one, however you plead."
+                  }
+              ]
+}

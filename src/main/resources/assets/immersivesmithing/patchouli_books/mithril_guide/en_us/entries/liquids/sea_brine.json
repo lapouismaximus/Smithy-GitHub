@@ -1,0 +1,25 @@
+{
+    "name":  "Sea Brine",
+    "icon":  "minecraft:prismarine_crystals",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  5,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:prismarine_crystals",
+                      "text":  "$(l)Sea Brine$() is prismarine crystals in a tub of water. Mithril\u0027s native liquid.$(br2)$(l)Resonance$(): mithril chainmail padding."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sword$(): +2 damage to aquatic creatures.$(br)$(l)Pickaxe$(): +50% mining speed underwater.$(br)$(l)Axe$(): +2 damage to aquatic creatures, chops 50% faster underwater.$(br)$(l)Shovel$(): digs 50% faster underwater.$(br)$(l)Hoe$(): kelp, sea pickles and coral drop double 50% of the time."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Resonance$() with a prismarine shard or a kelp wrap: all underwater properties ×1.5.$(br2)$(l)Armor$():$(br)2 - Current: +15% swim speed.$(br)3 - Gills: +50% air underwater.$(br)4 - [V] Dash: a 6-block lunge underwater. Cooldown 15 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Pairs$():$(br)+ Nether\u0027s Lament - Sea tears: heals every 3 s in water and rain, armor repairs in water.$(br)+ Hoarfrost - Icy sea.$(br)+ Ink - Depth: invisible underwater; when hurt, an ink cloud blinds the attacker for 3 s.$(br)+ Opalescent Ink - Deep lantern: night vision underwater, mobs within 12 blocks glow."
+                  }
+              ]
+}

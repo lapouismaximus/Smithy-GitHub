@@ -1,0 +1,28 @@
+{
+    "name":  "Anvil and Rhythm",
+    "icon":  "immersivesmithing:smithing_hammer",
+    "category":  "immersivesmithing:forging",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Put a red-hot blank on the anvil with tongs, take the hammer and right-click the anvil.$(br2)First pick a shape: the anvil shows only what this blank can become. Picked one? Press \"Forge\". Metal doesn\u0027t like indecision."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "From here on it is all rhythm. A ring pulses on the metal, shrinking and growing. Strike with left-click when it is tight and glowing green.$(br2)The hammer knows where to hit: it follows the highlighted strip of metal. One strike per pulse, so hammering faster gets you nowhere. This is a smithy, not a drum kit."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(2)Green$(): a clean strike. The metal stretches and the part grows to shape.$(br2)$(6)Yellow$(): a crooked one. The metal slips aside, and what you drew out last is pulled back in.$(br2)$(4)Red$(): a miss, onto the anvil. The metal doesn\u0027t care, but the hammer wears for nothing."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The green zone is widest at orange heat, right where the $(l:immersivesmithing:heat/windows)forging window$(/l) is widest. As the metal cools the zone narrows; overheat it and it narrows too, if less. Down to a sliver? Back to the forge.$(br2)Hammering cold metal is like arguing with a rock: long, loud and pointless."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Didn\u0027t finish? Take it off with tongs: now it is a $(l)workpiece$(). Heat it and put it back, and the work picks up where it left off; no need to pick the shape again.$(br2)Every big piece is forged this way, in two or three heats with the forge in between. Haste makes scrap."
+                  }
+              ]
+}

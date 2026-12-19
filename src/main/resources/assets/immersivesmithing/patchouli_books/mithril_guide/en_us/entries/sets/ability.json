@@ -1,0 +1,20 @@
+{
+    "name":  "The Ability",
+    "icon":  "immersivesmithing:mithril_light_helmet",
+    "category":  "immersivesmithing:sets",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A four-piece set\u0027s ability is used with the $(l)V$() key. You can rebind it in the controls settings.$(br2)While it recharges, an icon shows how long is left. The stronger the set, the shorter the cooldown."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Nether\u0027s Lament has no button. Its Tear triggers by itself when a blow would kill you: you stay alive with 4 ❤. Then it gathers strength for 20 minutes.$(br2)Press V and the armor will politely remind you it is already on guard."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Iron armor forms sets too, but at strength ×0.5. Iron gives no pairs: for a pair all four pieces must be mithril or adamantium.$(br2)So iron is a good start, not the end of the road."
+                  }
+              ]
+}

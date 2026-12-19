@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IBI",
+    " I ",
+    "III"
+  ],
+  "key": {
+    "I": { "tag": "c:ingots/iron" },
+    "B": { "tag": "c:storage_blocks/iron" }
+  },
+  "result": { "id": "immersivesmithing:smithing_anvil", "count": 1 }
+}

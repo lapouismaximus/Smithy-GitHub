@@ -1,0 +1,25 @@
+{
+    "name":  "Quenching",
+    "icon":  "immersivesmithing:quench_tub",
+    "category":  "immersivesmithing:temper",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Quenching$() is the last step before assembly. A red-hot part is cooled sharply in a liquid, and the metal grows harder, and the item made from it tougher.$(br2)It is the loudest moment in a smithy: a hiss, steam, and the smith\u0027s sigh of relief if nothing cracked."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:quench_tub",
+                      "text":  "The $(l)quench tub$(). Pour in a bucket of water or oil: enough for two quenches. Scoop it out with an empty bucket."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Heat a polished part to the $(9)blue window$() on the $(l:immersivesmithing:heat/windows)scale$(/l) and right-click the tub with tongs: the part sinks to the bottom.$(br2)Let it cool there. Take it out early and there is no quench, but the liquid is already spent. Shift + right-click with tongs takes it out."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Missed the window?$(br2)$(l)Colder$(): you only get a $(l)surface$() quench, weak but risk-free;$(br2)$(l)hotter$(): the part won\u0027t quench, and the chance of cracking grows with every extra shade of heat.$(br2)The liquid is used up either way."
+                  }
+              ]
+}

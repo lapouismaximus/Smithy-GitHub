@@ -1,0 +1,26 @@
+{
+    "name":  "Mithril Heat",
+    "icon":  "immersivesmithing:mithril_blank",
+    "category":  "immersivesmithing:mithril",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mithril is hotter than iron in everything. Its forging, annealing and quenching are all shifted towards white heat. The scale shows its windows on its own as soon as mithril is in front of you."
+                  },
+                  {
+                      "type":  "immersivesmithing:heat_demo",
+                      "item":  "immersivesmithing:mithril_blank",
+                      "windows":  "true",
+                      "text":  "$(2)Forging$(), $(6)annealing$() and $(9)quenching$() mithril."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(2)Forging$() starts at red heat. The window is widest at orange, and the forge only gets there with bellows. You can forge mithril without bellows, but it\u0027s awkward.$(br2)Good news: mithril never burns in the forge. There isn\u0027t enough heat."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(6)Annealing$() and $(9)quenching$() happen at red heat: annealing a little higher, quenching a little lower. The windows are just as narrow as iron\u0027s.$(br2)The annealing barrel still takes any sand. Gloves still hold only what doesn\u0027t glow, and mithril glows almost all the time."
+                  }
+              ]
+}

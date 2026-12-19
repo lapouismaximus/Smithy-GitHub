@@ -1,0 +1,19 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:translucent",
+  "textures": { "particle": "minecraft:block/barrel_side", "side": "minecraft:block/barrel_side", "bottom": "minecraft:block/barrel_bottom", "liquid": "immersivesmithing:block/quench_tub_water" },
+  "elements": [
+    { "__comment": "дно", "from": [1, 0, 4], "to": [15, 1, 12],
+      "faces": { "down": { "texture": "#bottom", "cullface": "down" }, "up": { "texture": "#bottom" },
+                 "north": { "texture": "#side" }, "south": { "texture": "#side" }, "west": { "texture": "#side" }, "east": { "texture": "#side" } } },
+    { "__comment": "стенка north", "from": [1, 1, 4], "to": [15, 8, 5],
+      "faces": { "up": { "texture": "#side" }, "north": { "texture": "#side" }, "south": { "texture": "#side" }, "west": { "texture": "#side" }, "east": { "texture": "#side" } } },
+    { "__comment": "стенка south", "from": [1, 1, 11], "to": [15, 8, 12],
+      "faces": { "up": { "texture": "#side" }, "north": { "texture": "#side" }, "south": { "texture": "#side" }, "west": { "texture": "#side" }, "east": { "texture": "#side" } } },
+    { "__comment": "стенка west", "from": [1, 1, 5], "to": [2, 8, 11],
+      "faces": { "up": { "texture": "#side" }, "west": { "texture": "#side" }, "east": { "texture": "#side" } } },
+    { "__comment": "стенка east", "from": [14, 1, 5], "to": [15, 8, 11],
+      "faces": { "up": { "texture": "#side" }, "west": { "texture": "#side" }, "east": { "texture": "#side" } } },
+    { "__comment": "поверхность", "from": [2, 1, 5], "to": [14, 7, 11], "faces": { "up": { "texture": "#liquid" } } }
+  ]
+}

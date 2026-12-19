@@ -1,0 +1,34 @@
+{
+    "name":  "Lighting",
+    "icon":  "minecraft:flint_and_steel",
+    "category":  "immersivesmithing:forge",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:multiblock",
+                      "name":  "The Forge Corner",
+                      "enable_visualize":  true,
+                      "multiblock":  {
+                                         "pattern":  [
+                                                         [
+                                                             "B0A"
+                                                         ]
+                                                     ],
+                                         "mapping":  {
+                                                         "0":  "immersivesmithing:smithing_forge[lit=true]",
+                                                         "B":  "immersivesmithing:bellows[facing=east]",
+                                                         "A":  "immersivesmithing:smithing_anvil[facing=north]"
+                                                     }
+                                     },
+                      "text":  "Bellows right against the forge, nozzle towards it. Better under a roof too: rain puts the coals out."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Coal won\u0027t catch from a spark, so start small:$(br)$(l)1.$() Put $(l)kindling$() in the forge: four pieces of paper or sticks, in any mix.$(br)$(l)2.$() Add $(l)coal$() on top.$(br)$(l)3.$() Light the kindling with $(l)flint and steel$().$(br)$(l)4.$() Pump the bellows ten times, and the forge is lit."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Smouldering kindling won\u0027t wait long: about ten seconds and it dies. Missed it? Put in fresh kindling and don\u0027t blame the bellows, it\u0027s not their fault.$(br2)There is a shortcut too. A pinch of $(l)blaze powder$(), right-clicked on the forge, lights the coal at once, no kindling or bellows. Pricey, but spectacular."
+                  }
+              ]
+}

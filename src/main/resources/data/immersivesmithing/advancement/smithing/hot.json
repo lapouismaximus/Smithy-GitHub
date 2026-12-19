@@ -1,0 +1,34 @@
+{
+    "parent":  "immersivesmithing:smithing/fire",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:iron_blank",
+                                 "components":  {
+                                                    "immersivesmithing:heat":  {
+                                                                                   "temperature":  1150,
+                                                                                   "time":  9000000000000000000
+                                                                               }
+                                                }
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.smithing.hot.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.smithing.hot.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "heated"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  10
+                }
+}

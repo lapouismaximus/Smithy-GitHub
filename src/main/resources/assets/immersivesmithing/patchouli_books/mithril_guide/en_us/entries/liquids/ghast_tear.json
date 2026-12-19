@@ -1,0 +1,25 @@
+{
+    "name":  "Nether\u0027s Lament",
+    "icon":  "minecraft:ghast_tear",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  12,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:ghast_tear",
+                      "text":  "$(l)Nether\u0027s Lament$() is a ghast tear in a tub of water. It takes only mithril and adamantium: it has no respect for iron.$(br2)$(l)Resonance$(): adamantium chainmail padding."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sword, pickaxe, axe, shovel, hoe$(): the item repairs itself in your inventory, about one point of durability every 30 s.$(br2)The ghast weeps and your pickaxe only gets tougher. Life is unfair, just not to you."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Armor$():$(br)2 - Ghast tears: below 30% health, heals 1 ❤ every 4 s.$(br)3 - Fortitude: +2 ❤ health.$(br)4 - Tear: instead of dying you rise with 4 ❤. Fires on its own, once per 20 min."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Pairs$():$(br)+ Sea Brine - Sea tears.$(br)+ Fire Brew - Phoenix.$(br)+ Chorus Infusion - Underside.$(br)+ Jelly - Springy.$(br)+ Mead - Healing honey.$(br)+ Spider Venom - Immunity.$(br2)Native liquid of mithril and adamantium."
+                  }
+              ]
+}

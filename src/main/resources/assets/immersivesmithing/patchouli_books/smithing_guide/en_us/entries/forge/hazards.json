@@ -1,0 +1,25 @@
+{
+    "name":  "The Smith\u0027s Enemies",
+    "icon":  "immersivesmithing:iron_scrap",
+    "category":  "immersivesmithing:forge",
+    "sortnum":  3,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Rain$() is the enemy of an open forge: wet coals weaken and go out. The fuel isn\u0027t lost, it just waits to dry.$(br2)A forge soaked through takes about five minutes to dry, and it can\u0027t be lit until then. A roof over the forge is cheaper than patience."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Rain cools metal too: both on the ground and in your bag. Gloves protect the bag.$(br2)$(l)Overheating.$() Iron can take white heat, but above it, it starts to burn: hissing, sparking and smoking. Didn\u0027t take it out within ten seconds? Enjoy your $(l)scrap$()."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Fire doesn\u0027t pick and choose: everything on the coals burns. A clay crucible cracks from too much heat.$(br2)So watch the scale and don\u0027t leave the forge for long. An unattended forge is the best way to smelt an ingot into disappointment."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:iron_scrap",
+                      "text":  "$(l)Scrap$() isn\u0027t wasted: it is remelted in a crucible. But burn it a second time and it is gone for good. Small things like a wedge leave no scrap at all."
+                  }
+              ]
+}

@@ -1,0 +1,15 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"sway": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"body_cape": {"rotation": ["math.max(v.ism_swing * 1, -4) + v.ism_lift * 0.6 + math.sin(v.ism_gait * 2 + 0) * 2 * v.ism_move - v.ism_crouch * 22", "0", "v.ism_side * 0.7"]},
+				"legs_tabard": {"rotation": ["math.clamp(v.ism_swing * 0.28, -30, 6) - math.abs(math.sin(v.ism_gait + 0)) * 7.2 * v.ism_move - v.ism_lift * 0.32 - v.ism_crouch * 20", "0", "v.ism_side * 0.4 + math.sin(v.ism_gait + 0) * 2.4 * v.ism_move"]},
+				"legs_tasset_r": {"rotation": ["math.min(0, math.cos(v.ism_gait) * 80 * v.ism_move) * 0.8 + v.ism_swing * 0.1", "0", "0"]},
+				"legs_tasset_l": {"rotation": ["math.min(0, math.cos(v.ism_gait + 180) * 80 * v.ism_move) * 0.8 + v.ism_swing * 0.1", "0", "0"]}
+			}
+		}
+	}
+}

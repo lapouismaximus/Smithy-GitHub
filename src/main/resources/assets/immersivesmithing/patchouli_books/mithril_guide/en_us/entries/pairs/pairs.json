@@ -1,0 +1,20 @@
+{
+    "name":  "Pairs",
+    "icon":  "immersivesmithing:mithril_heavy_helmet",
+    "category":  "immersivesmithing:pairs",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Two different liquids, two pieces each (say, helmet and boots in Hoarfrost, chestplate and leggings in Fire Brew) make a $(l)pair$(). Both 2-piece bonuses work, and many combinations wake up a property of their own that neither liquid has alone."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The rules are simple:$(br)exactly four pieces, two liquids, two pieces each;$(br)all four are mithril or adamantium, iron won\u0027t do for pairs;$(br)each piece is quenched in a single liquid."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A pair\u0027s strength is the average over all four pieces. Metal, armor type, native liquid and resonance count just as in $(l:immersivesmithing:sets/strength)chapter 6$(/l).$(br2)The armor tooltip shows which pair you wear. If the combination has no property of its own, it will honestly say so too."
+                  }
+              ]
+}

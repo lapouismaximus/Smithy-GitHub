@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": { "particle": "minecraft:block/dark_oak_planks", "wood": "minecraft:block/dark_oak_planks", "leather": "immersivesmithing:block/bellows_leather", "iron": "minecraft:block/iron_block" },
+  "elements": [
+    { "from": [2, 0, 2], "to": [14, 1, 15], "faces": { "north": { "texture": "#wood" }, "south": { "texture": "#wood" }, "east": { "texture": "#wood" }, "west": { "texture": "#wood" }, "up": { "texture": "#wood" }, "down": { "texture": "#wood" } } },
+    { "from": [7, 1, 13], "to": [9, 3, 15], "faces": { "north": { "texture": "#wood" }, "south": { "texture": "#wood" }, "east": { "texture": "#wood" }, "west": { "texture": "#wood" }, "up": { "texture": "#wood" }, "down": { "texture": "#wood" } } }
+  ]
+}

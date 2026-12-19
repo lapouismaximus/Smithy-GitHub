@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "immersivesmithing:item/iron_light_boots" }
+}

@@ -1,0 +1,82 @@
+{
+    "name":  "Штукофен",
+    "icon":  "immersivesmithing:firebrick_masonry",
+    "category":  "immersivesmithing:bloomery",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Штукофен$() — большая печь для большой плавки. Рецепты в нём те же, что в тигле, но шихты влезает в разы больше: целая гора руды и угля за один раз.$(br2)Строить его долго, зато потом кузница работает как маленький завод. Только без профсоюза."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:firebrick_masonry",
+                      "text":  "$(l)Огнеупорная кладка$() — это четыре огнеупорных кирпича. Из неё сложена шахта."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:firebrick_wall",
+                      "text":  "$(l)Огнеупорную стенку$() можно поставить по углам шахты вместо кладки, кому как красивее."
+                  },
+                  {
+                      "type":  "patchouli:multiblock",
+                      "name":  "Штукофен",
+                      "text":  "Подставка из гладкого камня, шахта из огнеупорной кладки в четыре яруса, сверху кольцо плит. Внутри пусто.",
+                      "enable_visualize":  true,
+                      "multiblock":  {
+                                         "pattern":  [
+                                                         [
+                                                             "   ",
+                                                             "   ",
+                                                             "   "
+                                                         ],
+                                                         [
+                                                             "SSS",
+                                                             "S0S",
+                                                             "SSS"
+                                                         ],
+                                                         [
+                                                             "WMW",
+                                                             "M M",
+                                                             "WMW"
+                                                         ],
+                                                         [
+                                                             "WMW",
+                                                             "M M",
+                                                             "WMW"
+                                                         ],
+                                                         [
+                                                             "WMW",
+                                                             "M M",
+                                                             "WMW"
+                                                         ],
+                                                         [
+                                                             "WMW",
+                                                             "M M",
+                                                             "WMW"
+                                                         ],
+                                                         [
+                                                             "BBB",
+                                                             "BBB",
+                                                             "BBB"
+                                                         ],
+                                                         [
+                                                             "   ",
+                                                             "   ",
+                                                             "   "
+                                                         ]
+                                                     ],
+                                         "mapping":  {
+                                                         "S":  "minecraft:smooth_stone_slab[type=bottom]",
+                                                         "M":  "immersivesmithing:firebrick_masonry",
+                                                         "W":  "immersivesmithing:firebrick_wall",
+                                                         "B":  "minecraft:smooth_stone"
+                                                     }
+                                     }
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Сложил печь — ударь молотком по любому её блоку. В стенке, обращённой к тебе, появится $(l)летка$() с железным носиком.$(br2)Мехи ставят к гладкому камню подставки с любой стороны, кроме передней. Фурму они пробьют себе сами."
+                  }
+              ]
+}

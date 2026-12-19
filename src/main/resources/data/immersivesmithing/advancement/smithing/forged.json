@@ -1,0 +1,28 @@
+{
+    "parent":  "immersivesmithing:smithing/hot",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:iron_pickaxe_head_rough"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.smithing.forged.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.smithing.forged.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "forged"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  20
+                }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " NN",
+    " PN",
+    "S  "
+  ],
+  "key": {
+    "N": { "tag": "c:nuggets/iron" },
+    "P": { "tag": "minecraft:planks" },
+    "S": { "tag": "c:rods/wooden" }
+  },
+  "result": { "id": "immersivesmithing:wire_brush", "count": 1 }
+}

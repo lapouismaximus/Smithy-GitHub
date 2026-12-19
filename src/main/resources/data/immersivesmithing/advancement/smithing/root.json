@@ -1,0 +1,29 @@
+{
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:smithing_guide"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.smithing.root.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.smithing.root.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  false,
+                    "announce_to_chat":  false,
+                    "background":  "minecraft:textures/block/stone_bricks.png"
+                },
+    "criteria":  {
+                     "has_0":  {
+                                   "trigger":  "minecraft:inventory_changed",
+                                   "conditions":  {
+                                                      "items":  [
+                                                                    {
+                                                                        "items":  "immersivesmithing:smithing_guide"
+                                                                    }
+                                                                ]
+                                                  }
+                               }
+                 }
+}

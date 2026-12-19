@@ -1,0 +1,28 @@
+{
+    "parent":  "immersivesmithing:smithing/polished",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:quench_tub"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.smithing.quenched.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.smithing.quenched.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "quenched"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  30
+                }
+}

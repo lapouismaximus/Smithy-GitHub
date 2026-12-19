@@ -1,0 +1,21 @@
+{
+    "name":  "Mead",
+    "icon":  "minecraft:honey_bottle",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  7,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:honey_bottle",
+                      "text":  "$(l)Mead$() is a honey bottle in a tub of water. A catalyst: no armor set of its own.$(br2)$(l)Resonance$(): leather padding."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sword$(): a kill heals 0.5 ❤, 0.75 ❤ with a leather wrap.$(br)$(l)Pickaxe$(): mined ore gives a point of food 25% of the time.$(br)$(l)Axe$(): a kill heals 0.5 ❤, and logs drop an apple 10% of the time.$(br)$(l)Shovel$(): dirt gives a potato, carrot or beetroot 10% of the time.$(br)$(l)Hoe$(): ripe crops give a point of food 25% of the time."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Pairs$():$(br)+ Water - Honey cordial.$(br)+ Fire Brew - Mulled mead.$(br)+ Nether\u0027s Lament - Healing honey: eating gives Regeneration II for 3 s."
+                  }
+              ]
+}

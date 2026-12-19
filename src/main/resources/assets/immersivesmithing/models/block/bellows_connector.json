@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": { "particle": "immersivesmithing:block/casting_stand_metal", "metal": "immersivesmithing:block/casting_stand_metal" },
+  "elements": [
+    { "from": [5, 0, 0], "to": [11, 5, 0.5], "faces": {
+      "south": { "uv": [5, 11, 11, 16], "texture": "#metal" }, "east": { "uv": [0, 11, 0.5, 16], "texture": "#metal" },
+      "west": { "uv": [0, 11, 0.5, 16], "texture": "#metal" }, "up": { "uv": [5, 0, 11, 0.5], "texture": "#metal" } } },
+    { "from": [6, 0, 0.5], "to": [10, 4, 1.5], "faces": {
+      "south": { "uv": [6, 12, 10, 16], "texture": "#metal" }, "east": { "uv": [0, 12, 1, 16], "texture": "#metal" },
+      "west": { "uv": [0, 12, 1, 16], "texture": "#metal" }, "up": { "uv": [6, 0, 10, 1], "texture": "#metal" } } }
+  ]
+}

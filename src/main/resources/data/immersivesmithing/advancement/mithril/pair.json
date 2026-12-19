@@ -1,0 +1,28 @@
+{
+    "parent":  "immersivesmithing:mithril/set",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:mithril_heavy_helmet"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.mithril.pair.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.mithril.pair.description"
+                                    },
+                    "frame":  "goal",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "pair"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  100
+                }
+}

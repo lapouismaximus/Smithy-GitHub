@@ -1,0 +1,4 @@
+{
+  "parent": "immersivesmithing:item/altered_part",
+  "textures": { "particle": "immersivesmithing:item/mithril_sword_pommel_rough" }
+}

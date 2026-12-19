@@ -1,0 +1,18 @@
+{
+    "components":  [
+                       {
+                           "type":  "patchouli:custom",
+                           "class":  "com.immersivesmithing.client.book.HeatDemo",
+                           "x":  0,
+                           "y":  6,
+                           "item":  "#item",
+                           "windows":  "#windows"
+                       },
+                       {
+                           "type":  "patchouli:text",
+                           "text":  "#text",
+                           "x":  0,
+                           "y":  96
+                       }
+                   ]
+}

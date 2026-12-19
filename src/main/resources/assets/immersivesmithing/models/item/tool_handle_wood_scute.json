@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "immersivesmithing:item/tool_handle",
+    "layer1": "immersivesmithing:item/handle_wrap_scute"
+  }
+}

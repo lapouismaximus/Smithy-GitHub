@@ -1,0 +1,32 @@
+{
+    "parent":  "immersivesmithing:adamantium/root",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:adamantium_ingot"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.adamantium.alloy.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.adamantium.alloy.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "has_0":  {
+                                   "trigger":  "minecraft:inventory_changed",
+                                   "conditions":  {
+                                                      "items":  [
+                                                                    {
+                                                                        "items":  "immersivesmithing:adamantium_ingot"
+                                                                    }
+                                                                ]
+                                                  }
+                               }
+                 },
+    "rewards":  {
+                    "experience":  150
+                }
+}

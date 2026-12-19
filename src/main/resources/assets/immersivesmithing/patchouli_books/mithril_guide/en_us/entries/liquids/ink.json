@@ -1,0 +1,29 @@
+{
+    "name":  "Ink",
+    "icon":  "minecraft:ink_sac",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  8,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:ink_sac",
+                      "text":  "$(l)Ink$() is an ink sac in a tub of water. Adamantium\u0027s native liquid.$(br2)$(l)Resonance$(): phantom membrane padding."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sword$(): sneak or back attacks +25% damage.$(br)$(l)Pickaxe$(): +50% mining speed in the dark.$(br)$(l)Axe$(): sneak or back attacks +25%, chops 50% faster in the dark.$(br)$(l)Shovel$(): digs 50% faster in the dark.$(br)$(l)Hoe$(): at night and in the dark, ripe crops give an extra item 25% of the time."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Resonance with rabbit hide$(): sneak attacks and crits stack, the hoe gives extra crops 1.5 times as often.$(br2)Sneak up quietly, hit hard, leave without saying goodbye."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Armor$():$(br)2 - Dusk: night vision, in the dark you\u0027re noticed 25% closer.$(br)3 - Shadow: sculk can\u0027t hear you, +25% damage to a mob not targeting you.$(br)4 - [V] Cloak of darkness: 5 s of invisibility, mobs lose you. Cooldown 75 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Pairs$():$(br)+ Chorus Infusion - Shadow step: 2 s of invisibility after a pearl or chorus fruit.$(br)+ Sea Brine - Depth.$(br)+ Oil - Hush.$(br)+ Opalescent Ink - Penumbra: mobs within 12 blocks glow.$(br)+ Spider Venom - Black widow: back attacks poison for 3 s."
+                  }
+              ]
+}

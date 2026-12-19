@@ -1,0 +1,28 @@
+{
+    "parent":  "immersivesmithing:adamantium/peak",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:adamantium_heavy_chestplate"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.adamantium.native.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.adamantium.native.description"
+                                    },
+                    "frame":  "challenge",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "native_adamantium"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  250
+                }
+}

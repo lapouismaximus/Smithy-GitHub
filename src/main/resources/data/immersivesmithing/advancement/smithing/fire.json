@@ -1,0 +1,33 @@
+{
+    "parent":  "immersivesmithing:smithing/root",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:smithing_forge",
+                                 "components":  {
+                                                    "minecraft:block_state":  {
+                                                                                  "lit":  "true"
+                                                                              }
+                                                }
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.smithing.fire.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.smithing.fire.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "forge_lit"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  10
+                }
+}

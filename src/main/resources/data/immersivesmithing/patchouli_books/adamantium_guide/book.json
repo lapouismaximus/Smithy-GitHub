@@ -1,0 +1,12 @@
+{
+    "name": "item.immersivesmithing.adamantium_guide",
+    "landing_text": "guide.immersivesmithing.landing_adamantium",
+    "i18n": true,
+    "use_resource_pack": true,
+    "dont_generate_book": true,
+    "custom_book_item": "immersivesmithing:adamantium_guide",
+    "book_texture": "patchouli:textures/gui/book_brown.png",
+    "show_progress": false,
+    "subtitle": "guide.immersivesmithing.edition",
+    "version": 1
+}

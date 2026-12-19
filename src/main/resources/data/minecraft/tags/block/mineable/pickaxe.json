@@ -1,0 +1,15 @@
+{
+  "values": [
+    "immersivesmithing:smithing_anvil",
+    "immersivesmithing:smithing_forge",
+    "immersivesmithing:mithril_ore",
+    "immersivesmithing:deepslate_mithril_ore",
+    "immersivesmithing:casting_stand",
+    "immersivesmithing:melting_furnace",
+    "immersivesmithing:cooling_rack",
+    "immersivesmithing:firebrick_masonry",
+    "immersivesmithing:firebrick_wall",
+    "immersivesmithing:bloomery_tap",
+    "immersivesmithing:bloomery_tuyere"
+  ]
+}

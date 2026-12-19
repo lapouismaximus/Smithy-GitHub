@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "immersivesmithing:block/smithing_anvil" },
+    "facing=east":  { "model": "immersivesmithing:block/smithing_anvil", "y": 90 },
+    "facing=south": { "model": "immersivesmithing:block/smithing_anvil", "y": 180 },
+    "facing=west":  { "model": "immersivesmithing:block/smithing_anvil", "y": 270 }
+  }
+}

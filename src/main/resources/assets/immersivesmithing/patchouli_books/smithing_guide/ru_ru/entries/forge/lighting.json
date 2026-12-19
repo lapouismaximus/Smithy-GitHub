@@ -1,0 +1,34 @@
+{
+    "name":  "Розжиг",
+    "icon":  "minecraft:flint_and_steel",
+    "category":  "immersivesmithing:forge",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:multiblock",
+                      "name":  "Кузнечное место",
+                      "enable_visualize":  true,
+                      "multiblock":  {
+                                         "pattern":  [
+                                                         [
+                                                             "B0A"
+                                                         ]
+                                                     ],
+                                         "mapping":  {
+                                                         "0":  "immersivesmithing:smithing_forge[lit=true]",
+                                                         "B":  "immersivesmithing:bellows[facing=east]",
+                                                         "A":  "immersivesmithing:smithing_anvil[facing=north]"
+                                                     }
+                                     },
+                      "text":  "Мехи вплотную к горну, соплом к нему. И лучше под крышей: дождь гасит угли."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Уголь от искры не загорится, начинают с мелкого:$(br)$(l)1.$() Положи в горн $(l)растопку$(): четыре штуки бумаги или палок, в любой смеси.$(br)$(l)2.$() Насыпь сверху $(l)уголь$().$(br)$(l)3.$() Подожги растопку $(l)огнивом$().$(br)$(l)4.$() Качни мехи десять раз — и горн горит."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Тлеющая растопка долго не ждёт: секунд десять, и она гаснет. Не успел раздуть — клади новую и не ругай мехи, они не виноваты.$(br2)Есть и короткий путь. Щепоть $(l)огненного порошка$(), ПКМ по горну, поджигает уголь сразу, без растопки и мехов. Дорого, зато эффектно."
+                  }
+              ]
+}

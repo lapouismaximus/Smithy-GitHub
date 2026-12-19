@@ -1,0 +1,16 @@
+{
+    "name":  "Set or Pair",
+    "icon":  "immersivesmithing:adamantium_heavy_helmet",
+    "category":  "immersivesmithing:peak",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Adamantium armor has two paths:$(br)four pieces of one liquid: both set bonuses and the V ability;$(br)two liquids, two pieces each: both 2-piece bonuses and the pair property.$(br2)You can\u0027t have it all: there are four pieces, not six. We checked."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A pair\u0027s strength is the average over four pieces. If both liquids are native to adamantium (Fire Brew, Ink, Chorus Infusion, Nether\u0027s Lament), the pair is as strong as a set.$(br2)So choose by taste, not by strength."
+                  }
+              ]
+}

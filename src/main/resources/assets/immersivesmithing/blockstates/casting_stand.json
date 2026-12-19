@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "immersivesmithing:block/casting_stand" },
+    "facing=east": { "model": "immersivesmithing:block/casting_stand", "y": 90 },
+    "facing=south": { "model": "immersivesmithing:block/casting_stand", "y": 180 },
+    "facing=west": { "model": "immersivesmithing:block/casting_stand", "y": 270 }
+  }
+}

@@ -1,0 +1,28 @@
+{
+    "parent":  "immersivesmithing:mithril/master",
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:magma_cream"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.mithril.special.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.mithril.special.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "special_quench"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  75
+                }
+}

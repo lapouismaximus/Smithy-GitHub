@@ -1,0 +1,21 @@
+{
+    "name":  "Jelly",
+    "icon":  "minecraft:slime_ball",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  6,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:slime_ball",
+                      "text":  "$(l)Jelly$() is a slimeball in a tub of water. It is a $(l)catalyst$(): no armor set of its own, it works only in a pair.$(br2)$(l)Resonance$(): armadillo scute padding."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sword$(): +1 knockback, up to 2.5. With an armadillo scute on the grip, up to 3.$(br)$(l)Pickaxe$(): 50% of uses cost no durability, but no more than 90%.$(br)$(l)Axe$(): both the sword\u0027s knockback and the pickaxe\u0027s saved durability.$(br)$(l)Shovel and hoe$(): 50% of uses cost no durability."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Pairs$():$(br)+ Nether\u0027s Lament - Springy: fall damage -50%, knockback resistance +20%.$(br)+ Oil - Repel.$(br)+ Chorus Infusion - Rubber step: pearls don\u0027t hurt; from over 4 blocks you land unhurt and bounce half the height, sneaking - no bounce."
+                  }
+              ]
+}

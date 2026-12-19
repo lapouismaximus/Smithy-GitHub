@@ -1,0 +1,20 @@
+{
+    "name":  "Set Strength",
+    "icon":  "immersivesmithing:mithril_heavy_chestplate",
+    "category":  "immersivesmithing:sets",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The numbers in $(l:immersivesmithing:liquids/intro)chapter 5$(/l) are for strength ×1. A piece\u0027s strength is metal × armor type.$(br2)Metal: iron ×0.5, mithril ×1, adamantium ×1.6.$(br)Type: light ×1, medium ×1.25, heavy ×1.5.$(br2)Strength raises the bonuses and shortens the ability cooldown."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The metal\u0027s $(l)native liquid$(): ×1.25. For mithril that is Hoarfrost and Sea Brine, for adamantium Fire Brew and Ink, for both Chorus Infusion and Nether\u0027s Lament. Iron has none.$(br2)$(l)Padding resonance$() with the quench: ×1.2, and the padding\u0027s own bonus on that piece is doubled."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A set\u0027s strength is the average over all pieces of that liquid. One heavy adamantium chestplate among light iron won\u0027t change much.$(br2)Above ×2 strength grows half as fast and stops at ×2.6. Heavy adamantium in its native liquid with resonance would reach ×3.6, but nature knows when to stop."
+                  }
+              ]
+}

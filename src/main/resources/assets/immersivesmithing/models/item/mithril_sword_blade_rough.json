@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "immersivesmithing:item/mithril_sword_blade_rough" },
+  "overrides": [
+    { "predicate": { "immersivesmithing:altered": 1 }, "model": "immersivesmithing:item/mithril_sword_blade_rough_altered" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B B",
+    "BCB",
+    "BBB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:deepslate_bricks" },
+    "C": { "tag": "minecraft:coals" }
+  },
+  "result": { "id": "immersivesmithing:smithing_forge", "count": 1 }
+}

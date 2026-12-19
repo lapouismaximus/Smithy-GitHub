@@ -1,0 +1,19 @@
+{
+  "values": [
+    "immersivesmithing:iron_blank",
+    "immersivesmithing:small_iron_blank",
+    "immersivesmithing:mithril_blank",
+    "immersivesmithing:small_mithril_blank",
+    "immersivesmithing:adamantium_blank",
+    "immersivesmithing:small_adamantium_blank",
+    "immersivesmithing:large_iron_blank",
+    "immersivesmithing:large_mithril_blank",
+    "immersivesmithing:large_adamantium_blank",
+    "immersivesmithing:iron_reinforced_plate_unforged",
+    "immersivesmithing:iron_composite_plate_unforged",
+    "immersivesmithing:mithril_reinforced_plate_unforged",
+    "immersivesmithing:mithril_composite_plate_unforged",
+    "immersivesmithing:adamantium_reinforced_plate_unforged",
+    "immersivesmithing:adamantium_composite_plate_unforged"
+  ]
+}

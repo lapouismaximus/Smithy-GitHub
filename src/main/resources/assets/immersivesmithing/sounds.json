@@ -1,0 +1,34 @@
+{
+  "anvil_hit": {
+    "subtitle": "subtitles.immersivesmithing.anvil_hit",
+    "sounds": [
+      { "name": "immersivesmithing:anvil/hit11" },
+      { "name": "immersivesmithing:anvil/hit12" },
+      { "name": "immersivesmithing:anvil/hit13" }
+    ]
+  },
+  "workpiece_place": {
+    "subtitle": "subtitles.immersivesmithing.workpiece_place",
+    "sounds": [
+      { "name": "minecraft:random/anvil_land", "volume": 0.2, "pitch": 2.0 }
+    ]
+  },
+  "workpiece_take": {
+    "subtitle": "subtitles.immersivesmithing.workpiece_take",
+    "sounds": [
+      { "name": "minecraft:random/pop", "volume": 0.4, "pitch": 1.0 }
+    ]
+  },
+  "workpiece_complete": {
+    "subtitle": "subtitles.immersivesmithing.workpiece_complete",
+    "sounds": [
+      { "name": "minecraft:block/smithing_table/smithing_table1", "volume": 1.0, "pitch": 1.0 }
+    ]
+  },
+  "polish": {
+    "subtitle": "subtitles.immersivesmithing.polish",
+    "sounds": [
+      { "name": "minecraft:item.brush.brushing.generic", "type": "event", "volume": 0.6, "pitch": 1.4 }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+    "name":  "Рабочее место",
+    "icon":  "immersivesmithing:smithing_anvil",
+    "category":  "immersivesmithing:first_steps",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Добро пожаловать в кузницу! Здесь слиток становится киркой, мечом или нагрудником. Металл нужно раскалить, отковать, отжечь, отшлифовать, закалить и собрать.$(br2)Каждому шагу — своя глава. Перепрыгивать можно, но металл обид не прощает."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Записок три, по металлам. Эта книга — про $(l)железо$(): с него начинают и на нём учатся всему ремеслу.$(br2)В последней главе сказано, как сделать вторую книгу — про $(l)мифрил$(). А в мифриловой — как сделать третью, про $(l)адамантий$(). Да, книга учит делать книгу. Кузнецы — народ запасливый."
+                  },
+                  {
+                      "type":  "patchouli:multiblock",
+                      "name":  "Кузнечное место",
+                      "enable_visualize":  true,
+                      "multiblock":  {
+                                         "pattern":  [
+                                                         [
+                                                             "B0A"
+                                                         ]
+                                                     ],
+                                         "mapping":  {
+                                                         "0":  "immersivesmithing:smithing_forge[lit=true]",
+                                                         "B":  "immersivesmithing:bellows[facing=east]",
+                                                         "A":  "immersivesmithing:smithing_anvil[facing=north]"
+                                                     }
+                                     },
+                      "text":  "Горн, мехи у его бока и наковальня под рукой — с этого начинается любая кузница."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_forge",
+                      "text":  "$(l)Горн$() раскаляет металл. В нём греют заготовки перед ковкой, детали перед закалкой и тигель с железом."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:bellows",
+                      "text":  "$(l)Мехи$() ставь вплотную к горну, соплом к нему. Без них горн не разжечь и выше оранжевого жара не нагреть."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_anvil",
+                      "text":  "$(l)Наковальню$() ставь в паре шагов от горна: металл остывает, пока ты любуешься видом."
+                  }
+              ]
+}

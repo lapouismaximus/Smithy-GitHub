@@ -1,0 +1,31 @@
+{
+    "name":  "Casting",
+    "icon":  "immersivesmithing:casting_stand",
+    "category":  "immersivesmithing:casting",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:casting_stand",
+                      "text":  "The $(l)casting stand$(): a frame for the crucible on top, a sand mould at the back."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Fill the mould with sand: right-click with any sand. Then press an $(l)imprint$() into it: right-click with an ingot or a wooden blank form. What you press in is what gets cast.$(br2)A broom wipes the imprint, a shovel empties the sand."
+                  },
+                  {
+                      "type":  "patchouli:stonecutting",
+                      "recipe":  "immersivesmithing:blank_form",
+                      "recipe2":  "immersivesmithing:large_blank_form",
+                      "text":  "Wooden $(l)blank forms$(), small, regular and large, are cut on a stonecutter from a stripped log."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Put a crucible of liquid metal on the stand with tongs and right-click with an empty hand: the metal flows into the mould.$(br2)An ingot or a blank takes an ingot of metal, a small blank half, a large one two. Not enough metal? The stand won\u0027t pour: a large blank needs the whole crucible."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Once the casting sets, take it out with tongs, or by hand once cooled.$(br2)Put a hot casting on the cooling rack and grab the next one. A good foundry runs like clockwork, only hotter."
+                  }
+              ]
+}

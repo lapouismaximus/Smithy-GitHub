@@ -1,0 +1,7 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": ["PPP", "P P"],
+    "key": { "P": { "item": "minecraft:paper" } },
+    "result": { "id": "immersivesmithing:padding_pattern_helmet", "count": 1 }
+}

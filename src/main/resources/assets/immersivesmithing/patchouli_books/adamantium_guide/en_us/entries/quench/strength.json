@@ -1,0 +1,16 @@
+{
+    "name":  "Armor Strength",
+    "icon":  "immersivesmithing:adamantium_heavy_chestplate",
+    "category":  "immersivesmithing:quench",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "In armor, though, adamantium gives ×1.6, the strongest of all. Piece strength (light, medium, heavy):$(br)other liquid: ×1.6, ×2, ×2.2;$(br)native: ×2, ×2.25, ×2.5;$(br)native with resonance: ×2.2, ×2.5, ×2.6.$(br2)Nothing goes above ×2.6."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Padding resonance for the native liquids:$(br)Fire Brew: iron chainmail;$(br)Ink: phantom membrane;$(br)Chorus Infusion: phantom membrane;$(br)Nether\u0027s Lament: adamantium chainmail.$(br2)Yes, iron chainmail under adamantium. Fire Brew doesn\u0027t care; it\u0027s no snob."
+                  }
+              ]
+}

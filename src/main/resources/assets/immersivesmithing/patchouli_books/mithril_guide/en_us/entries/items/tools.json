@@ -1,0 +1,25 @@
+{
+    "name":  "Tools and Weapons",
+    "icon":  "immersivesmithing:mithril_pickaxe",
+    "category":  "immersivesmithing:items",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mithril parts are forged from the same blanks as iron ones and assembled on the same table with the same handle. Only the metal changes, and everything else with it.$(br2)Yes, you\u0027ll have to forge the pickaxe again. No, the old one won\u0027t be offended."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "How mithril beats iron:$(br)it mines everything a diamond pickaxe does, and even faster;$(br)it lasts many times longer than iron, though not as long as diamond;$(br)it cuts and chops harder than iron;$(br)it enchants almost like gold, and gold never dreamed of being this tough."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A mithril sword, pickaxe, axe, shovel and hoe are made from the same parts: a working part and a handle, plus a guard and pommel for the sword and a wedge for the rest.$(br2)Parts are polished, annealed and quenched at mithril heat. The scale will tell you."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:mithril_repair_kit",
+                      "text":  "A $(l)mithril repair kit$() is made from leather and mithril ingots. It repairs mithril items just as the iron kit repairs iron ones."
+                  }
+              ]
+}

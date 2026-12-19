@@ -1,0 +1,6 @@
+{
+  "parent": "immersivesmithing:block/smithing_forge",
+  "textures": {
+    "coals": "immersivesmithing:block/smithing_forge_ash_lit"
+  }
+}

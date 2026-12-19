@@ -1,0 +1,28 @@
+{
+    "name":  "Catalysts",
+    "icon":  "immersivesmithing:mithril_light_boots",
+    "category":  "immersivesmithing:pairs",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Jelly, Mead, Opalescent Ink and Spider Venom have no set of their own: no 2- and 3-piece bonuses, no ability. These are $(l)catalysts$(): they open up only in a pair with a main liquid.$(br2)And suddenly the armor remembers it can do something more."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Springy$(): Jelly + Nether\u0027s Lament. Softer falls, less knockback.$(br2)$(l)Repel$(): Jelly + Dark Oil. Whoever hits you up close is knocked back.$(br2)$(l)Rubber step$(): Jelly + Chorus Infusion. Pearls don\u0027t hurt, and you bounce off high falls."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Honey cordial$(): Mead + Cold Water. Food fills you more.$(br2)$(l)Mulled mead$(): Mead + Fire Brew. Eat and gain fire resistance; you don\u0027t freeze.$(br2)$(l)Healing honey$(): Mead + Nether\u0027s Lament. Eat and regenerate.$(br2)$(l)Penumbra$(): Opalescent Ink + Ink. Mobs around you glow."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Deep lantern$(): Opalescent Ink + Sea Brine. Night vision and glowing mobs under water.$(br2)$(l)Aurora$(): Opalescent Ink + Hoarfrost. In the dark a flash lights up and slows foes.$(br2)$(l)Black widow$(): Spider Venom + Ink. Back attacks poison."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Toxic grease$(): Spider Venom + Dark Oil. Whoever hits you up close is poisoned.$(br2)$(l)Immunity$(): Spider Venom + Nether\u0027s Lament. Poison does nothing, wither is shorter.$(br2)Two catalysts together make no pair: they need a main liquid to hold on to."
+                  }
+              ]
+}

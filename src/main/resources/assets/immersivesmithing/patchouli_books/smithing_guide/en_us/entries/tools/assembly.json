@@ -1,0 +1,24 @@
+{
+    "name":  "Assembly and Disassembly",
+    "icon":  "immersivesmithing:iron_pickaxe_head",
+    "category":  "immersivesmithing:tools",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A $(l)tool$() is made of three parts: a head, a wedge and a handle. A $(l)sword$() is made of four: a blade, a guard, a grip and a pommel.$(br2)Drag parts onto the table with the mouse; the table decides where they go. Hover over a part and a plaque shows what it is and how good it is."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Once the item comes together, the table shows what you will get: durability, quench bonuses, and every trouble from unpolished and unquenched parts. Press \"Assemble\".$(br2)Don\u0027t like it? Rearrange. A part can be dragged back down or moved around the table. The table is patient, unlike the forge."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "An item\u0027s durability adds up from everything that went into it: the quench of each part, the polish and the material of the handle or grip.$(br2)So an item made of good parts and one made of whatever was lying around are two different things, even if they look alike. The plaque shows the difference before it is too late."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "What is assembled can be $(l)taken apart$(). Put the item in the middle of an empty table and press \"Disassemble\": the parts come back.$(br2)The wear goes into the working part and returns when you assemble the item again. That is how you swap a handle without losing a quenched head. Heads are forever; handles come and go."
+                  }
+              ]
+}

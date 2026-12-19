@@ -1,0 +1,25 @@
+{
+    "name":  "Clay Crucible",
+    "icon":  "immersivesmithing:crucible",
+    "category":  "immersivesmithing:casting",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:raw_crucible",
+                      "text":  "An $(l)unfired clay crucible$() is shaped from clay. Put it on the forge coals and keep it in the heat: it fires and becomes a real crucible."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Right-click the crucible to step up to it and fill it with powders, from your bag or from jars nearby.$(br2)$(l)Iron ore dust and coal dust$(), one of each, make two iron ingots. Two ingots from one ore: that is what all the fuss with the mortar is for."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The crucible also remelts finished $(l)ingots$(), up to two at a time, and $(l)scrap$(): two pieces make an ingot, one makes half. That is how even what cracked in the tub comes back into use.$(br2)The crucible is handled with tongs. Shift + right-click with an empty hand picks up a cooled crucible with everything in it."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Put the filled crucible on the forge with tongs and pump the bellows up to white heat: iron melts only at the very limit of the forge. Without bellows you\u0027ll wait for a melt forever.$(br2)The melt stays liquid while the crucible is hot. Set solid? No matter: heat it again and the metal flows once more."
+                  }
+              ]
+}

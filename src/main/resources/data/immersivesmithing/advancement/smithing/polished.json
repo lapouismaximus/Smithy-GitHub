@@ -1,0 +1,31 @@
+{
+    "parent":  "immersivesmithing:smithing/annealed",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:iron_pickaxe_head",
+                                 "components":  {
+                                                    "minecraft:custom_model_data":  1
+                                                }
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.smithing.polished.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.smithing.polished.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "polished"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  20
+                }
+}

@@ -1,0 +1,20 @@
+{
+    "name":  "Quenching Armor",
+    "icon":  "immersivesmithing:quench_tub",
+    "category":  "immersivesmithing:armor",
+    "sortnum":  3,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Plates are quenched like parts: $(l:immersivesmithing:annealing/annealing)annealing$(/l), then $(l:immersivesmithing:temper/quenching)quenching$(/l). Quenching adds durability to the armor.$(br2)Quench the plate that goes into the armor now: a plain one for light, reinforced for medium, composite for heavy."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A quenched plate can\u0027t be welded any more: the table won\u0027t put it next to borax or amethyst. Weld and work it first, then quench.$(br2)One armor piece, one liquid: both plates and the base must be quenched in the same thing, or the table won\u0027t assemble it."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Water or oil is up to you; the rules are the same as for parts. But there are liquids that dye armor and give a whole set special powers.$(br2)Those are in the mithril book. How to make it is in the last chapter."
+                  }
+              ]
+}

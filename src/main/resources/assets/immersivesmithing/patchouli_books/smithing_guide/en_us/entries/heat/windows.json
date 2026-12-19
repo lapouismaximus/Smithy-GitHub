@@ -1,0 +1,26 @@
+{
+    "name":  "Windows",
+    "icon":  "immersivesmithing:smithing_hammer",
+    "category":  "immersivesmithing:heat",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Every job has its own heat, and the scale marks it with brackets, called $(l)windows$():$(br)$(2)green$() on top: you can forge;$(br)$(6)amber$() on top: the annealing window;$(br)$(9)blue$() below: the quenching window;$(br)$(f)white$() tick: what the forge gives right now."
+                  },
+                  {
+                      "type":  "immersivesmithing:heat_demo",
+                      "item":  "immersivesmithing:iron_blank",
+                      "windows":  "true",
+                      "text":  "$(2)Forging$(), $(6)annealing$() and $(9)quenching$() windows of iron."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(2)Forging$() starts at red heat. The window is widest at orange: there a strike forgives more. Hitting dull red metal only blunts the hammer.$(br2)$(6)Annealing$() is a narrow window within red heat. Overheat past it and the annealing is lost: start over."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(9)Quenching$() is lower still, at the border of dull red and red. Drop the part in the tub while it is in the window.$(br2)The annealing and quenching windows are narrow, so the scale is stretched around them: hard to miss if you watch the marker, not the clouds."
+                  }
+              ]
+}

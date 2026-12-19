@@ -1,0 +1,28 @@
+{
+    "parent":  "immersivesmithing:smithing/assembled",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:casting_stand"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.smithing.cast.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.smithing.cast.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "cast"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  40
+                }
+}

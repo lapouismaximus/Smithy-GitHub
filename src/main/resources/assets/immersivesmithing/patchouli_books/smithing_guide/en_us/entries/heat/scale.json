@@ -1,0 +1,26 @@
+{
+    "name":  "The Heat Scale",
+    "icon":  "immersivesmithing:iron_blank",
+    "category":  "immersivesmithing:heat",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "There is no thermometer in a smithy: heat is read by the colour of the metal. Look at something hot, and a $(l)heat scale$() appears under it: a bar from cold grey to white, with a marker showing where the metal is now.$(br2)The colours run from cold to hot: learn them, and the metal will tell you what it wants."
+                  },
+                  {
+                      "type":  "immersivesmithing:heat_demo",
+                      "item":  "immersivesmithing:iron_blank",
+                      "windows":  "false",
+                      "text":  "A blank glows up to white and cools back to grey."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Cold$(): grey, safe to pick up by hand.$(br)$(l)Hot$(): looks just as grey, but you can\u0027t touch it any more. The sneakiest colour: it looks innocent, and your fingers sulk for ages afterwards.$(br)$(l)Dull red$(): the first glow.$(br)$(l)Red heat$(): from here iron starts to give to the hammer."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Orange$(): the best heat for forging iron.$(br)$(l)Yellow$(): the metal glows bright enough to read by.$(br)$(l)White$(): the limit for iron. Above it, iron $(l:immersivesmithing:forge/hazards)burns$(/l).$(br2)The brighter the metal, the less it waits. A white-hot blank is no excuse to pop out for a pie."
+                  }
+              ]
+}

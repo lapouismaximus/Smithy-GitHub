@@ -1,0 +1,26 @@
+{
+    "name":  "Quartz Crucible and Furnace",
+    "icon":  "immersivesmithing:melting_furnace",
+    "category":  "immersivesmithing:next_book",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mithril needs a $(l)quartz crucible$() and a $(l)melting furnace$(). Both need $(l)quartz clay$(): quartz dust and clay ground together in the mortar. Quartz is ground there too.$(br2)Fire quartz clay in an ordinary furnace and you get a $(l)firebrick$()."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:melting_furnace",
+                      "text":  "The $(l)melting furnace$(): eight firebricks around a blast furnace. It is for crucibles only."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Light it like the forge: kindling, coal, flint and steel, and bellows at the firebox. Right-click by hand opens and closes the door; tongs put in and take out the crucible.$(br2)Coal with bellows gets it hot enough for mithril. An open door lets the heat out: don\u0027t leave it wide open."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:raw_quartz_crucible",
+                      "text":  "An $(l)unfired quartz crucible$() is shaped from quartz clay. It is fired in the melting furnace with bellows: the forge can\u0027t get that hot."
+                  }
+              ]
+}

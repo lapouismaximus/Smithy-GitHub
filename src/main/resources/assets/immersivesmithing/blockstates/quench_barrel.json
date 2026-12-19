@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "kind=sand,sand=false": { "model": "immersivesmithing:block/quench_barrel" },
+    "kind=red_sand,sand=false": { "model": "immersivesmithing:block/quench_barrel" },
+    "kind=soul_sand,sand=false": { "model": "immersivesmithing:block/quench_barrel" },
+    "kind=sand,sand=true": { "model": "immersivesmithing:block/quench_barrel_sand" },
+    "kind=red_sand,sand=true": { "model": "immersivesmithing:block/quench_barrel_red_sand" },
+    "kind=soul_sand,sand=true": { "model": "immersivesmithing:block/quench_barrel_soul_sand" }
+  }
+}

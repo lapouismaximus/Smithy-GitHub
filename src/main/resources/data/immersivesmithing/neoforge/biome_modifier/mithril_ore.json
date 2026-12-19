@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [ "immersivesmithing:ore_mithril_small", "immersivesmithing:ore_mithril_buried", "immersivesmithing:ore_mithril_large" ],
+  "step": "underground_ores"
+}

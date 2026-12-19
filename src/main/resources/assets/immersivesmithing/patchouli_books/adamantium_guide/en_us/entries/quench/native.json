@@ -1,0 +1,16 @@
+{
+    "name":  "Native Liquids",
+    "icon":  "minecraft:magma_cream",
+    "category":  "immersivesmithing:quench",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The liquids are the same as in the mithril book: recipes, properties, sets and pairs are in its chapters 5-7. Here is only what adamantium changes.$(br2)$(l)Adamantium\u0027s native liquids$(): Fire Brew and Ink. Chorus Infusion and Nether\u0027s Lament are native to both mithril and adamantium."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "In tools and weapons the metal doesn\u0027t change a liquid\u0027s strength: only the temper grade matters. So the mithril book\u0027s numbers hold for adamantium too. An adamantium pickaxe quenches just like a mithril one; it simply lasts longer.$(br2)Nether\u0027s Lament, as before, takes only mithril and adamantium."
+                  }
+              ]
+}

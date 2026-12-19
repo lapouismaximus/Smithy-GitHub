@@ -1,0 +1,16 @@
+{
+    "name":  "A Master\u0027s Tools",
+    "icon":  "immersivesmithing:adamantium_pickaxe",
+    "category":  "immersivesmithing:peak",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "In tools the metal doesn\u0027t change a liquid\u0027s strength, but the temper grade does: Grandmaster gives ×1.8.$(br2)A pickaxe in Fire Brew with a blaze rod: ore keeps smelting right at the face.$(br)An axe in Opalescent Ink: the whole tree falls, and at night it gives experience too."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Any tool in Chorus Infusion: drops go straight to your bag.$(br)A sword or pickaxe in Nether\u0027s Lament: they mend themselves while you work.$(br2)And finally: guards, pommels and wedges are quenched too. A liquid in a minor part adds a quarter of its strength."
+                  }
+              ]
+}

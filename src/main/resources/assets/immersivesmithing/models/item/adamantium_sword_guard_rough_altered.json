@@ -1,0 +1,4 @@
+{
+  "parent": "immersivesmithing:item/altered_part",
+  "textures": { "particle": "immersivesmithing:item/adamantium_sword_guard_rough" }
+}

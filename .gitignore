@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+out/
+bin/
+
+# Run directories
+run/
+runs/
+src/generated/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+
+# Logs and crash dumps
+*.log
+hs_err_pid*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Design notes and previews (local only, full of spoilers)
+design/

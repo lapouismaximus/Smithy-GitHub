@@ -1,0 +1,6 @@
+{
+  "parent": "immersivesmithing:block/quench_barrel",
+  "overrides": [
+    { "predicate": { "immersivesmithing:sand": 1 }, "model": "immersivesmithing:block/quench_barrel_sand" }
+  ]
+}

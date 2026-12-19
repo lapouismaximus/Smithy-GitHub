@@ -1,0 +1,25 @@
+{
+    "type": "immersivesmithing:anvil_forging",
+    "ingredient": { "item": "immersivesmithing:mithril_blank" },
+    "pattern": [
+        [
+            "                ",
+            "                ",
+            "                ",
+            "       ##       ",
+            "     ######     ",
+            "   ##########   ",
+            " ############## ",
+            "################",
+            "################",
+            " ############## ",
+            "   ##########   ",
+            "     ######     ",
+            "       ##       ",
+            "                ",
+            "                ",
+            "                "
+        ]
+    ],
+    "result": { "id": "immersivesmithing:mithril_chainmail_sheet" }
+}

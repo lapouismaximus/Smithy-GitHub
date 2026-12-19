@@ -1,0 +1,25 @@
+{
+    "name":  "Dark Oil",
+    "icon":  "immersivesmithing:oil_bucket",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:oil_bucket",
+                      "text":  "$(l)Dark Oil$() is a bucket of oil from the mortar, any four seeds. Parts crack less in oil than in water.$(br2)$(l)Resonance$(): leather padding."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sword, pickaxe, axe, shovel, hoe$(): +5% durability, +1% from a minor part.$(br2)Oil burns nobody and poisons nobody. The item just lasts longer, and the smith sleeps better."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Armor$():$(br)2 - Lubricated: forged armor doesn\u0027t slow you, plus up to +6% speed.$(br)3 - Slippery: a 12% chance a melee hit glances off harmlessly.$(br)4 - [V] Oil slick: radius 3 for 6 s, mobs stick and slide, fire sets it alight. Cooldown 45 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Pairs$():$(br)+ Water - Emulsion.$(br)+ Fire Brew - Burning oil: burning mobs take +15% damage from your hits.$(br)+ Ink - Hush: back attacks +30%.$(br)+ Jelly - Repel: melee attackers are knocked back.$(br)+ Spider Venom - Toxic grease: melee attackers are poisoned."
+                  }
+              ]
+}

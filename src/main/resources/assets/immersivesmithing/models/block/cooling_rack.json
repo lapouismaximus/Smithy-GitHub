@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": { "particle": "minecraft:block/smooth_stone", "plate_top": "minecraft:block/smooth_stone", "plate_side": "immersivesmithing:block/stone_plate_side" },
+  "elements": [
+    { "from": [0, 0, 0], "to": [16, 4, 16],
+      "faces": {
+        "north": { "uv": [0, 12, 16, 16], "texture": "#plate_side" },
+        "south": { "uv": [0, 12, 16, 16], "texture": "#plate_side" },
+        "east": { "uv": [0, 12, 16, 16], "texture": "#plate_side" },
+        "west": { "uv": [0, 12, 16, 16], "texture": "#plate_side" },
+        "up": { "texture": "#plate_top" },
+        "down": { "texture": "#plate_top", "cullface": "down" }
+      } }
+  ]
+}

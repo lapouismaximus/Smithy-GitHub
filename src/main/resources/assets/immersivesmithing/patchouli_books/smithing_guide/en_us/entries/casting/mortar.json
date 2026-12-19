@@ -1,0 +1,25 @@
+{
+    "name":  "Mortar",
+    "icon":  "immersivesmithing:mortar",
+    "category":  "immersivesmithing:casting",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "You can\u0027t forge a blank out of thin air: it is cast from metal, from $(l)ore$(), scrap or finished ingots.$(br2)The path: put the metal in a clay crucible, melt it right on the forge, and pour the melt into a sand mould. Ore is ground in a mortar first. A smith is never in a hurry."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:mortar",
+                      "text":  "The $(l)mortar$() grinds ore, coal and everything else that later goes into a crucible or a jar."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Right-click the mortar to step up to it. Drag in up to four ingredients, hold left-click and move the mouse up and down until the pestle has done its job.$(br2)Take the powder by hand or pour it into a $(l)jar$() nearby. You can grind for ages, but we don\u0027t recommend it: the neighbours won\u0027t appreciate it."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "What an iron smithy grinds:$(br)$(l)raw iron$(): iron ore dust;$(br)$(l)coal$(): coal dust;$(br)$(l)calcite and bone meal$(): borax;$(br)$(l)amethyst$(): amethyst dust;$(br)$(l)any four seeds$(): a bucket of oil; scoop it with an empty bucket, Shift + right-click."
+                  }
+              ]
+}

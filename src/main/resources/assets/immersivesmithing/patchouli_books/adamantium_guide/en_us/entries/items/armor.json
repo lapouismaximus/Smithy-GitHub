@@ -1,0 +1,21 @@
+{
+    "name":  "Adamantium Armor",
+    "icon":  "immersivesmithing:adamantium_light_chestplate",
+    "category":  "immersivesmithing:items",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Armor is made just like mithril: padding, plates, assembly. Plates are forged from a large adamantium blank and welded with blaze powder.$(br2)Any adamantium armor beats any mithril armor: even light beats heavy mithril."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "What makes it good:$(br)it takes hits better than anything in the game and softens heavy blows;$(br)less knockback, even the light one;$(br)it lasts longer than netherite;$(br)it doesn\u0027t burn in lava.$(br2)The price is weight. Medium and heavy slow your step like iron: mithril\u0027s lightness didn\u0027t pass to adamantium."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:adamantium_chainmail_sheet",
+                      "text":  "$(l)Adamantium chainmail$() is forged from an adamantium blank and sewn into padding: +1 armor, +1 toughness, +5% knockback resistance. It resonates with Nether\u0027s Lament."
+                  }
+              ]
+}

@@ -1,0 +1,21 @@
+{
+    "name":  "Casting",
+    "icon":  "immersivesmithing:casting_stand",
+    "category":  "immersivesmithing:soul_sand",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:soul_sand",
+                      "text":  "Adamantium is cast only in a $(l)soul sand$() mold. Fill the casting stand with it (right-click with sand) and press in an ingot or a wooden blank form, just as with iron."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Adamantium won\u0027t accept ordinary or red sand: the stand will refuse to pour.$(br2)And pour without delay. Adamantium stays liquid far shorter than mithril and sets right in the crucible while you look for a stand. Set already? No problem: put the crucible back in the furnace. Only blaze coal isn\u0027t endless, and patience even less so."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Tip: set up soul sand stands by the furnace ahead of time, one for each form you need: ingot, blank, small and large blank. Let them wait for their moment.$(br2)When the adamantium is ready, there\u0027s no time to run around."
+                  }
+              ]
+}

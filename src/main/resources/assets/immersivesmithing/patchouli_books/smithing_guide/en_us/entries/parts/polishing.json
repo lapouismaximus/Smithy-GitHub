@@ -1,0 +1,25 @@
+{
+    "name":  "Polishing",
+    "icon":  "immersivesmithing:polishing_stone",
+    "category":  "immersivesmithing:parts",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:polishing_stone",
+                      "text":  "A $(l)polishing stone$() polishes by hand, no workbench needed. No grinder, no whetstone: just the stone and patience."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Take the stone in one hand and an unpolished part in the other, and hold right-click for ten seconds. The part brightens and becomes $(l)polished$().$(br2)Let go early and you start over. In a stack, one part is polished at a time, so polish a stack with a good story to listen to."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The stone wears down over time. Keep a spare on the tool rack so you don\u0027t have to run off mid-job.$(br2)The golden rule: $(l)polish first, quench second$(). The stone won\u0027t bite quenched metal. Rushed and quenched an unpolished part? It stays that way, rough and resentful."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The best time to polish is right after annealing, while the part has cooled and is waiting for the tub. Polishing doesn\u0027t undo the annealing.$(br2)Holding a hot part in your hand is a bad idea: it burns. So polish cooled metal, and your fingers stay whole."
+                  }
+              ]
+}

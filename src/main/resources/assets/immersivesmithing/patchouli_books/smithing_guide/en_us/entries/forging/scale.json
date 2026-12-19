@@ -1,0 +1,25 @@
+{
+    "name":  "Scale, Borax and Blaze Powder",
+    "icon":  "immersivesmithing:wire_brush",
+    "category":  "immersivesmithing:forging",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "In the forge, hot metal grows $(l)scale$(), a dark crust. The hotter it is, the faster: at white heat it grows before your eyes. While the crust is on, you can\u0027t forge.$(br2)Scale comes off with a $(l)wire brush$(): right-click the metal on the anvil. A few strokes and the metal shines like a diamond. Humming is optional."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Strikes knock scale off in flakes, and it piles up on the anvil. Fill the anvil to the brim and forging stops until you sweep: hold right-click on the anvil with a $(l)broom$().$(br2)Brushing and sweeping are dull, but hammering on a crust is duller still. The brush and broom recipes are in $(l:immersivesmithing:first_steps/hand_tools)Hand Tools$(/l)."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:borax",
+                      "text":  "$(l)Borax$() keeps scale from growing. Sprinkle it on clean metal on the anvil, and for a while no crust forms in the forge. The metal must glow at least dull red."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Borax is ground in a mortar from calcite and bone meal and kept in a $(l)jar$() by the anvil.$(br2)$(l)Blaze powder$() is stronger than borax: no need to brush the scale off first. It burns the crust away, warms the metal and guards it from new scale. It won\u0027t let the metal burn. Pricier, but faster."
+                  }
+              ]
+}

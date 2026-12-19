@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "immersivesmithing:block/crucible", "y": 0 },
+    "facing=east": { "model": "immersivesmithing:block/crucible", "y": 90 },
+    "facing=south": { "model": "immersivesmithing:block/crucible", "y": 180 },
+    "facing=west": { "model": "immersivesmithing:block/crucible", "y": 270 }
+  }
+}

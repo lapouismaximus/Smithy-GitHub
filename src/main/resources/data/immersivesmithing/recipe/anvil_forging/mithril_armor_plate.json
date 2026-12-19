@@ -1,0 +1,25 @@
+{
+    "type": "immersivesmithing:anvil_forging",
+    "ingredient": { "item": "immersivesmithing:large_mithril_blank" },
+    "pattern": [
+        [
+            "                ",
+            "                ",
+            "                ",
+            "       ##       ",
+            "     ######     ",
+            "   ##########   ",
+            " ############## ",
+            "################",
+            "################",
+            " ############## ",
+            "   ##########   ",
+            "     ######     ",
+            "       ##       ",
+            "                ",
+            "                ",
+            "                "
+        ]
+    ],
+    "result": { "id": "immersivesmithing:mithril_armor_plate_rough" }
+}

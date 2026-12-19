@@ -1,0 +1,17 @@
+{
+    "name":  "Отжиг",
+    "icon":  "immersivesmithing:quench_barrel",
+    "category":  "immersivesmithing:soul_sand",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:quench_barrel",
+                      "text":  "Отжигают адамантий тоже только в песке душ. Засыпь его в $(l)бочку для отжига$() (ПКМ песком). Обычный песок из пустой бочки сначала высыпь лопатой."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Хорошая новость: песок душ подходит и железу с мифрилом. Одна бочка с ним закроет все отжиги в кузнице, а обычный песок можно вернуть на пляж.$(br2)Сам отжиг тот же: деталь кладут на жаре отжига, и она медленно остывает в песке. Окно отжига — в $(l:immersivesmithing:adamantium/heat)главе 1$(/l)."
+                  }
+              ]
+}

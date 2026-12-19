@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["I I", "I I", "BBB"],
+  "key": { "I": { "tag": "c:ingots/iron" }, "B": { "item": "minecraft:smooth_stone_slab" } },
+  "result": { "id": "immersivesmithing:casting_stand", "count": 1 }
+}

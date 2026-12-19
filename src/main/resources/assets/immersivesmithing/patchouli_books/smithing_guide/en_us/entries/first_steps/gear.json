@@ -1,0 +1,22 @@
+{
+    "name":  "Apron and Gloves",
+    "icon":  "immersivesmithing:smithing_apron",
+    "category":  "immersivesmithing:first_steps",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_apron",
+                      "text":  "The $(l)apron$() is a smith\u0027s best friend. In it you see at once how hot the metal is, whether it will burn your hand, how much fuel is left and whether the work is done."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_gloves",
+                      "text":  "In $(l)gloves$() metal doesn\u0027t burn in your bag, and until it glows you can pick it up by hand. Your fingers will thank you."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The apron\u0027s hints show when you look at a forge, anvil, furnace or crucible.$(br2)Gloves also speed up annealing and keep the rain from cooling hot metal in your bag. But metal at forging heat is taken only with tongs, gloves or not: gloves are leather, not magic."
+                  }
+              ]
+}

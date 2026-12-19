@@ -1,0 +1,17 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "immersivesmithing:block/assembly_wood",
+    "wood": "immersivesmithing:block/assembly_wood",
+    "ruler": "immersivesmithing:block/assembly_ruler_wood",
+    "brass": "immersivesmithing:block/assembly_brass"
+  },
+  "elements": [
+    { "from": [6.75, 0, 2.5], "to": [9.25, 1.5, 5], "faces": { "north": { "texture": "#brass" }, "south": { "texture": "#brass" }, "east": { "texture": "#brass" }, "west": { "texture": "#brass" }, "up": { "texture": "#brass" }, "down": { "texture": "#brass" } } },
+    { "from": [7.4, 1.5, 3.1], "to": [8.6, 2.4, 4.3], "faces": { "north": { "texture": "#brass" }, "south": { "texture": "#brass" }, "east": { "texture": "#brass" }, "west": { "texture": "#brass" }, "up": { "texture": "#brass" }, "down": { "texture": "#brass" } } },
+    { "from": [7.4, 0.1, 4.6], "to": [8.6, 1.1, 12.5], "rotation": { "angle": 22.5, "axis": "y", "origin": [8, 0, 4] }, "faces": { "north": { "texture": "#wood" }, "south": { "texture": "#wood" }, "east": { "texture": "#wood" }, "west": { "texture": "#wood" }, "up": { "texture": "#wood" }, "down": { "texture": "#wood" } } },
+    { "from": [7.6, 0.1, 12.5], "to": [8.4, 0.8, 14.5], "rotation": { "angle": 22.5, "axis": "y", "origin": [8, 0, 4] }, "faces": { "north": { "texture": "#brass" }, "south": { "texture": "#brass" }, "east": { "texture": "#brass" }, "west": { "texture": "#brass" }, "up": { "texture": "#brass" }, "down": { "texture": "#brass" } } },
+    { "from": [7.4, 0.1, 4.6], "to": [8.6, 1.1, 12.5], "rotation": { "angle": -22.5, "axis": "y", "origin": [8, 0, 4] }, "faces": { "north": { "texture": "#wood" }, "south": { "texture": "#wood" }, "east": { "texture": "#wood" }, "west": { "texture": "#wood" }, "up": { "texture": "#wood" }, "down": { "texture": "#wood" } } },
+    { "from": [7.6, 0.1, 12.5], "to": [8.4, 0.8, 14.5], "rotation": { "angle": -22.5, "axis": "y", "origin": [8, 0, 4] }, "faces": { "north": { "texture": "#brass" }, "south": { "texture": "#brass" }, "east": { "texture": "#brass" }, "west": { "texture": "#brass" }, "up": { "texture": "#brass" }, "down": { "texture": "#brass" } } }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+    "name":  "Hand Tools",
+    "icon":  "immersivesmithing:smithing_hammer",
+    "category":  "immersivesmithing:first_steps",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_tongs",
+                      "text":  "Hot metal is never taken with bare hands; that is what $(l)tongs$() are for. They hold one thing: a blank, a part, an ingot or a crucible."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Right-click the forge, anvil or a rack with tongs to take or put down. Shift + right-click opens the tongs.$(br2)$(l)Careful!$() Red-hot metal in your bag burns: while it is hot you lose health, and the hotter it is, the more. Metal in tongs doesn\u0027t burn, and $(l)gloves$() protect you from hot metal in your bag too."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_hammer",
+                      "text":  "The $(l)hammer$() is the smith\u0027s main tool. A hot blank on the anvil, right-click it with the hammer, and forging begins."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Strike only hot metal: cold metal won\u0027t give to the hammer no matter how hard you pound. The neighbours will notice the effort; the blank won\u0027t.$(br2)Where to strike and how to keep the rhythm is in the forging chapter. For now remember: hammer in one hand, patience in the other."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:wire_brush",
+                      "text":  "In the forge, metal grows $(l)scale$(). Before forging it is removed with a $(l)wire brush$(): right-click the blank on the anvil."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:broom",
+                      "text":  "Knocked-off scale falls onto the anvil. Sweep it off with a $(l)broom$(): hold right-click on the anvil."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A smithy isn\u0027t a parlour, but it isn\u0027t a dump either. Sweep after every blank: a clean anvil is nicer to work on, and scale doesn\u0027t crunch underfoot.$(br2)Don\u0027t feel sorry for the scale; it has done its job. A good smith sweeps more often than they brag, and they brag a lot."
+                  }
+              ]
+}

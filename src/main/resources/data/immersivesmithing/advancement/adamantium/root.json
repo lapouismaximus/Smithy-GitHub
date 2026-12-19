@@ -1,0 +1,29 @@
+{
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:adamantium_guide"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.adamantium.root.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.adamantium.root.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  false,
+                    "announce_to_chat":  false,
+                    "background":  "minecraft:textures/block/blackstone.png"
+                },
+    "criteria":  {
+                     "has_0":  {
+                                   "trigger":  "minecraft:inventory_changed",
+                                   "conditions":  {
+                                                      "items":  [
+                                                                    {
+                                                                        "items":  "immersivesmithing:adamantium_guide"
+                                                                    }
+                                                                ]
+                                                  }
+                               }
+                 }
+}

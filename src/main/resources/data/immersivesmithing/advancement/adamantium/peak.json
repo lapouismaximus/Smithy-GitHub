@@ -1,0 +1,28 @@
+{
+    "parent":  "immersivesmithing:adamantium/soul_cast",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:adamantium_sword"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.adamantium.peak.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.adamantium.peak.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "assembled_adamantium"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  200
+                }
+}

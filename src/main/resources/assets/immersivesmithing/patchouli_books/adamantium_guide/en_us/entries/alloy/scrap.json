@@ -1,0 +1,17 @@
+{
+    "name":  "Scrap and Dust",
+    "icon":  "immersivesmithing:adamantium_scrap",
+    "category":  "immersivesmithing:alloy",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:adamantium_scrap",
+                      "text":  "A ruined part becomes $(l)adamantium scrap$(), half an ingot. Polishing leaves $(l)adamantium dust$(), a quarter of an ingot. Throw nothing away."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Scrap, dust and finished ingots are remelted in a quartz crucible, up to two ingots of metal at a time, and up to eight in the bloomery. The heat is the same as for the alloy, so the forge is no help here either.$(br2)Don\u0027t mix metals: adamantium and mithril don\u0027t get along in one crucible."
+                  }
+              ]
+}

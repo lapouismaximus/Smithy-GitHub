@@ -1,0 +1,1 @@
+{ "type": "minecraft:block", "pools": [ { "rolls": 1, "entries": [ { "type": "minecraft:item", "name": "immersivesmithing:firebrick_masonry" } ], "conditions": [ { "condition": "minecraft:survives_explosion" } ] } ] }

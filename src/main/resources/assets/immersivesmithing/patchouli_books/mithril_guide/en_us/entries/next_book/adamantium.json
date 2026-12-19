@@ -1,0 +1,35 @@
+{
+    "name":  "Adamantium",
+    "icon":  "immersivesmithing:adamantium_ingot",
+    "category":  "immersivesmithing:next_book",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:adamantium_ingot",
+                      "text":  "You have mastered mithril. Next comes $(l)adamantium$(): the hardest and most heat-proof metal. It has no ore; it is alloyed from mithril. The third book is about it."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:diamond_dust",
+                      "text":  "The alloy needs two dusts, both ground in the mortar: $(l)diamond dust$() from a diamond and $(l)prismarine dust$() from a prismarine shard."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Yes, a diamond in the mortar. Don\u0027t cry: it will become something better.$(br2)Put two mithril ingots, one diamond dust and one prismarine dust into a quartz crucible. You get two adamantium ingots. Only a melting furnace on blaze coal with bellows gives that much heat. The forge can\u0027t reach it."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "In the bloomery the charge is the same, in the same shares: for each diamond dust, one prismarine dust and two mithril ingots.$(br2)Adamantium is picky to the very end. It is cast only in a soul sand mold and annealed only in a soul sand barrel."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "It won\u0027t accept ordinary sand. Stock up on soul sand ahead of time: you already know the way to the Nether.$(br2)In return you can forge anything from it: tools, weapons and armor. How exactly, the third book will tell."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:adamantium_guide",
+                      "text":  "The $(l)Adamantium Book$(): a book and an adamantium ingot. From here it will lead the way."
+                  }
+              ]
+}

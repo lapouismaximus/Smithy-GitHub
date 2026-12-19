@@ -1,0 +1,298 @@
+{
+    "parent":  "minecraft:block/block",
+    "textures":  {
+                     "particle":  "minecraft:block/dark_oak_planks",
+                     "board":  "minecraft:block/dark_oak_planks",
+                     "hook":  "immersivesmithing:block/casting_stand_base"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      0,
+                                      6,
+                                      7.75
+                                  ],
+                         "to":  [
+                                    16,
+                                    10,
+                                    9.25
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#board"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#board"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#board"
+                                                },
+                                       "west":  {
+                                                    "texture":  "#board"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#board"
+                                              },
+                                       "down":  {
+                                                    "texture":  "#board"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      2,
+                                      7.5,
+                                      6.25
+                                  ],
+                         "to":  [
+                                    3,
+                                    8.5,
+                                    7.75
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "west":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#hook"
+                                              },
+                                       "down":  {
+                                                    "texture":  "#hook"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      2,
+                                      8.5,
+                                      6.25
+                                  ],
+                         "to":  [
+                                    3,
+                                    9.5,
+                                    6.75
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "west":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#hook"
+                                              },
+                                       "down":  {
+                                                    "texture":  "#hook"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6,
+                                      7.5,
+                                      6.25
+                                  ],
+                         "to":  [
+                                    7,
+                                    8.5,
+                                    7.75
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "west":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#hook"
+                                              },
+                                       "down":  {
+                                                    "texture":  "#hook"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6,
+                                      8.5,
+                                      6.25
+                                  ],
+                         "to":  [
+                                    7,
+                                    9.5,
+                                    6.75
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "west":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#hook"
+                                              },
+                                       "down":  {
+                                                    "texture":  "#hook"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      10,
+                                      7.5,
+                                      6.25
+                                  ],
+                         "to":  [
+                                    11,
+                                    8.5,
+                                    7.75
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "west":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#hook"
+                                              },
+                                       "down":  {
+                                                    "texture":  "#hook"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      10,
+                                      8.5,
+                                      6.25
+                                  ],
+                         "to":  [
+                                    11,
+                                    9.5,
+                                    6.75
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "west":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#hook"
+                                              },
+                                       "down":  {
+                                                    "texture":  "#hook"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      14,
+                                      7.5,
+                                      6.25
+                                  ],
+                         "to":  [
+                                    15,
+                                    8.5,
+                                    7.75
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "west":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#hook"
+                                              },
+                                       "down":  {
+                                                    "texture":  "#hook"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      14,
+                                      8.5,
+                                      6.25
+                                  ],
+                         "to":  [
+                                    15,
+                                    9.5,
+                                    6.75
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#hook"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "west":  {
+                                                    "texture":  "#hook"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#hook"
+                                              },
+                                       "down":  {
+                                                    "texture":  "#hook"
+                                                }
+                                   }
+                     }
+                 ]
+}

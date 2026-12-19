@@ -1,0 +1,24 @@
+{
+    "name":  "Heating and Cooling",
+    "icon":  "minecraft:campfire",
+    "category":  "immersivesmithing:heat",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The forge quickly brings metal up to its $(l)limit$() and holds it there. The white tick shows the limit: the metal won\u0027t get any hotter, however long you wait.$(br2)Without bellows the limit is orange heat, just right for forging. $(l:immersivesmithing:forge/fuel)Bellows$(/l) raise it to white and heat faster."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Take metal out of the forge and it cools. In the air, iron drops from white to red heat quickly: that is your forging time.$(br2)On the anvil metal cools a little slower, in a forge that has gone out slower still, and in the rain fastest of all. A crucible holds heat longer than metal."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Don\u0027t wait for the blank to fade completely: while it is still red, send it back to the forge. From red it reaches forging heat faster than from cold.$(br2)Bare hands take only cold metal; in $(l)gloves$(), hot metal too, as long as it doesn\u0027t glow. Anything glowing goes in $(l)tongs$() only."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Everything in this book is about $(l)iron$(). Mithril and adamantium have windows of their own, and the scale always shows the windows of the metal in front of you.$(br2)But that is a long way off. First learn not to burn iron: it forgives more than you think, and less than you\u0027d like."
+                  }
+              ]
+}

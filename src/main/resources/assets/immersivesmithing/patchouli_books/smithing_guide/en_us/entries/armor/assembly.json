@@ -1,0 +1,25 @@
+{
+    "name":  "Assembling Armor",
+    "icon":  "immersivesmithing:iron_light_chestplate",
+    "category":  "immersivesmithing:armor",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:iron_light_chestplate",
+                      "text":  "Armor is assembled on the assembly table in layers: the base in the middle, a plate on each side."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Light$(): padding and two plates;$(br)$(l)medium$(): light armor and two reinforced;$(br)$(l)heavy$(): medium and two composite.$(br2)Heavy iron armor takes hits as well as diamond. Keep the diamonds for rings."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The heavier the armor, the slower your step: light doesn\u0027t slow you, medium a little, heavy noticeably.$(br2)Wear heavy armor long enough and you get used to it; your step gets brisker. Take it off for long and the habit fades. Like morning exercise."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Rough plates in armor cost protection and slow your step: polish them before assembly.$(br2)Wear on the old armor carries over into the new. Assembled armor can be taken apart: put it on an empty table and press \"Disassemble\"; the base and plates come back."
+                  }
+              ]
+}

@@ -1,0 +1,65 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "minecraft:block/deepslate_bricks",
+    "side": "minecraft:block/deepslate_bricks",
+    "top": "minecraft:block/deepslate_bricks",
+    "bottom": "immersivesmithing:block/smithing_forge_bottom",
+    "coals": "immersivesmithing:block/smithing_forge_ash"
+  },
+  "elements": [
+    {
+      "__comment": "корпус, сверху — угли",
+      "from": [0, 0, 0], "to": [16, 11, 16],
+      "faces": {
+        "down":  { "texture": "#bottom", "cullface": "down" },
+        "up":    { "texture": "#coals" },
+        "north": { "texture": "#side", "cullface": "north" },
+        "south": { "texture": "#side", "cullface": "south" },
+        "west":  { "texture": "#side", "cullface": "west" },
+        "east":  { "texture": "#side", "cullface": "east" }
+      }
+    },
+    {
+      "__comment": "бортик north",
+      "from": [0, 11, 0], "to": [16, 14, 2],
+      "faces": {
+        "up":    { "texture": "#top" },
+        "north": { "texture": "#side", "cullface": "north" },
+        "south": { "texture": "#side" },
+        "west":  { "texture": "#side", "cullface": "west" },
+        "east":  { "texture": "#side", "cullface": "east" }
+      }
+    },
+    {
+      "__comment": "бортик south",
+      "from": [0, 11, 14], "to": [16, 14, 16],
+      "faces": {
+        "up":    { "texture": "#top" },
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side", "cullface": "south" },
+        "west":  { "texture": "#side", "cullface": "west" },
+        "east":  { "texture": "#side", "cullface": "east" }
+      }
+    },
+    {
+      "__comment": "бортик west",
+      "from": [0, 11, 2], "to": [2, 14, 14],
+      "faces": {
+        "up":    { "texture": "#top" },
+        "west":  { "texture": "#side", "cullface": "west" },
+        "east":  { "texture": "#side" }
+      }
+    },
+    {
+      "__comment": "бортик east",
+      "from": [14, 11, 2], "to": [16, 14, 14],
+      "faces": {
+        "up":    { "texture": "#top" },
+        "west":  { "texture": "#side" },
+        "east":  { "texture": "#side", "cullface": "east" }
+      }
+    }
+  ]
+}

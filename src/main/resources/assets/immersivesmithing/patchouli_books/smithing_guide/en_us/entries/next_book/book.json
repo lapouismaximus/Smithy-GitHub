@@ -1,0 +1,21 @@
+{
+    "name":  "Smithing Notes: Mithril",
+    "icon":  "immersivesmithing:mithril_guide",
+    "category":  "immersivesmithing:next_book",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Fill the quartz crucible with mithril ore dust and coal dust, put it in the furnace and pump the bellows. When the powder turns to melt, take the crucible to the $(l:immersivesmithing:casting/casting)casting stand$(/l).$(br2)Press an ingot into the sand as the imprint, and cast a $(l)mithril ingot$()."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:mithril_guide",
+                      "text":  "A mithril ingot and a book, and you hold $(l)Smithing Notes: Mithril$(). Now you own a book heavier than most."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The iron book never goes out of date: everything in it holds for mithril too. The new one adds what isn\u0027t here: mithril heat, special quenching liquids and armor sets.$(br2)And at its very end, the road to the third book. But that is another story."
+                  }
+              ]
+}

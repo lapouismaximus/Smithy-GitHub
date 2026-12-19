@@ -1,0 +1,16 @@
+{
+    "name":  "What Goes in the Forge",
+    "icon":  "immersivesmithing:iron_blank",
+    "category":  "immersivesmithing:forge",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "One thing goes on the coals: a blank, an armor plate or a part. Put it in and take it out with tongs; once cooled, by hand.$(br2)While metal lies in the forge it grows $(l)scale$(), faster the hotter it is. How to deal with it is in the forging chapter."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The forge fires a $(l)raw clay crucible$(): put it on the coals and keep it in the heat, and the crucible is ready.$(br2)A fired crucible of iron goes on the forge with tongs, and the metal melts right on the coals. How to fill a crucible and what to pour from it is in the melting chapter."
+                  }
+              ]
+}

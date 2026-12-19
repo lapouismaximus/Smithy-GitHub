@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [ "F", "S", "P" ],
+  "key": {
+    "F": { "item": "minecraft:flint" },
+    "S": { "item": "minecraft:sand" },
+    "P": { "item": "minecraft:smooth_stone_slab" }
+  },
+  "result": { "id": "immersivesmithing:polishing_stone", "count": 1 }
+}

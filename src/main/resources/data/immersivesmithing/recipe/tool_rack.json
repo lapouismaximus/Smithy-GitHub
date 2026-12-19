@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["NNN", "PPP"],
+  "key": { "N": { "item": "minecraft:iron_nugget" }, "P": { "tag": "minecraft:planks" } },
+  "result": { "id": "immersivesmithing:tool_rack", "count": 1 }
+}

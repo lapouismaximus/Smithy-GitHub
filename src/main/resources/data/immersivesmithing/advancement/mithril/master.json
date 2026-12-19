@@ -1,0 +1,28 @@
+{
+    "parent":  "immersivesmithing:mithril/forged",
+    "display":  {
+                    "icon":  {
+                                 "id":  "immersivesmithing:mithril_pickaxe"
+                             },
+                    "title":  {
+                                  "translate":  "advancements.immersivesmithing.mithril.master.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.immersivesmithing.mithril.master.description"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  false
+                },
+    "criteria":  {
+                     "step":  {
+                                  "trigger":  "immersivesmithing:smithing_step",
+                                  "conditions":  {
+                                                     "step":  "assembled_mithril"
+                                                 }
+                              }
+                 },
+    "rewards":  {
+                    "experience":  75
+                }
+}

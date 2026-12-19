@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": { "particle": "immersivesmithing:block/firebrick", "brick": "immersivesmithing:block/firebrick", "iron": "immersivesmithing:block/casting_stand_metal", "dark": "immersivesmithing:block/casting_stand_base" },
+  "elements": [
+    { "from": [3, 2, -0.75], "to": [13, 14, 0],
+      "faces": {
+        "north": { "uv": [3, 2, 13, 14], "texture": "#iron" },
+        "south": { "uv": [3, 2, 13, 14], "texture": "#brick" },
+        "east": { "uv": [15.25, 2, 16, 14], "texture": "#iron" },
+        "west": { "uv": [15.25, 2, 16, 14], "texture": "#iron" },
+        "up": { "uv": [3, 15.25, 13, 16], "texture": "#iron" },
+        "down": { "uv": [3, 15.25, 13, 16], "texture": "#iron" }
+      } },
+    { "from": [11, 6.5, -1.5], "to": [12, 9.5, -0.75],
+      "faces": {
+        "north": { "uv": [11, 6.5, 12, 9.5], "texture": "#dark" },
+        "south": { "uv": [11, 6.5, 12, 9.5], "texture": "#dark" },
+        "east": { "uv": [14.5, 6.5, 15.25, 9.5], "texture": "#dark" },
+        "west": { "uv": [14.5, 6.5, 15.25, 9.5], "texture": "#dark" },
+        "up": { "uv": [11, 14.5, 12, 15.25], "texture": "#dark" },
+        "down": { "uv": [11, 14.5, 12, 15.25], "texture": "#dark" }
+      } },
+    { "from": [3, 13, -0.75], "to": [13, 14, 0.1], "faces": { "south": { "uv": [3, 2, 13, 3], "texture": "#iron" }, "down": { "uv": [3, 2, 13, 3], "texture": "#iron" } } },
+    { "from": [3, 2, -0.75], "to": [13, 3, 0.1], "faces": { "south": { "uv": [3, 13, 13, 14], "texture": "#iron" }, "up": { "uv": [3, 13, 13, 14], "texture": "#iron" } } },
+    { "from": [3, 3, -0.75], "to": [4, 13, 0.1], "faces": { "south": { "uv": [3, 3, 4, 13], "texture": "#iron" }, "east": { "uv": [3, 3, 4, 13], "texture": "#iron" } } },
+    { "from": [12, 3, -0.75], "to": [13, 13, 0.1], "faces": { "south": { "uv": [12, 3, 13, 13], "texture": "#iron" }, "west": { "uv": [12, 3, 13, 13], "texture": "#iron" } } }
+
+  ]
+}

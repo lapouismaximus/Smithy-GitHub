@@ -1,0 +1,26 @@
+{
+    "name":  "Fuel and Bellows",
+    "icon":  "minecraft:coal",
+    "category":  "immersivesmithing:forge",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:coal",
+                      "text":  "The forge burns $(l)coal$() or $(l)charcoal$(): logs and planks only smoke in it. Coal lasts $(l)twice as long$() in the forge as in a furnace. It holds half a stack."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Add fuel to a burning forge any time; to a cold one only on top of full kindling, or there will be nothing to light it with.$(br2)A forge that has gone out cools slowly: the coals hold their heat for a long time. So don\u0027t rush to check with your hand. The forge, unlike you, is in no hurry."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:bellows",
+                      "text":  "Without bellows the forge reaches $(l)orange heat$(), which is enough for iron. Each pump raises the heat, up to $(l)white heat$(), and heats faster."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The air fades fast: want heat, keep pumping. But don\u0027t rush: the bellows need to spread out again, and extra pumps go nowhere.$(br2)Under a blast, coal burns noticeably faster. Iron forges perfectly well at orange, so don\u0027t pump without need. Coal doesn\u0027t grow on trees. Well, almost."
+                  }
+              ]
+}

@@ -1,0 +1,40 @@
+{
+    "name":  "Keeping Order",
+    "icon":  "immersivesmithing:tool_rack",
+    "category":  "immersivesmithing:first_steps",
+    "sortnum":  4,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "A good smithy is one where everything is in its place and nothing burns except the forge.$(br2)Three things keep it that way: a tool rack, a cooling rack and a jar for powders. Otherwise don\u0027t complain that the tongs are in the chest under the coal again."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:tool_rack",
+                      "text":  "The $(l)tool rack$() hangs on a wall. Right-click with a tool to hang it, right-click with an empty hand to take it."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "The rack has four hooks. On them hang the hammer, empty tongs, the wire brush, the broom, the polishing stone and flint and steel.$(br2)That way what you need is always in sight and never lost in your bag. A spare tool on a hook never hurt anyone: a hammer always breaks exactly when the blank is at its hottest."
+                  },
+                  {
+                      "type":  "patchouli:stonecutting",
+                      "recipe":  "immersivesmithing:cooling_rack_from_smooth_stone",
+                      "recipe2":  "immersivesmithing:cooling_rack_from_slab",
+                      "text":  "The $(l)cooling rack$() has four spots for hot ingots and blanks."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Tongs hold one thing, and there is usually more work than that. Put a hot ingot or blank on the rack with tongs, and your hands are free for the next one.$(br2)On the rack, metal cools by itself. Take hot pieces with tongs; cooled ones you can take by hand. Just don\u0027t mix them up, or the rack will teach you faster than this book.$(br2)Put snow, ice or blue ice under the rack and metal cools faster. But red-hot metal may crack from such cold: the colder, the likelier."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:flux_jar",
+                      "text":  "A $(l)jar$() keeps borax and powders right by your workplace."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Put powder in a jar by hand with right-click, or pour it straight from the mortar. A jar holds up to sixteen portions of one powder. Right-click with an empty hand takes one out, Shift + right-click takes the whole jar.$(br2)A mortar and a crucible nearby take what they need from jars on their own: no more running to the chest."
+                  }
+              ]
+}
