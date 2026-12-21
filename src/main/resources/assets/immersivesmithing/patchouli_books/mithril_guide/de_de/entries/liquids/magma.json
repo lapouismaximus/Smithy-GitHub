@@ -1,0 +1,25 @@
+{
+    "name":  "Feuersud",
+    "icon":  "minecraft:magma_cream",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  4,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:magma_cream",
+                      "text":  "Der $(l)Feuersud$() ist Magmacreme in einem Wasserbottich. Heimische Flüssigkeit von Adamantium.$(br2)$(l)Resonanz$(): Polsterung aus Eisenkettengeflecht."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schwert$(): Ein Treffer setzt das Ziel 3 s in Brand.$(br)$(l)Spitzhacke$(): Abgebautes Erz kommt in 50% der Fälle als Barren heraus.$(br)$(l)Axt$(): Ein Treffer setzt das Ziel 3 s in Brand, und gefällte Stämme werden in 50% der Fälle zu Holzkohle.$(br)$(l)Schaufel$(): Gegrabene Blöcke schmelzen in 50% der Fälle: Sand zu Glas, Ton zu Ziegeln.$(br)$(l)Hacke$(): Die Ernte kommt in 50% der Fälle gegart heraus."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Resonanz mit Lohenrute$(): Feuer brennt doppelt so lange; die Spitzhacke im Nether, die Axt, die Schaufel und die Hacke schmelzen und garen doppelt so oft.$(br2)$(l)Rüstung$():$(br)2 - Feuerfest: Feuer- und Lavaschaden -25%.$(br)3 - Lodernde Rüstung: Angreifer brennen 3 s.$(br)4 - [V] Lavagang: 6 s lang verkrustet Lava unter den Füßen. Abklingzeit 90 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Paare$():$(br)+ Raureif - Dampf.$(br)+ Wasser - Obsidian.$(br)+ Öl - Brennendes Öl.$(br)+ Klage des Nethers - Phönix: Wenn ein Totem der Unsterblichkeit auslöst, eine Feuerwelle mit Radius 4, Schaden 6.$(br)+ Met - Glühmet: Essen gibt 10 s Feuerresistenz, und Kälte kann dir nichts anhaben."
+                  }
+              ]
+}

@@ -61,5 +61,9 @@ public final class ModParticles {
     public static final DeferredHolder<ParticleType<?>, SimpleParticleType> QUENCH_STEAM =
             PARTICLE_TYPES.register("quench_steam", () -> new SimpleParticleType(true) {});
 
+    /** Искорка жара: взлетает над углями горна, печи и штукофена, покачивается, остывает до красного и гаснет. */
+    public static final DeferredHolder<ParticleType<?>, SimpleParticleType> EMBER =
+            PARTICLE_TYPES.register("ember", () -> new SimpleParticleType(false) {});
+
     private ModParticles() {}
 }

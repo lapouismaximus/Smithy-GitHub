@@ -1,0 +1,21 @@
+{
+    "name":  "Mithril",
+    "icon":  "immersivesmithing:raw_mithril",
+    "category":  "immersivesmithing:next_book",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Du hast das Eisen gemeistert. Als Nächstes kommt $(l)Mithril$(): leicht, stark und eigensinnig. Das zweite Buch handelt davon, und es lässt sich nur aus Mithril anfertigen.$(br2)Dieses Kapitel ist der Weg zu deinem ersten Mithrilbarren. Ab da übernimmt das Mithrilbuch."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:mithril_ore",
+                      "text":  "$(l)Mithrilerz$() liegt tief, meist im Tiefenschiefer. Bau es mit einer Eisenspitzhacke oder besser ab."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Das Erz lässt Rohmithril fallen. Ein Ofen kann es nicht schmelzen: Zerstoß es im Mörser zu Staub und halte Kohlenstaub bereit.$(br2)Mithrilerzstaub und Kohlenstaub, je einer, ergeben im Tiegel einen Mithrilbarren. Aber ein Tontiegel überlebt diese Hitze nicht."
+                  }
+              ]
+}

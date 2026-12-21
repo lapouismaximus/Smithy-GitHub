@@ -1,0 +1,49 @@
+{
+    "name":  "Робоче місце",
+    "icon":  "immersivesmithing:smithing_anvil",
+    "category":  "immersivesmithing:first_steps",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Ласкаво просимо до кузні! Тут злиток стає кайлом, мечем чи нагрудником. Метал треба нагріти, викувати, відпалити, відполірувати, загартувати й скласти.$(br2)Кожен крок має свій розділ. Можна забігати наперед, але метал не прощає."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Книг три, по одній на метал. Ця — про $(l)залізо$(): з нього всі починають, і воно вчить усього ремесла.$(br2)Останній розділ розповідає, як зробити другу книгу — про $(l)міфрил$(). Книга міфрилу розповідає про третю — про $(l)адамантій$(). Так, книга, що вчить робити книгу. Ковалі люблять бути готовими."
+                  },
+                  {
+                      "type":  "patchouli:multiblock",
+                      "name":  "Куток горна",
+                      "enable_visualize":  true,
+                      "multiblock":  {
+                                         "pattern":  [
+                                                         [
+                                                             "B0A"
+                                                         ]
+                                                     ],
+                                         "mapping":  {
+                                                         "0":  "immersivesmithing:smithing_forge[lit=true]",
+                                                         "B":  "immersivesmithing:bellows[facing=east]",
+                                                         "A":  "immersivesmithing:smithing_anvil[facing=north]"
+                                                     }
+                                     },
+                      "text":  "Горн, міхи збоку й ковадло під рукою: з цього починається кожна кузня."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_forge",
+                      "text":  "$(l)Горн$() гріє метал. У ньому гріють заготовки перед куванням, деталі перед гартуванням і тигель із залізом."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:bellows",
+                      "text":  "Постав $(l)міхи$() впритул до горна, соплом до нього. Без них горн не розпалиться й не піде далі помаранчевого жару."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_anvil",
+                      "text":  "Тримай $(l)ковадло$() за кілька кроків від горна: метал холоне, поки ти милуєшся краєвидом."
+                  }
+              ]
+}

@@ -1,0 +1,25 @@
+{
+    "name":  "Klage des Nethers",
+    "icon":  "minecraft:ghast_tear",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  12,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:ghast_tear",
+                      "text":  "Die $(l)Klage des Nethers$() ist eine Ghastträne in einem Wasserbottich. Sie nimmt nur Mithril und Adamantium an: Für Eisen hat sie keinen Respekt.$(br2)$(l)Resonanz$(): Polsterung aus Adamantiumkettengeflecht."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schwert, Spitzhacke, Axt, Schaufel, Hacke$(): Der Gegenstand repariert sich im Inventar selbst, etwa ein Haltbarkeitspunkt alle 30 s.$(br2)Der Ghast weint, und deine Spitzhacke wird nur zäher. Das Leben ist ungerecht, nur nicht zu dir."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Rüstung$():$(br)2 - Ghasttränen: Unter 30% Gesundheit heilt 1 ❤ alle 4 s.$(br)3 - Standhaftigkeit: +2 ❤ Gesundheit.$(br)4 - Träne: Statt zu sterben stehst du mit 4 ❤ auf. Wirkt von selbst, einmal pro 20 min."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Paare$():$(br)+ Meeressole - Meerestränen.$(br)+ Feuersud - Phönix.$(br)+ Chorus-Aufguss - Kehrseite.$(br)+ Gallert - Federnd.$(br)+ Met - Heilhonig.$(br)+ Spinnengift - Immunität.$(br2)Heimische Flüssigkeit von Mithril und Adamantium."
+                  }
+              ]
+}

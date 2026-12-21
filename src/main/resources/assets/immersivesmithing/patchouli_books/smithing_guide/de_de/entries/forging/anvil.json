@@ -1,0 +1,28 @@
+{
+    "name":  "Amboss und Takt",
+    "icon":  "immersivesmithing:smithing_hammer",
+    "category":  "immersivesmithing:forging",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Leg mit der Zange einen glühenden Rohling auf den Amboss, nimm den Hammer und klick rechts auf den Amboss.$(br2)Wähl zuerst eine Form: Der Amboss zeigt nur, was aus diesem Rohling werden kann. Gewählt? Drück „Schmieden“. Metall mag keine Unentschlossenheit."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Ab hier ist alles Takt. Ein Ring pulsiert auf dem Metall, zieht sich zusammen und wächst. Schlag mit Linksklick zu, wenn er eng ist und grün leuchtet.$(br2)Der Hammer weiß, wohin er schlägt: Er folgt dem markierten Streifen Metall. Ein Schlag pro Puls, schneller hämmern bringt also nichts. Das hier ist eine Schmiede, kein Schlagzeug."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(2)Grün$(): ein sauberer Schlag. Das Metall streckt sich, und das Teil wächst in Form.$(br2)$(6)Gelb$(): ein schiefer. Das Metall rutscht zur Seite, und was du zuletzt gestreckt hast, wird wieder eingezogen.$(br2)$(4)Rot$(): ein Fehlschlag, auf den Amboss. Dem Metall ist es egal, aber der Hammer nutzt sich umsonst ab."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die grüne Zone ist bei Orangeglut am breitesten, genau dort, wo auch das $(l:immersivesmithing:heat/windows)Schmiedefenster$(/l) am breitesten ist. Kühlt das Metall ab, wird die Zone schmaler; überhitzt du es, auch, wenn auch weniger. Nur noch ein Strich? Zurück in die Esse.$(br2)Kaltes Metall hämmern ist wie mit einem Felsen streiten: lang, laut und sinnlos."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Nicht fertig geworden? Nimm es mit der Zange herunter: Jetzt ist es ein $(l)Werkstück$(). Erhitze es und leg es zurück, und die Arbeit geht dort weiter, wo sie aufgehört hat; die Form musst du nicht neu wählen.$(br2)Jedes große Stück wird so geschmiedet, in zwei oder drei Hitzen mit der Esse dazwischen. Eile macht Schrott."
+                  }
+              ]
+}

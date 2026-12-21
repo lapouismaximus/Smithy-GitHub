@@ -8,7 +8,7 @@ version = mod_version
 group = mod_group_id
 
 base {
-    archivesName = 'smithy'
+    archivesName = 'smithed-and-smitten'
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
@@ -89,8 +89,8 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 // LGPL-3.0: тексты лицензии (LGPL и GPL, на которую она опирается) — внутри jar
 jar {
-    from(rootProject.file('LICENSE')) { into 'META-INF'; rename { 'LICENSE_smithy' } }
-    from(rootProject.file('COPYING')) { into 'META-INF'; rename { 'COPYING_smithy' } }
+    from(rootProject.file('LICENSE')) { into 'META-INF'; rename { 'LICENSE_smithed_and_smitten' } }
+    from(rootProject.file('COPYING')) { into 'META-INF'; rename { 'COPYING_smithed_and_smitten' } }
 }
 
 tasks.withType(JavaCompile).configureEach {

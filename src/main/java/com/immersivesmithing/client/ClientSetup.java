@@ -179,6 +179,7 @@ public final class ClientSetup {
         event.registerSpriteSet(ModParticles.SPARK_FLASH_ADAMANTIUM.get(),
                 sprites -> new ForgeSparkParticle.Provider(sprites, true, ForgeSparkParticle.Palette.ADAMANTIUM));
         event.registerSpriteSet(ModParticles.SCALE_FLAKE.get(), ScaleFlakeParticle.Provider::new);
+        event.registerSpriteSet(ModParticles.EMBER.get(), com.immersivesmithing.client.particle.EmberParticle.Provider::new);
         event.registerSpriteSet(ModParticles.QUENCH_BUBBLE.get(), QuenchParticles.BubbleProvider::new);
         event.registerSpriteSet(ModParticles.QUENCH_STEAM.get(), QuenchParticles.SteamProvider::new);
     }
@@ -212,6 +213,22 @@ public final class ClientSetup {
     public static void reloadListeners(net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent event) {
         event.registerReloadListener((net.minecraft.server.packs.resources.ResourceManagerReloadListener) manager ->
                 { TemperedArmorTextures.clear(); });
+    }
+
+    /**
+     * Встроенный ресурспак «16x Armor» (resourcepacks/armor_16x в jar): броня в ванильных 16x-пикселях. Выключен по
+     * умолчанию — включается в «Пакетах ресурсов».
+     */
+    @SubscribeEvent
+    public static void packFinders(net.neoforged.neoforge.event.AddPackFindersEvent event) {
+        if (event.getPackType() != net.minecraft.server.packs.PackType.CLIENT_RESOURCES) return;
+        event.addPackFinders(ImmersiveSmithing.id("resourcepacks/armor_16x"), net.minecraft.server.packs.PackType.CLIENT_RESOURCES,
+                net.minecraft.network.chat.Component.translatable("pack.immersivesmithing.armor_16x"),
+                // «встроенный», но сам не включается (false — не добавлять автоматически)
+                net.minecraft.server.packs.repository.PackSource.create(name -> net.minecraft.network.chat.Component.translatable(
+                        "pack.nameAndSource", name, net.minecraft.network.chat.Component.translatable("pack.source.builtin"))
+                        .withStyle(net.minecraft.ChatFormatting.GRAY), false),
+                false, net.minecraft.server.packs.repository.Pack.Position.TOP);
     }
 
     @SubscribeEvent

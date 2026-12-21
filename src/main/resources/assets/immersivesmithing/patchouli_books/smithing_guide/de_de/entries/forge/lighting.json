@@ -1,0 +1,34 @@
+{
+    "name":  "Anzünden",
+    "icon":  "minecraft:flint_and_steel",
+    "category":  "immersivesmithing:forge",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:multiblock",
+                      "name":  "Die Essenecke",
+                      "enable_visualize":  true,
+                      "multiblock":  {
+                                         "pattern":  [
+                                                         [
+                                                             "B0A"
+                                                         ]
+                                                     ],
+                                         "mapping":  {
+                                                         "0":  "immersivesmithing:smithing_forge[lit=true]",
+                                                         "B":  "immersivesmithing:bellows[facing=east]",
+                                                         "A":  "immersivesmithing:smithing_anvil[facing=north]"
+                                                     }
+                                     },
+                      "text":  "Der Blasebalg direkt an der Esse, mit der Düse zu ihr. Am besten auch unter einem Dach: Regen löscht die Kohlen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Kohle fängt nicht von einem Funken Feuer, also fang klein an:$(br)$(l)1.$() Leg $(l)Anzündmaterial$() in die Esse: vier Stück Papier oder Stöcke, beliebig gemischt.$(br)$(l)2.$() Leg $(l)Kohle$() obendrauf.$(br)$(l)3.$() Zünde das Anzündmaterial mit dem $(l)Feuerzeug$() an.$(br)$(l)4.$() Pump den Blasebalg zehnmal, und die Esse brennt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Glimmendes Anzündmaterial wartet nicht lange: etwa zehn Sekunden, und es erlischt. Verpasst? Leg frisches Anzündmaterial nach und gib nicht dem Blasebalg die Schuld, er kann nichts dafür.$(br2)Es gibt auch eine Abkürzung. Eine Prise $(l)Lohenpulver$(), per Rechtsklick auf die Esse, zündet die Kohle sofort, ohne Anzündmaterial und Blasebalg. Teuer, aber spektakulär."
+                  }
+              ]
+}

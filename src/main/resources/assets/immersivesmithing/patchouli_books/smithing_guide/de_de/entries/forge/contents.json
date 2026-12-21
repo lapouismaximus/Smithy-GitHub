@@ -1,0 +1,16 @@
+{
+    "name":  "Was in die Esse kommt",
+    "icon":  "immersivesmithing:iron_blank",
+    "category":  "immersivesmithing:forge",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Auf die Kohlen kommt ein Ding: ein Rohling, eine Rüstungsplatte oder ein Teil. Leg es mit der Zange hinein und nimm es mit ihr heraus; abgekühlt auch von Hand.$(br2)Solange Metall in der Esse liegt, setzt es $(l)Zunder$() an, je heißer, desto schneller. Wie man damit umgeht, steht im Kapitel über das Schmieden."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Esse brennt einen $(l)rohen Tontiegel$(): Stell ihn auf die Kohlen und halt ihn in der Hitze, und der Tiegel ist fertig.$(br2)Ein gebrannter Tiegel mit Eisen kommt mit der Zange auf die Esse, und das Metall schmilzt direkt auf den Kohlen. Wie man einen Tiegel füllt und was man daraus gießt, steht im Kapitel über das Schmelzen."
+                  }
+              ]
+}

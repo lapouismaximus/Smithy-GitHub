@@ -1,0 +1,39 @@
+{
+    "name":  "Einrichtung",
+    "icon":  "immersivesmithing:quench_tub",
+    "category":  "immersivesmithing:first_steps",
+    "sortnum":  3,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mit dem Schmieden ist es nicht getan: Ein Teil muss noch ausgeglüht, abgeschreckt und montiert werden.$(br2)Dafür stehen ein Ausglühfass, ein Abschreckbottich und ein Montagetisch neben der Esse. Ohne sie ist eine Schmiede nur ein sehr warmer Raum."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:quench_barrel",
+                      "text":  "$(l)Ausglühfass$(): Füll es mit Sand und steck ein Teil hinein; es kühlt langsam ab."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:quench_tub",
+                      "text":  "$(l)Abschreckbottich$(): Füll ihn mit Wasser oder Öl. Wirf ein glühendes Teil hinein, und es ist abgeschreckt."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:assembly_table",
+                      "text":  "Auf dem $(l)Montagetisch$() werden Teile zu einem fertigen Gegenstand, und derselbe Tisch zerlegt und repariert ihn."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Rechtsklick auf den Tisch, um an ihn heranzutreten. Teile aus deiner Tasche liegen unten: Greif eines mit der Maus und zieh es auf den Tisch.$(br2)Eine Spitzhacke, Axt, Schaufel oder Hacke besteht aus Kopf, Keil und Stiel. Ein Schwert aus Klinge, Parierstange, Griff und Knauf. Einen Kopf allein kannst du nicht schwingen, wie du ihn auch hältst."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Der Tisch nimmt nur fertige Teile: poliert, zunderfrei und abgekühlt. Ist alles an seinem Platz, zeigt der Tisch, was du bekommst, mit Haltbarkeit und Eigenschaften, und setzt es zusammen.$(br2)Ein Gegenstand merkt sich seine Teile. Leg ihn in die Mitte eines leeren Tisches, um ihn wieder zu zerlegen; die Abnutzung geht in das Arbeitsteil."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Derselbe Tisch macht Stiele und Griffe aus Stab und Umwicklung, montiert Rüstung aus Platten und Polsterung und repariert Gegenstände mit einem Reparaturset.$(br2)Jede dieser Arbeiten hat ihr eigenes Kapitel. Merk dir fürs Erste das Wichtigste: Der Tisch ist der letzte Schritt. Danach kommt nur noch Angeben."
+                  }
+              ]
+}

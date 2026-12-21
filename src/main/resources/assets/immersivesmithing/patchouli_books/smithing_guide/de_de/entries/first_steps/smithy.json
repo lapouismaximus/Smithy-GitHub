@@ -1,0 +1,49 @@
+{
+    "name":  "Der Arbeitsplatz",
+    "icon":  "immersivesmithing:smithing_anvil",
+    "category":  "immersivesmithing:first_steps",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Willkommen in der Schmiede! Hier wird aus einem Barren eine Spitzhacke, ein Schwert oder ein Harnisch. Das Metall muss erhitzt, geschmiedet, ausgeglüht, poliert, abgeschreckt und montiert werden.$(br2)Jeder Schritt hat sein eigenes Kapitel. Du kannst vorblättern, aber Metall verzeiht nie."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Es gibt drei Bücher, eines pro Metall. Dieses handelt von $(l)Eisen$(): Damit fangen alle an, und es lehrt das ganze Handwerk.$(br2)Das letzte Kapitel erklärt, wie man das zweite Buch anfertigt, über $(l)Mithril$(). Das Mithrilbuch erklärt das dritte, über $(l)Adamantium$(). Ja, ein Buch, das dir beibringt, ein Buch zu machen. Schmiede sind gern vorbereitet."
+                  },
+                  {
+                      "type":  "patchouli:multiblock",
+                      "name":  "Die Essenecke",
+                      "enable_visualize":  true,
+                      "multiblock":  {
+                                         "pattern":  [
+                                                         [
+                                                             "B0A"
+                                                         ]
+                                                     ],
+                                         "mapping":  {
+                                                         "0":  "immersivesmithing:smithing_forge[lit=true]",
+                                                         "B":  "immersivesmithing:bellows[facing=east]",
+                                                         "A":  "immersivesmithing:smithing_anvil[facing=north]"
+                                                     }
+                                     },
+                      "text":  "Eine Esse, ein Blasebalg daneben und ein Amboss in Reichweite: Hier beginnt jede Schmiede."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_forge",
+                      "text":  "Die $(l)Esse$() erhitzt Metall. Rohlinge werden darin vor dem Schmieden erhitzt, Teile vor dem Abschrecken, und auch der Tiegel mit Eisen."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:bellows",
+                      "text":  "Stell den $(l)Blasebalg$() direkt an die Esse, mit der Düse zu ihr. Ohne ihn zündet die Esse nicht und kommt nicht über Orangeglut hinaus."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_anvil",
+                      "text":  "Halt den $(l)Amboss$() ein paar Schritte von der Esse entfernt: Metall kühlt ab, während du die Aussicht genießt."
+                  }
+              ]
+}

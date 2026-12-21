@@ -1,0 +1,28 @@
+{
+    "name":  "Güte des Ausglühens",
+    "icon":  "immersivesmithing:iron_pickaxe_head_rough",
+    "category":  "immersivesmithing:annealing",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Güte des Ausglühens hängt davon ab, wie nah du an der Mitte des Bernsteinfensters warst:$(br)$(l)perfekt$(),$(br)$(l)gut$(),$(br)$(l)ordentlich$(),$(br)$(l)mittelmäßig$(),$(br)$(l)schlecht$().$(br2)Verfehlst du das Fenster, misslingt das Ausglühen ganz."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Skala über einem heißen Teil zeigt dir vorab, welches Ausglühen du bekommst, also kein Raten.$(br2)Marke in der Mitte des Fensters? Ab ins Fass. Am Rand? Warte oder heiz etwas nach. Wie beim Tee: einen Moment zu früh, und er hat nicht gezogen, einen Moment zu spät, und er ist kalt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Je besser das Ausglühen, desto höher der Härtegrad und desto geringer die Chance, dass das Teil im Bottich reißt. Nach gutem oder perfektem Ausglühen reißt ein Teil nie.$(br2)Die Grade stehen im Kapitel über das Abschrecken. Merk dir fürs Erste: Spare nie am Ausglühen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Das Ausglühen bleibt am Teil, bis es abgeschreckt wird; Polieren ändert daran nichts.$(br2)Erhitzt du ein ausgeglühtes Teil aber wieder über das Bernsteinfenster, ist das Ausglühen verloren: Glüh es erneut aus. Nach dem Fass kommt es also nicht mehr in die Esse, außer zum Erhitzen fürs Abschrecken, und dann vorsichtig."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Kettengeflecht$() wird nie ausgeglüht: Es ist ohnehin biegsam genug und hat keine Zeit für Feinheiten.$(br2)Ein abgeschrecktes Teil lässt sich nicht mehr ausglühen; das Fass nimmt es nicht. Was geschehen ist, ist geschehen, darum steht die Arbeitsreihenfolge am Anfang dieses Kapitels."
+                  }
+              ]
+}

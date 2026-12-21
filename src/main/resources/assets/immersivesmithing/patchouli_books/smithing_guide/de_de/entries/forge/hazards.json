@@ -1,0 +1,25 @@
+{
+    "name":  "Die Feinde des Schmieds",
+    "icon":  "immersivesmithing:iron_scrap",
+    "category":  "immersivesmithing:forge",
+    "sortnum":  3,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Regen$() ist der Feind einer offenen Esse: Nasse Kohlen werden schwächer und gehen aus. Der Brennstoff ist nicht verloren, er wartet nur aufs Trocknen.$(br2)Eine durchnässte Esse braucht etwa fünf Minuten zum Trocknen und lässt sich bis dahin nicht anzünden. Ein Dach über der Esse ist billiger als Geduld."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Regen kühlt auch Metall: am Boden wie in der Tasche. Handschuhe schützen die Tasche.$(br2)$(l)Überhitzung.$() Eisen verträgt Weißglut, aber darüber beginnt es zu verbrennen: Es zischt, sprüht Funken und raucht. Nicht binnen zehn Sekunden herausgenommen? Viel Spaß mit deinem $(l)Schrott$()."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Feuer wählt nicht aus: Alles auf den Kohlen brennt. Ein Tontiegel springt bei zu viel Hitze.$(br2)Also behalt die Skala im Auge und lass die Esse nicht lange allein. Eine unbeaufsichtigte Esse ist der beste Weg, einen Barren zu Enttäuschung zu schmelzen."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:iron_scrap",
+                      "text":  "$(l)Schrott$() ist nicht verloren: Er wird im Tiegel umgeschmolzen. Verbrennst du ihn aber ein zweites Mal, ist er für immer weg. Kleinkram wie ein Keil hinterlässt gar keinen Schrott."
+                  }
+              ]
+}

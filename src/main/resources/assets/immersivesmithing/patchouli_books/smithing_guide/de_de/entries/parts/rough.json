@@ -1,0 +1,25 @@
+{
+    "name":  "Unpolierte Teile",
+    "icon":  "immersivesmithing:iron_pickaxe_head_rough",
+    "category":  "immersivesmithing:parts",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Ein Teil kommt $(l)unpoliert$() vom Amboss: dunkel, voller Hammerspuren, mit stumpfer Kante. Etwa so hübsch wie ein Schmied am frühen Morgen.$(br2)Du kannst trotzdem einen Gegenstand daraus montieren; der Tisch weigert sich nicht. Aber der Gegenstand wird schlechter, und wie sehr, hängt vom Teil ab."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:iron_pickaxe_head_rough",
+                      "text":  "Ein unpoliertes $(l)Arbeitsteil$(), ein Kopf oder eine Klinge, trifft schwächer, gräbt langsamer und schwingt schwerer. Die Haltbarkeit leidet nicht."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Eine $(l)Parierstange, ein Knauf oder ein Keil$() verdirbt den Gegenstand nur wenig: Er schwingt etwas langsamer.$(br2)Eine unpolierte $(l)Platte$() ist etwas anderes. Rüstung daraus steckt Treffer schlechter ein, nutzt sich schneller ab und läuft sich schwerer. Jedes Rüstungsteil hat zwei Platten, und jede raue ist ein weiterer Mühlstein um deinen Hals."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Kettengeflecht$() wird nicht poliert: Es ist direkt vom Amboss fertig. Niemand poliert tausend kleine Ringe.$(br2)Ärger summiert sich: Ein unpoliertes und nicht abgeschrecktes Teil ist eine doppelte Enttäuschung.$(br2)Fahr mit gedrückter Shift-Taste über ein Teil, und der Tooltip sagt dir, was damit nicht stimmt."
+                  }
+              ]
+}

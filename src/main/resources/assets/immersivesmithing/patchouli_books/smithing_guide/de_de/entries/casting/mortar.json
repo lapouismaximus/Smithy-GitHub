@@ -1,0 +1,25 @@
+{
+    "name":  "Mörser",
+    "icon":  "immersivesmithing:mortar",
+    "category":  "immersivesmithing:casting",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Einen Rohling schmiedest du nicht aus dem Nichts: Er wird aus Metall gegossen, aus $(l)Erz$(), Schrott oder fertigen Barren.$(br2)Der Weg: Gib das Metall in einen Tontiegel, schmilz es direkt auf der Esse und gieß die Schmelze in eine Sandform. Erz wird vorher im Mörser zerstoßen. Ein Schmied hat es nie eilig."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:mortar",
+                      "text":  "Der $(l)Mörser$() zerstößt Erz, Kohle und alles andere, was später in einen Tiegel oder ein Glas kommt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Rechtsklick auf den Mörser, um an ihn heranzutreten. Zieh bis zu vier Zutaten hinein, halte die linke Maustaste und beweg die Maus auf und ab, bis der Stößel seine Arbeit getan hat.$(br2)Nimm das Pulver von Hand oder schütte es in ein $(l)Glas$() in der Nähe. Du kannst ewig stoßen, aber wir raten ab: Die Nachbarn werden es nicht zu schätzen wissen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Was eine Eisenschmiede zerstößt:$(br)$(l)Roheisen$(): Eisenerzstaub;$(br)$(l)Kohle$(): Kohlenstaub;$(br)$(l)Calcit und Knochenmehl$(): Borax;$(br)$(l)Amethyst$(): Amethyststaub;$(br)$(l)vier beliebige Samen$(): ein Eimer Öl; schöpf ihn mit einem leeren Eimer, Shift + Rechtsklick."
+                  }
+              ]
+}

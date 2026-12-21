@@ -1,0 +1,33 @@
+{
+    "name":  "Stiele und Griffe",
+    "icon":  "immersivesmithing:tool_handle",
+    "category":  "immersivesmithing:tools",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Blankes Metall kannst du nicht halten: Ein Werkzeug braucht einen $(l)Stiel$() und ein Schwert einen $(l)Griff$(). Beides wird direkt auf dem Montagetisch gemacht.$(br2)Ein $(l)Stiel$() sind zwei gleiche Stäbe. Ein $(l)Griff$() ist ein Stab und eine Umwicklung. Leg sie auf den Tisch, und er erkennt, was du vorhast."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:tool_handle",
+                      "text":  "Eine Umwicklung kann gleich oder später an einen Stiel. Ein hölzerner Stiel oder Griff wird mit einem Eimer Öl geölt, und das Holz hält dadurch länger."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Der Stab bestimmt, was für ein Stiel es wird:$(br2)$(l)Stock$(): schlicht und ehrlich;$(br)$(l)geölter Stock$(): zäher;$(br)$(l)Knochen$(): leicht, Werkzeuge graben etwas schneller und Schwerter schwingen viel schneller, aber spröde und hält weniger;$(br)$(l)Lohenrute$(): verbrennt nicht in Feuer oder Lava; gräbt schneller im Nether, und ein Schwert schlägt im Nether oder wenn du brennst schneller zu."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Böenrute$(): schnellerer Schwung, und Treffer schleudern Gegner mit einem Windstoß hoch;$(br)$(l)Prismarinscherbe$(): gräbt unter Wasser ohne Verlangsamung, und ein Schwert schlägt dort schneller zu.$(br2)Wähl nach der Arbeit: das eine für die Mine, das andere fürs Meer. Es gibt keinen Allzweckstiel, so wenig wie einen Allzweckschmied."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Umwicklungen für Schwertgriffe:$(br2)$(l)Faden$(): schnellerer Schwung;$(br)$(l)Kaninchenfell$(): kritische Treffer schmerzen mehr;$(br)$(l)Phantomhaut$(): langsamere Abnutzung;$(br)$(l)getrockneter Seetang$(): trifft unter Wasser und im Regen härter;$(br)$(l)Gürteltier-Hornschild$(): erreicht Gegner einen Block weiter.$(br2)Leder ist schlicht, ohne Schnickschnack."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Am Werkzeugstiel bewirken dieselben Umwicklungen etwas anderes:$(br2)$(l)Faden$(): gräbt schneller;$(br)$(l)Kaninchenfell$(): EP für Spitzhacke und Hacke, Setzlinge für die Axt, Feuerstein für die Schaufel;$(br)$(l)Phantomhaut$(): langsamere Abnutzung;$(br)$(l)getrockneter Seetang$(): gräbt schneller unter Wasser und im Regen;$(br)$(l)Gürteltier-Hornschild$(): einen Block mehr Reichweite."
+                  }
+              ]
+}

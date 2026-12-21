@@ -1,0 +1,20 @@
+{
+    "name":  "Ein Set zusammenstellen",
+    "icon":  "immersivesmithing:mithril_medium_chestplate",
+    "category":  "immersivesmithing:sets",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Rüstung, die in derselben Flüssigkeit abgeschreckt ist, wirkt als Set. Je mehr solche Teile du trägst, desto mehr kann es.$(br2)2 Teile: der erste Bonus.$(br)3 Teile: der zweite Bonus.$(br)4 Teile: die Fähigkeit."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Es zählt nur geschmiedete Rüstung, die in einer einzigen Flüssigkeit abgeschreckt ist: Ein Teil mit gemischter Härtung bleibt außerhalb des Sets.$(br2)Acht Flüssigkeiten haben ein eigenes Set: Kaltes Wasser, Dunkles Öl, Raureif, Feuersud, Meeressole, Tinte, Chorus-Aufguss und Klage des Nethers."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Katalysatoren (Gallert, Met, Schillernde Tinte und Spinnengift) haben kein Set: Sie entfalten sich nur in einem Paar.$(br2)Du kannst auch zwei Flüssigkeiten tragen, je zwei Teile. Dann wirken beide 2-Teile-Boni, und obendrein kann eine Paareigenschaft erwachen: siehe $(l:immersivesmithing:pairs/pairs)Kapitel 7$(/l)."
+                  }
+              ]
+}

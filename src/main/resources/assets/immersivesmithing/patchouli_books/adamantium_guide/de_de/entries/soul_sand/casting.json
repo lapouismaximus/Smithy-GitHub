@@ -1,0 +1,21 @@
+{
+    "name":  "Gießen",
+    "icon":  "immersivesmithing:casting_stand",
+    "category":  "immersivesmithing:soul_sand",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:soul_sand",
+                      "text":  "Adamantium wird nur in eine Form aus $(l)Seelensand$() gegossen. Füll den Gießständer damit (Rechtsklick mit dem Sand) und drück einen Barren oder eine hölzerne Rohlingsform hinein, genau wie bei Eisen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Gewöhnlichen oder roten Sand nimmt Adamantium nicht an: Der Ständer verweigert das Gießen.$(br2)Und gieß ohne Verzögerung. Adamantium bleibt weit kürzer flüssig als Mithril und erstarrt direkt im Tiegel, während du einen Ständer suchst. Schon erstarrt? Kein Problem: Stell den Tiegel zurück in den Ofen. Nur ist Lohenkohle nicht endlos, und Geduld noch weniger."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Tipp: Stell Seelensandständer rechtzeitig neben dem Ofen auf, einen für jede nötige Form: Barren, Rohling, kleiner und großer Rohling. Lass sie auf ihren Moment warten.$(br2)Wenn das Adamantium fertig ist, bleibt keine Zeit zum Herumlaufen."
+                  }
+              ]
+}

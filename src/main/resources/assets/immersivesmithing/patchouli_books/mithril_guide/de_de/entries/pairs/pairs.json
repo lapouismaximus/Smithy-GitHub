@@ -1,0 +1,20 @@
+{
+    "name":  "Paare",
+    "icon":  "immersivesmithing:mithril_heavy_helmet",
+    "category":  "immersivesmithing:pairs",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Zwei verschiedene Flüssigkeiten, je zwei Teile (etwa Helm und Stiefel in Raureif, Harnisch und Beinschutz in Feuersud) ergeben ein $(l)Paar$(). Beide 2-Teile-Boni wirken, und viele Kombinationen wecken eine eigene Eigenschaft, die keine Flüssigkeit allein hat."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Regeln sind einfach:$(br)genau vier Teile, zwei Flüssigkeiten, je zwei Teile;$(br)alle vier aus Mithril oder Adamantium, Eisen taugt nicht für Paare;$(br)jedes Teil in einer einzigen Flüssigkeit abgeschreckt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Stärke eines Paares ist der Durchschnitt aller vier Teile. Metall, Rüstungsart, heimische Flüssigkeit und Resonanz zählen genau wie in $(l:immersivesmithing:sets/strength)Kapitel 6$(/l).$(br2)Der Rüstungs-Tooltip zeigt, welches Paar du trägst. Hat die Kombination keine eigene Eigenschaft, sagt er auch das ehrlich."
+                  }
+              ]
+}

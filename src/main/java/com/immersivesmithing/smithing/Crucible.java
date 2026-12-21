@@ -242,6 +242,16 @@ public final class Crucible {
         return stack.getOrDefault(ModDataComponents.CRUCIBLE.get(), Data.EMPTY);
     }
 
+    /**
+     * То же для тигля в мире: сперва жар пересчитывается на «сейчас». Скорость остывания зависит от того, есть ли
+     * металл ({@link #coolRate}), и без пересчёта новая скорость легла бы задним числом на всё время с прошлой отметки —
+     * вылили расплав, и тигель скачком остыл на сотни градусов (налили — скачком нагрелся).
+     */
+    public static ItemStack with(ItemStack stack, Data data, net.minecraft.world.level.Level level) {
+        if (stack.has(ModDataComponents.HEAT.get())) Heat.apply(stack, Heat.of(stack, level), level.getGameTime());
+        return with(stack, data);
+    }
+
     public static ItemStack with(ItemStack stack, Data data) {
         if (data.isEmpty() && data.melt == 0) stack.remove(ModDataComponents.CRUCIBLE.get());
         else stack.set(ModDataComponents.CRUCIBLE.get(), data);

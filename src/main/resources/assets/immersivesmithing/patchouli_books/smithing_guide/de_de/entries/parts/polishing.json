@@ -1,0 +1,25 @@
+{
+    "name":  "Polieren",
+    "icon":  "immersivesmithing:polishing_stone",
+    "category":  "immersivesmithing:parts",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:polishing_stone",
+                      "text":  "Ein $(l)Polierstein$() poliert von Hand, ohne Werkbank. Kein Schleifbock, kein Wetzstein: nur der Stein und Geduld."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Nimm den Stein in die eine Hand und ein unpoliertes Teil in die andere und halte zehn Sekunden lang Rechtsklick. Das Teil wird heller und ist $(l)poliert$().$(br2)Lässt du zu früh los, fängst du von vorn an. In einem Stapel wird ein Teil nach dem anderen poliert, also polier einen Stapel mit einer guten Geschichte im Ohr."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Der Stein nutzt sich mit der Zeit ab. Halte einen Ersatz am Werkzeugbrett, damit du nicht mitten in der Arbeit loslaufen musst.$(br2)Die goldene Regel: $(l)erst polieren, dann abschrecken$(). Der Stein greift abgeschrecktes Metall nicht an. Zu eilig gewesen und ein unpoliertes Teil abgeschreckt? Es bleibt so, rau und nachtragend."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die beste Zeit zum Polieren ist direkt nach dem Ausglühen, wenn das Teil abgekühlt ist und auf den Bottich wartet. Polieren macht das Ausglühen nicht zunichte.$(br2)Ein heißes Teil in der Hand zu halten ist keine gute Idee: Es brennt. Also polier abgekühltes Metall, und deine Finger bleiben heil."
+                  }
+              ]
+}

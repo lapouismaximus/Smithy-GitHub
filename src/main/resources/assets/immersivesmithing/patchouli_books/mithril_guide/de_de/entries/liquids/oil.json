@@ -1,0 +1,25 @@
+{
+    "name":  "Dunkles Öl",
+    "icon":  "immersivesmithing:oil_bucket",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:oil_bucket",
+                      "text":  "$(l)Dunkles Öl$() ist ein Eimer Öl aus dem Mörser, aus vier beliebigen Samen. In Öl reißen Teile seltener als in Wasser.$(br2)$(l)Resonanz$(): Polsterung aus Leder."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schwert, Spitzhacke, Axt, Schaufel, Hacke$(): +5% Haltbarkeit, +1% von einem Nebenteil.$(br2)Öl verbrennt niemanden und vergiftet niemanden. Der Gegenstand hält einfach länger, und der Schmied schläft besser."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Rüstung$():$(br)2 - Geschmiert: Geschmiedete Rüstung bremst dich nicht, dazu bis zu +6% Tempo.$(br)3 - Glitschig: 12% Chance, dass ein Nahkampftreffer harmlos abgleitet.$(br)4 - [V] Ölteppich: Radius 3 für 6 s, Kreaturen bleiben kleben und rutschen, Feuer entzündet ihn. Abklingzeit 45 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Paare$():$(br)+ Wasser - Emulsion.$(br)+ Feuersud - Brennendes Öl: Brennende Kreaturen nehmen +15% Schaden durch deine Treffer.$(br)+ Tinte - Stille: Angriffe von hinten +30%.$(br)+ Gallert - Abstoßung: Nahkampfangreifer werden zurückgestoßen.$(br)+ Spinnengift - Giftiges Schmierfett: Nahkampfangreifer werden vergiftet."
+                  }
+              ]
+}

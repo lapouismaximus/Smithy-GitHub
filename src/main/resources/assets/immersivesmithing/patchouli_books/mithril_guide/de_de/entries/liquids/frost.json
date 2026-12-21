@@ -1,0 +1,29 @@
+{
+    "name":  "Raureif",
+    "icon":  "minecraft:powder_snow_bucket",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  3,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:powder_snow_bucket",
+                      "text":  "$(l)Raureif$() ist ein Eimer Pulverschnee in einem Wasserbottich. Heimische Flüssigkeit von Mithril.$(br2)$(l)Resonanz$(): Polsterung aus Kaninchenfell."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schwert$(): Ein Treffer verlangsamt das Ziel für 2 s.$(br)$(l)Spitzhacke$(): Lava im Umkreis von 1 Block um den abgebauten Block erstarrt: Quellen zu Obsidian, Ströme zu Bruchstein. Mit Meisterhärtung im Umkreis von 2 Blöcken.$(br)$(l)Axt$(): Ein Treffer verlangsamt das Ziel für 2 s. Bienenstöcke und Bienennester lassen sich abhacken, und die Bienen bleiben ruhig: Kälte beruhigt sie."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schaufel$(): Lava um gegrabene Blöcke erstarrt wie bei der Spitzhacke.$(br)$(l)Hacke$(): bestellt einen Streifen 2 Blöcke weiter nach vorn, mit Meisterhärtung 3.$(br2)Mit dieser Hacke ist der Garten bestellt, bevor dein Tee kalt wird."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Rüstung$():$(br)2 - Harsch: +20% Tempo auf Eis und Schnee, Pulverschnee trägt dich.$(br)3 - Raureif: Angreifer werden für 2 s verlangsamt.$(br)4 - [V] Eispfad: 8 s lang gefriert Wasser unter den Füßen. Abklingzeit 60 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Paare$():$(br)+ Feuersud - Dampf: Bei Schaden blendet eine Dampfwolke mit Radius 3 Kreaturen für 3 s, und sie verlieren dich; einmal pro 20 s.$(br)+ Chorus-Aufguss - Nordwind: Nach einem Teleport erstarren Kreaturen im Umkreis von 3 Blöcken für 2 s.$(br)+ Meeressole - Eismeer: Wasser gefriert unter den Füßen.$(br)+ Schillernde Tinte - Polarlicht: ein Blitz im Dunkeln, Feinde im Umkreis von 6 Blöcken leuchten und werden langsamer."
+                  }
+              ]
+}

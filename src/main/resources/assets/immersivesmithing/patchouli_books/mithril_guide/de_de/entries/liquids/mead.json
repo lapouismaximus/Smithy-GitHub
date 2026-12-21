@@ -1,0 +1,21 @@
+{
+    "name":  "Met",
+    "icon":  "minecraft:honey_bottle",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  7,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:honey_bottle",
+                      "text":  "$(l)Met$() ist eine Honigflasche in einem Wasserbottich. Ein Katalysator: kein eigenes Rüstungsset.$(br2)$(l)Resonanz$(): Polsterung aus Leder."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schwert$(): Ein Kill heilt 0,5 ❤, mit Lederumwicklung 0,75 ❤.$(br)$(l)Spitzhacke$(): Abgebautes Erz gibt in 25% der Fälle einen Nahrungspunkt.$(br)$(l)Axt$(): Ein Kill heilt 0,5 ❤, und Stämme lassen in 10% der Fälle einen Apfel fallen.$(br)$(l)Schaufel$(): Erde gibt in 10% der Fälle eine Kartoffel, Karotte oder Rote Bete.$(br)$(l)Hacke$(): Reife Feldfrüchte geben in 25% der Fälle einen Nahrungspunkt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Paare$():$(br)+ Wasser - Honigtrunk.$(br)+ Feuersud - Glühmet.$(br)+ Klage des Nethers - Heilhonig: Essen gibt 3 s Regeneration II."
+                  }
+              ]
+}

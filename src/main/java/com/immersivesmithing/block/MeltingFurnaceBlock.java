@@ -227,21 +227,15 @@ public class MeltingFurnaceBlock extends BaseEntityBlock implements net.minecraf
             level.addParticle(net.minecraft.core.particles.ParticleTypes.SMALL_FLAME, p[0], coalY + random.nextDouble() * 0.06, p[1],
                     0, 0.006 + random.nextDouble() * 0.006, 0);
         }
-        if (random.nextInt(3) == 0) {
-            double[] p = at.apply(3 + random.nextDouble() * 7, (random.nextDouble() - 0.5) * 5);
-            level.addParticle(net.minecraft.core.particles.ParticleTypes.FLAME, p[0], coalY, p[1], 0, 0.012, 0);
-        }
-        // стреляющий уголёк
-        if (random.nextInt(7) == 0) {
-            double[] p = at.apply(3 + random.nextDouble() * 7, (random.nextDouble() - 0.5) * 5);
-            level.addParticle(net.minecraft.core.particles.ParticleTypes.LAVA, p[0], coalY, p[1], 0, 0, 0);
-        }
-        // искорка вылетает из устья
-        if (random.nextInt(5) == 0) {
-            double[] p = at.apply(1.0, (random.nextDouble() - 0.5) * 4);
-            double out = 0.02 + random.nextDouble() * 0.02;
-            level.addParticle(com.immersivesmithing.registry.ModParticles.SPARK.get(), p[0], coalY + 0.05, p[1],
-                    front.getStepX() * out, 0.03 + random.nextDouble() * 0.03, front.getStepZ() * out);
+        // искорки жара: над углями в топке и из устья наружу; с мехами — чаще
+        float air = level.getBlockEntity(pos) instanceof com.immersivesmithing.block.entity.MeltingFurnaceBlockEntity f ? f.getAir() : 0;
+        float embers = 0.4F + air * 1.0F;
+        for (int i = (int) embers + (random.nextFloat() < embers % 1 ? 1 : 0); i > 0; i--) {
+            double depth = random.nextInt(3) == 0 ? 1.0 : 3 + random.nextDouble() * 7;
+            double[] p = at.apply(depth, (random.nextDouble() - 0.5) * 5);
+            double out = 0.015 + random.nextDouble() * 0.02 + air * 0.02;
+            level.addParticle(com.immersivesmithing.registry.ModParticles.EMBER.get(), p[0], coalY + 0.03, p[1],
+                    front.getStepX() * out, 0.025 + random.nextDouble() * 0.03, front.getStepZ() * out);
         }
         // дымок выходит из устья топки и поднимается по стенке
         if (random.nextInt(4) == 0) {

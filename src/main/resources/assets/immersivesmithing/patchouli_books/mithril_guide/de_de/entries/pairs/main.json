@@ -1,0 +1,28 @@
+{
+    "name":  "Paare der Hauptflüssigkeiten",
+    "icon":  "immersivesmithing:mithril_medium_leggings",
+    "category":  "immersivesmithing:pairs",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Zwölf Paare von Hauptflüssigkeiten. Genaue Zahlen stehen bei den Flüssigkeiten in $(l:immersivesmithing:liquids/intro)Kapitel 5$(/l).$(br2)$(l)Dampf$(): Feuersud + Raureif. Nimm Schaden, und eine Dampfwolke blendet Kreaturen, sodass sie dich verlieren.$(br2)$(l)Emulsion$(): Kaltes Wasser + Dunkles Öl. Schädliche Effekte auf dir sind kürzer."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schattenschritt$(): Tinte + Chorus-Aufguss. Nach einer Enderperle oder Chorusfrucht wirst du unsichtbar.$(br2)$(l)Meerestränen$(): Meeressole + Klage des Nethers. Heilt in Wasser und Regen; Rüstung repariert sich im Wasser.$(br2)$(l)Obsidian$(): Feuersud + Kaltes Wasser. Explosionen treffen sanfter."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Brennendes Öl$(): Feuersud + Dunkles Öl. Brennende Feinde nehmen mehr Schaden von dir.$(br2)$(l)Phönix$(): Feuersud + Klage des Nethers. Ein Totem der Unsterblichkeit löst mit einer Feuerwelle aus.$(br2)$(l)Nordwind$(): Raureif + Chorus-Aufguss. Nach einem Teleport erstarren Kreaturen um dich."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Eismeer$(): Raureif + Meeressole. Wasser gefriert unter deinen Füßen.$(br2)$(l)Tiefe$(): Tinte + Meeressole. Unter Wasser unsichtbar, und eine Tintenwolke blendet, wer dich trifft.$(br2)$(l)Stille$(): Tinte + Dunkles Öl. Angriffe von hinten treffen härter."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Kehrseite$(): Chorus-Aufguss + Klage des Nethers. Ab und zu wird ein tödlicher Schlag zum Teleport.$(br2)Andere Kombinationen haben keine eigene Eigenschaft: Es wirken nur die 2-Teile-Boni beider Flüssigkeiten. Nicht schlecht, nur ohne Tricks."
+                  }
+              ]
+}

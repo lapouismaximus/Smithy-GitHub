@@ -1,0 +1,26 @@
+{
+    "name":  "Die Hitzeskala",
+    "icon":  "immersivesmithing:iron_blank",
+    "category":  "immersivesmithing:heat",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "In einer Schmiede gibt es kein Thermometer: Hitze liest man an der Farbe des Metalls ab. Schau auf etwas Heißes, und darunter erscheint eine $(l)Hitzeskala$(): ein Balken von kaltem Grau bis Weiß, mit einer Marke, die zeigt, wo das Metall gerade steht.$(br2)Die Farben laufen von kalt nach heiß: Lern sie, und das Metall sagt dir, was es will."
+                  },
+                  {
+                      "type":  "immersivesmithing:heat_demo",
+                      "item":  "immersivesmithing:iron_blank",
+                      "windows":  "false",
+                      "text":  "Ein Rohling glüht bis Weiß und kühlt wieder zu Grau ab."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Kalt$(): grau, gefahrlos von Hand aufzuheben.$(br)$(l)Heiß$(): sieht genauso grau aus, aber anfassen kannst du es nicht mehr. Die heimtückischste Farbe: Sie sieht harmlos aus, und deine Finger schmollen danach ewig.$(br)$(l)Dunkelrot$(): das erste Glühen.$(br)$(l)Rotglut$(): Ab hier gibt Eisen dem Hammer nach."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Orange$(): die beste Hitze zum Schmieden von Eisen.$(br)$(l)Gelb$(): Das Metall glüht hell genug, um dabei zu lesen.$(br)$(l)Weiß$(): die Grenze für Eisen. Darüber $(l:immersivesmithing:forge/hazards)verbrennt$(/l) Eisen.$(br2)Je heller das Metall, desto weniger wartet es. Ein weißglühender Rohling ist kein Grund, kurz auf einen Kuchen rauszugehen."
+                  }
+              ]
+}

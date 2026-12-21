@@ -1,0 +1,35 @@
+{
+    "name":  "Adamantium",
+    "icon":  "immersivesmithing:adamantium_ingot",
+    "category":  "immersivesmithing:next_book",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:adamantium_ingot",
+                      "text":  "Du hast Mithril gemeistert. Als Nächstes kommt $(l)Adamantium$(): das härteste und hitzebeständigste Metall. Es hat kein Erz; es wird aus Mithril legiert. Das dritte Buch handelt davon."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:diamond_dust",
+                      "text":  "Die Legierung braucht zwei Stäube, beide im Mörser zerstoßen: $(l)Diamantstaub$() aus einem Diamanten und $(l)Prismarinstaub$() aus einer Prismarinscherbe."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Ja, ein Diamant im Mörser. Nicht weinen: Er wird zu etwas Besserem.$(br2)Gib zwei Mithrilbarren, einen Diamantstaub und einen Prismarinstaub in einen Quarztiegel. Du bekommst zwei Adamantiumbarren. So viel Hitze gibt nur ein Tiegelofen mit Lohenkohle und Blasebalg. Die Esse schafft das nicht."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Im Rennofen ist die Beschickung dieselbe, in denselben Anteilen: auf jeden Diamantstaub ein Prismarinstaub und zwei Mithrilbarren.$(br2)Adamantium ist bis zuletzt wählerisch. Es wird nur in eine Seelensandform gegossen und nur in einem Seelensandfass ausgeglüht."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Gewöhnlichen Sand nimmt es nicht an. Leg dir rechtzeitig einen Vorrat Seelensand an: Den Weg in den Nether kennst du ja schon.$(br2)Dafür kannst du alles daraus schmieden: Werkzeuge, Waffen und Rüstung. Wie genau, erzählt das dritte Buch."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:adamantium_guide",
+                      "text":  "Das $(l)Adamantiumbuch$(): ein Buch und ein Adamantiumbarren. Ab hier weist es dir den Weg."
+                  }
+              ]
+}

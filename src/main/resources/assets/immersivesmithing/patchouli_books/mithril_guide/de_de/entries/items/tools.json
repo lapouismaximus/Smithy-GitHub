@@ -1,0 +1,25 @@
+{
+    "name":  "Werkzeuge und Waffen",
+    "icon":  "immersivesmithing:mithril_pickaxe",
+    "category":  "immersivesmithing:items",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mithrilteile werden aus denselben Rohlingen wie eiserne geschmiedet und auf demselben Tisch mit demselben Stiel montiert. Nur das Metall ändert sich, und mit ihm alles andere.$(br2)Ja, du musst die Spitzhacke noch einmal schmieden. Nein, die alte ist nicht beleidigt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Was Mithril dem Eisen voraushat:$(br)es baut alles ab, was eine Diamantspitzhacke abbaut, und sogar schneller;$(br)es hält um ein Vielfaches länger als Eisen, wenn auch nicht so lange wie Diamant;$(br)es schneidet und hackt härter als Eisen;$(br)es lässt sich fast wie Gold verzaubern, und von solcher Zähigkeit hat Gold nie geträumt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mithrilschwert, -spitzhacke, -axt, -schaufel und -hacke bestehen aus denselben Teilen: einem Arbeitsteil und einem Stiel, dazu Parierstange und Knauf beim Schwert und ein Keil bei den übrigen.$(br2)Die Teile werden bei Mithrilhitze poliert, ausgeglüht und abgeschreckt. Die Skala sagt es dir."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:mithril_repair_kit",
+                      "text":  "Ein $(l)Mithril-Reparaturset$() wird aus Leder und Mithrilbarren gemacht. Es repariert Mithrilsachen, so wie das Eisenset eiserne."
+                  }
+              ]
+}

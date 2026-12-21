@@ -1,0 +1,40 @@
+{
+    "name":  "Ordnung halten",
+    "icon":  "immersivesmithing:tool_rack",
+    "category":  "immersivesmithing:first_steps",
+    "sortnum":  4,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Eine gute Schmiede ist eine, in der alles an seinem Platz ist und nichts brennt außer der Esse.$(br2)Drei Dinge sorgen dafür: ein Werkzeugbrett, ein Abkühlgestell und ein Glas für Pulver. Sonst beklag dich nicht, dass die Zange schon wieder in der Truhe unter der Kohle liegt."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:tool_rack",
+                      "text":  "Das $(l)Werkzeugbrett$() hängt an der Wand. Rechtsklick mit einem Werkzeug hängt es auf, Rechtsklick mit leerer Hand nimmt es ab."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Das Brett hat vier Haken. Daran hängen Hammer, leere Zange, Drahtbürste, Besen, Polierstein und Feuerzeug.$(br2)So ist das Nötige immer in Sicht und geht nie in der Tasche verloren. Ein Ersatzwerkzeug am Haken hat noch keinem geschadet: Ein Hammer bricht immer genau dann, wenn der Rohling am heißesten ist."
+                  },
+                  {
+                      "type":  "patchouli:stonecutting",
+                      "recipe":  "immersivesmithing:cooling_rack_from_smooth_stone",
+                      "recipe2":  "immersivesmithing:cooling_rack_from_slab",
+                      "text":  "Das $(l)Abkühlgestell$() hat vier Plätze für heiße Barren und Rohlinge."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Zange hält ein Ding, und Arbeit gibt es meist mehr. Leg einen heißen Barren oder Rohling mit der Zange aufs Gestell, und deine Hände sind frei für den nächsten.$(br2)Auf dem Gestell kühlt Metall von selbst ab. Heiße Stücke nimmst du mit der Zange, abgekühlte von Hand. Verwechsle sie nur nicht, sonst lehrt dich das Gestell schneller als dieses Buch.$(br2)Leg Schnee, Eis oder Blaueis unter das Gestell, und Metall kühlt schneller ab. Glühendes Metall kann bei solcher Kälte aber reißen: Je kälter, desto wahrscheinlicher."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:flux_jar",
+                      "text":  "Ein $(l)Glas$() bewahrt Borax und Pulver direkt am Arbeitsplatz auf."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Gib Pulver von Hand mit Rechtsklick ins Glas oder schütte es direkt aus dem Mörser hinein. Ein Glas fasst bis zu sechzehn Portionen eines Pulvers. Rechtsklick mit leerer Hand nimmt eine heraus, Shift + Rechtsklick nimmt das ganze Glas.$(br2)Ein Mörser und ein Tiegel in der Nähe nehmen sich selbst, was sie aus Gläsern brauchen: Kein Rennen zur Truhe mehr."
+                  }
+              ]
+}

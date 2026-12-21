@@ -1,0 +1,29 @@
+{
+    "name":  "Tinte",
+    "icon":  "minecraft:ink_sac",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  8,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:ink_sac",
+                      "text":  "$(l)Tinte$() ist ein Tintenbeutel in einem Wasserbottich. Heimische Flüssigkeit von Adamantium.$(br2)$(l)Resonanz$(): Polsterung aus Phantomhaut."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schwert$(): Angriffe aus dem Schleichen oder von hinten +25% Schaden.$(br)$(l)Spitzhacke$(): +50% Abbaugeschwindigkeit im Dunkeln.$(br)$(l)Axt$(): Angriffe aus dem Schleichen oder von hinten +25%, hackt im Dunkeln 50% schneller.$(br)$(l)Schaufel$(): gräbt im Dunkeln 50% schneller.$(br)$(l)Hacke$(): Nachts und im Dunkeln geben reife Feldfrüchte in 25% der Fälle ein zusätzliches Stück."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Resonanz mit Kaninchenfell$(): Schleichangriffe und kritische Treffer addieren sich, die Hacke gibt 1,5-mal so oft zusätzliche Ernte.$(br2)Leise anschleichen, hart zuschlagen, ohne Abschied gehen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Rüstung$():$(br)2 - Dämmerung: Nachtsicht, im Dunkeln wirst du erst 25% näher bemerkt.$(br)3 - Schatten: Sculk hört dich nicht, +25% Schaden gegen eine Kreatur, die dich nicht ins Visier nimmt.$(br)4 - [V] Mantel der Finsternis: 5 s Unsichtbarkeit, Kreaturen verlieren dich. Abklingzeit 75 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Paare$():$(br)+ Chorus-Aufguss - Schattenschritt: 2 s Unsichtbarkeit nach einer Perle oder Chorusfrucht.$(br)+ Meeressole - Tiefe.$(br)+ Öl - Stille.$(br)+ Schillernde Tinte - Halbschatten: Kreaturen im Umkreis von 12 Blöcken leuchten.$(br)+ Spinnengift - Schwarze Witwe: Angriffe von hinten vergiften für 3 s."
+                  }
+              ]
+}

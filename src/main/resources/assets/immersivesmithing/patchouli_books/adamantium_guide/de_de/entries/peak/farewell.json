@@ -1,0 +1,16 @@
+{
+    "name":  "Die letzte Seite",
+    "icon":  "immersivesmithing:adamantium_guide",
+    "category":  "immersivesmithing:peak",
+    "sortnum":  3,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Du bist vom ersten Eisenbarren bis zum Adamantium gekommen. Du hast geschmiedet, ausgeglüht, abgeschreckt, in Tiegeln und im Rennofen geschmolzen, knietief im Seelensand gestanden und Diamanten zerstoßen.$(br2)Kaum jemand in dieser Welt weiß mehr über die Schmiede als du."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Es gibt keine Bücher mehr. Ab hier gibt es nur deine Schmiede, deine Builds und deine Fehler, die du zu Schrott schmelzen und von vorn beginnen wirst.$(br2)Halt die Esse am Brennen."
+                  }
+              ]
+}

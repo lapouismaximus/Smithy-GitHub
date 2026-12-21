@@ -1,6 +1,6 @@
 {
   "guide.immersivesmithing.edition": "First Edition",
-  "itemGroup.immersivesmithing": "Smithy",
+  "itemGroup.immersivesmithing": "Smithed & Smitten",
 
   "block.immersivesmithing.smithing_anvil": "Smithing Anvil",
   "block.immersivesmithing.smithing_forge": "Smithing Forge",
@@ -805,7 +805,8 @@
   "ability.immersivesmithing.ghast_tear": "Tear",
   "key.immersivesmithing.ability": "Armor ability",
   "key.immersivesmithing.hide_projection": "Hide guide book structure projection",
-  "key.categories.immersivesmithing": "Smithy",
+  "pack.immersivesmithing.armor_16x": "Smithed & Smitten: 16x Armor",
+  "key.categories.immersivesmithing": "Smithed & Smitten",
   "message.immersivesmithing.ability.none": "Only a set of 4 pieces of one liquid gives an ability",
   "message.immersivesmithing.ability.passive": "The Nether Lament tear triggers by itself, instead of death",
   "message.immersivesmithing.ability.cooldown": "Ability recharging",

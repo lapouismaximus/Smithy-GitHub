@@ -1,0 +1,40 @@
+{
+    "name":  "Handwerkzeug",
+    "icon":  "immersivesmithing:smithing_hammer",
+    "category":  "immersivesmithing:first_steps",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_tongs",
+                      "text":  "Heißes Metall fasst man nie mit bloßen Händen an; dafür gibt es die $(l)Zange$(). Sie hält ein Ding: einen Rohling, ein Teil, einen Barren oder einen Tiegel."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Rechtsklick mit der Zange auf Esse, Amboss oder ein Gestell nimmt auf oder legt ab. Shift + Rechtsklick öffnet die Zange.$(br2)$(l)Vorsicht!$() Glühendes Metall in der Tasche brennt: Solange es heiß ist, verlierst du Gesundheit, und je heißer, desto mehr. Metall in der Zange brennt nicht, und $(l)Handschuhe$() schützen dich auch vor heißem Metall in der Tasche."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_hammer",
+                      "text":  "Der $(l)Hammer$() ist das wichtigste Werkzeug des Schmieds. Ein heißer Rohling auf dem Amboss, Rechtsklick mit dem Hammer, und das Schmieden beginnt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Schlag nur heißes Metall: Kaltes gibt dem Hammer nicht nach, wie fest du auch draufhaust. Die Nachbarn merken die Mühe; der Rohling nicht.$(br2)Wohin man schlägt und wie man den Takt hält, steht im Kapitel über das Schmieden. Merk dir fürs Erste: Hammer in der einen Hand, Geduld in der anderen."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:wire_brush",
+                      "text":  "In der Esse setzt Metall $(l)Zunder$() an. Vor dem Schmieden entfernt man ihn mit einer $(l)Drahtbürste$(): Rechtsklick auf den Rohling auf dem Amboss."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:broom",
+                      "text":  "Abgeschlagener Zunder fällt auf den Amboss. Feg ihn mit einem $(l)Besen$() weg: Rechtsklick auf dem Amboss halten."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Eine Schmiede ist kein Salon, aber auch keine Müllhalde. Feg nach jedem Rohling: Auf einem sauberen Amboss arbeitet es sich schöner, und Zunder knirscht nicht unter den Füßen.$(br2)Hab kein Mitleid mit dem Zunder; er hat seinen Dienst getan. Ein guter Schmied fegt öfter, als er angibt, und er gibt viel an."
+                  }
+              ]
+}

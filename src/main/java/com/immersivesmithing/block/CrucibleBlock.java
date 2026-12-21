@@ -133,6 +133,22 @@ public class CrucibleBlock extends BaseEntityBlock implements net.minecraft.worl
         return SHAPE;
     }
 
+    /** Расплав в тигле булькает: под крышкой — глухо, открытый (под леткой штукофена) — громче и с искорками. */
+    @Override
+    public void animateTick(BlockState state, Level level, BlockPos pos, net.minecraft.util.RandomSource random) {
+        if (!(level.getBlockEntity(pos) instanceof CrucibleBlockEntity be)) return;
+        if (be.getData().metal() <= 0 || !Crucible.isLiquid(be.getData(), be.getTemperature())) return;
+        boolean open = underBloomery(level, pos);
+        if (random.nextInt(6) == 0) {
+            level.playLocalSound(pos.getX() + 0.5, pos.getY() + 0.4, pos.getZ() + 0.5, SoundEvents.LAVA_POP, SoundSource.BLOCKS,
+                    open ? 0.3F : 0.15F, (open ? 1.1F : 0.8F) + random.nextFloat() * 0.4F, false);
+        }
+        if (open && random.nextInt(4) == 0) {
+            level.addParticle(com.immersivesmithing.registry.ModParticles.EMBER.get(), pos.getX() + 0.4 + random.nextDouble() * 0.2,
+                    pos.getY() + 0.5, pos.getZ() + 0.4 + random.nextDouble() * 0.2, 0, 0.03, 0);
+        }
+    }
+
     /** Тигель целиком рисует {@link com.immersivesmithing.client.render.CrucibleRenderer} — раскалённым по температуре. */
     @Override
     protected RenderShape getRenderShape(BlockState state) {

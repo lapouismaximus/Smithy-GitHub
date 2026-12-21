@@ -1,0 +1,26 @@
+{
+    "name":  "Fenster",
+    "icon":  "immersivesmithing:smithing_hammer",
+    "category":  "immersivesmithing:heat",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Jede Arbeit hat ihre eigene Hitze, und die Skala markiert sie mit Klammern, den $(l)Fenstern$():$(br)$(2)grün$() oben: Du kannst schmieden;$(br)$(6)bernstein$() oben: das Ausglühfenster;$(br)$(9)blau$() unten: das Abschreckfenster;$(br)$(f)weißer$() Strich: was die Esse gerade hergibt."
+                  },
+                  {
+                      "type":  "immersivesmithing:heat_demo",
+                      "item":  "immersivesmithing:iron_blank",
+                      "windows":  "true",
+                      "text":  "$(2)Schmiede-$(), $(6)Ausglüh-$() und $(9)Abschreckfenster$() von Eisen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Das $(2)Schmieden$() beginnt bei Rotglut. Das Fenster ist bei Orange am breitesten: Dort verzeiht ein Schlag mehr. Auf dunkelrotes Metall zu schlagen stumpft nur den Hammer ab.$(br2)Das $(6)Ausglühen$() ist ein schmales Fenster innerhalb der Rotglut. Überhitzt du darüber hinaus, ist das Ausglühen verloren: von vorn."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Das $(9)Abschrecken$() liegt noch tiefer, an der Grenze zwischen Dunkelrot und Rot. Wirf das Teil in den Bottich, solange es im Fenster ist.$(br2)Ausglüh- und Abschreckfenster sind schmal, darum ist die Skala um sie herum gestreckt: schwer zu verfehlen, wenn du auf die Marke schaust und nicht in die Wolken."
+                  }
+              ]
+}

@@ -1,0 +1,17 @@
+{
+    "name":  "Ausglühen",
+    "icon":  "immersivesmithing:quench_barrel",
+    "category":  "immersivesmithing:soul_sand",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:quench_barrel",
+                      "text":  "Auch ausgeglüht wird Adamantium nur in Seelensand. Füll das $(l)Ausglühfass$() damit (Rechtsklick mit dem Sand). Gewöhnlichen Sand schaufelst du vorher aus, solange das Fass leer ist."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Gute Nachricht: Seelensand taugt auch für Eisen und Mithril. Ein Fass davon deckt das ganze Ausglühen in der Schmiede ab, und der gewöhnliche Sand darf zurück an den Strand.$(br2)Das Ausglühen selbst ist dasselbe: Das Teil kommt bei Ausglühhitze hinein und kühlt langsam im Sand ab. Das Ausglühfenster steht in $(l:immersivesmithing:adamantium/heat)Kapitel 1$(/l)."
+                  }
+              ]
+}

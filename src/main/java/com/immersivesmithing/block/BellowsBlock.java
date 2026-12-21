@@ -183,8 +183,12 @@ public class BellowsBlock extends BaseEntityBlock {
                 1.5F + level.random.nextFloat() * 0.2F);
         if (level instanceof ServerLevel server) {
             BlockPos f = forge.blowPos();
-            server.sendParticles(ParticleTypes.FLAME, f.getX() + 0.5, f.getY() + 0.75, f.getZ() + 0.5, 8, 0.2, 0.05, 0.2, 0.03);
-            server.sendParticles(ParticleTypes.LAVA, f.getX() + 0.5, f.getY() + 0.75, f.getZ() + 0.5, 2, 0.15, 0.02, 0.15, 0);
+            // качок — пачка искорок жара из углей; у штукофена — по всей шахте
+            boolean bloomery = forge instanceof com.immersivesmithing.block.entity.BloomeryTuyereBlockEntity
+                    || forge instanceof com.immersivesmithing.block.entity.BloomeryTapBlockEntity;
+            var ember = com.immersivesmithing.registry.ModParticles.EMBER.get();
+            if (bloomery) server.sendParticles(ember, f.getX() + 0.5, f.getY() + 2.2, f.getZ() + 0.5, 24, 0.22, 1.6, 0.22, 0.06);
+            else server.sendParticles(ember, f.getX() + 0.5, f.getY() + 0.75, f.getZ() + 0.5, 14, 0.2, 0.04, 0.2, 0.05);
         }
         level.playSound(null, forge.blowPos(), SoundEvents.FIRECHARGE_USE, SoundSource.BLOCKS, 0.25F, 0.6F);
         return InteractionResult.CONSUME;

@@ -1,0 +1,20 @@
+{
+    "name":  "Rüstung abschrecken",
+    "icon":  "immersivesmithing:quench_tub",
+    "category":  "immersivesmithing:armor",
+    "sortnum":  3,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Platten werden wie Teile abgeschreckt: erst $(l:immersivesmithing:annealing/annealing)Ausglühen$(/l), dann $(l:immersivesmithing:temper/quenching)Abschrecken$(/l). Das Abschrecken gibt der Rüstung Haltbarkeit.$(br2)Schreck die Platte ab, die jetzt in die Rüstung kommt: eine einfache für leichte, eine verstärkte für mittlere, eine Verbundplatte für schwere."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Eine abgeschreckte Platte lässt sich nicht mehr verschweißen: Der Tisch legt sie nicht neben Borax oder Amethyst. Erst schweißen und bearbeiten, dann abschrecken.$(br2)Ein Rüstungsteil, eine Flüssigkeit: Beide Platten und die Basis müssen in demselben abgeschreckt sein, sonst montiert der Tisch nichts."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Wasser oder Öl liegt bei dir; es gelten dieselben Regeln wie für Teile. Aber es gibt Flüssigkeiten, die Rüstung färben und einem ganzen Set besondere Kräfte verleihen.$(br2)Die stehen im Mithrilbuch. Wie man es anfertigt, steht im letzten Kapitel."
+                  }
+              ]
+}

@@ -1,0 +1,26 @@
+{
+    "name":  "Adamantiumhitze",
+    "icon":  "immersivesmithing:adamantium_blank",
+    "category":  "immersivesmithing:adamantium",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Adamantium ist in allem heißer als Mithril. Die Skala streckt sich für es von selbst: Adamantium wird bei seiner eigenen, viel stärkeren Hitze rot und gelb.$(br2)Die Farben sehen gleich aus; du brauchst nur mehr Feuer."
+                  },
+                  {
+                      "type":  "immersivesmithing:heat_demo",
+                      "item":  "immersivesmithing:adamantium_blank",
+                      "windows":  "true",
+                      "text":  "$(2)Schmieden$(), $(6)Ausglühen$() und $(9)Abschrecken$() von Adamantium."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Das $(2)Schmieden$() beginnt bei Rotglut. Eine Kohleesse mit Blasebalg erreicht gerade den Rand des Fensters: Du kannst schmieden, aber halt den Atem an. Das bequeme Fenster ist Orange, und dorthin kommt die Esse nur mit Lohenkohle.$(br2)Gute Nachricht: Adamantium verbrennt in der Esse nie. Schlechte Nachricht: Du brauchst viel Lohenkohle."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(6)Ausglühen$() und $(9)Abschrecken$() geschehen bei Rotglut: Ausglühen etwas höher, Abschrecken etwas tiefer. Die Fenster sind so schmal wie beim Eisen.$(br2)Eine Kohleesse erreicht die Ausglühhitze nicht; du brauchst Lohenkohle. Abschrecken klappt mit Kohle und Blasebalg. Ausglühen in Seelensand steht in Kapitel 3."
+                  }
+              ]
+}

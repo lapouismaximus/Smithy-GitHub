@@ -1,0 +1,21 @@
+{
+    "name":  "Gallert",
+    "icon":  "minecraft:slime_ball",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  6,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:slime_ball",
+                      "text":  "$(l)Gallert$() ist ein Schleimball in einem Wasserbottich. Es ist ein $(l)Katalysator$(): kein eigenes Rüstungsset, es wirkt nur in einem Paar.$(br2)$(l)Resonanz$(): Polsterung aus Gürteltier-Hornschilden."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schwert$(): +1 Rückstoß, bis zu 2,5. Mit Gürteltier-Hornschild am Griff bis zu 3.$(br)$(l)Spitzhacke$(): 50% der Benutzungen kosten keine Haltbarkeit, aber nicht mehr als 90%.$(br)$(l)Axt$(): sowohl der Rückstoß des Schwerts als auch die gesparte Haltbarkeit der Spitzhacke.$(br)$(l)Schaufel und Hacke$(): 50% der Benutzungen kosten keine Haltbarkeit."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Paare$():$(br)+ Klage des Nethers - Federnd: Fallschaden -50%, Rückstoßresistenz +20%.$(br)+ Öl - Abstoßung.$(br)+ Chorus-Aufguss - Gummischritt: Perlen schaden nicht; aus über 4 Blöcken landest du unverletzt und federst die halbe Höhe hoch, beim Schleichen ohne Federn."
+                  }
+              ]
+}

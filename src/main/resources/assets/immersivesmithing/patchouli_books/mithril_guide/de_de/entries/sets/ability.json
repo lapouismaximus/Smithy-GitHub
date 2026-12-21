@@ -1,0 +1,20 @@
+{
+    "name":  "Die Fähigkeit",
+    "icon":  "immersivesmithing:mithril_light_helmet",
+    "category":  "immersivesmithing:sets",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Fähigkeit eines Vierer-Sets wird mit der Taste $(l)V$() eingesetzt. Du kannst sie in den Steuerungseinstellungen neu belegen.$(br2)Während sie auflädt, zeigt ein Symbol, wie lange es noch dauert. Je stärker das Set, desto kürzer die Abklingzeit."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Klage des Nethers hat keine Taste. Ihre Träne löst von selbst aus, wenn ein Schlag dich töten würde: Du bleibst mit 4 ❤ am Leben. Danach sammelt sie 20 Minuten lang Kraft.$(br2)Drück V, und die Rüstung erinnert dich höflich daran, dass sie schon Wache hält."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Eisenrüstung bildet auch Sets, aber mit Stärke ×0,5. Eisen ergibt keine Paare: Für ein Paar müssen alle vier Teile aus Mithril oder Adamantium sein.$(br2)Eisen ist also ein guter Anfang, nicht das Ende des Weges."
+                  }
+              ]
+}

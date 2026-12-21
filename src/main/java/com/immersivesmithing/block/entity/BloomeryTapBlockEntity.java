@@ -593,16 +593,16 @@ public class BloomeryTapBlockEntity extends BlockEntity implements Blowable {
         }
         // гул: раскалённая печь на тяге гудит низко и ровно — внахлёст, чтобы не было пауз; громче с жаром и мехами
         if (level.getGameTime() % 10 == 0) com.immersivesmithing.client.BloomeryRoarSound.ensure(b);
-        // искры: вылетают вверх дугой и падают — от жара и от каждого качка мехов
-        float sparks = Math.max(0, h - 0.25F) * 0.8F + air * 0.6F;
+        // искорки жара: взлетают по шахте и вылетают из колошника — от жара и от каждого качка мехов
+        float sparks = 0.3F + Math.max(0, h - 0.25F) * 0.8F + air * 0.9F;
         int n = (int) sparks + (r.nextFloat() < sparks % 1 ? 1 : 0);
         for (int i = 0; i < n; i++) {
             // со всей глубины шахты: снизу — от углей, выше — уже летящие к колошнику
             double sy = bed + r.nextFloat() * (y + 0.1 - bed);
             double spread = sy < y - 0.1 ? 0.06 : 0.18; // в шахте стенки не дают разлетаться
-            level.addParticle(com.immersivesmithing.registry.ModParticles.SPARK.get(),
+            level.addParticle(com.immersivesmithing.registry.ModParticles.EMBER.get(),
                     x + (r.nextFloat() - 0.5) * 0.6, sy, z + (r.nextFloat() - 0.5) * 0.6,
-                    (r.nextFloat() - 0.5) * spread, 0.12 + 0.3 * h + r.nextFloat() * 0.12, (r.nextFloat() - 0.5) * spread);
+                    (r.nextFloat() - 0.5) * spread * 0.5, 0.06 + 0.08 * h + r.nextFloat() * 0.05, (r.nextFloat() - 0.5) * spread * 0.5);
         }
     }
 

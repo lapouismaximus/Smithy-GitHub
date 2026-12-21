@@ -1,0 +1,26 @@
+{
+    "name":  "Quarztiegel und Ofen",
+    "icon":  "immersivesmithing:melting_furnace",
+    "category":  "immersivesmithing:next_book",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mithril braucht einen $(l)Quarztiegel$() und einen $(l)Tiegelofen$(). Beide brauchen $(l)Quarzton$(): Quarzstaub und Ton, zusammen im Mörser zerstoßen. Auch Quarz wird dort zerstoßen.$(br2)Brenn Quarzton in einem gewöhnlichen Ofen, und du bekommst einen $(l)Schamottstein$()."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:melting_furnace",
+                      "text":  "Der $(l)Tiegelofen$(): acht Schamottsteine um einen Schmelzofen herum. Er ist nur für Tiegel da."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Zünde ihn an wie die Esse: Anzündmaterial, Kohle, Feuerzeug und ein Blasebalg an der Feuerung. Rechtsklick von Hand öffnet und schließt die Tür; die Zange stellt den Tiegel hinein und holt ihn heraus.$(br2)Kohle mit Blasebalg macht ihn heiß genug für Mithril. Eine offene Tür lässt die Hitze hinaus: Lass sie nicht sperrangelweit offen."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:raw_quartz_crucible",
+                      "text":  "Ein $(l)ungebrannter Quarztiegel$() wird aus Quarzton geformt. Er wird im Tiegelofen mit Blasebalg gebrannt: So heiß wird die Esse nicht."
+                  }
+              ]
+}

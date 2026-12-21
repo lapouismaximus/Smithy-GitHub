@@ -1,0 +1,26 @@
+{
+    "name":  "Tiegelofen",
+    "icon":  "immersivesmithing:melting_furnace",
+    "category":  "immersivesmithing:furnace",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:melting_furnace",
+                      "text":  "Der $(l)Tiegelofen$() besteht aus acht Schamottsteinen um einen Schmelzofen herum. Er ist zwei Blöcke hoch: unten die Feuerung, oben die Kammer mit Tür."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Der Ofen ist nur für Tiegel: keine Rohlinge, keine Teile. Für die gibt es die Esse, und sie ist nicht beleidigt.$(br2)Zünde den Ofen an wie die Esse: Anzündmaterial, Kohle, Feuerzeug und ein Blasebalg an der Feuerung. Lohenkohle braucht kein Anzündmaterial: Zünde sie mit Feuerzeug oder Lohenpulver direkt in einer kalten Feuerung an."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Rechtsklick von Hand öffnet und schließt die Tür. Solange sie offen ist, stellt die Zange den Tiegel hinein und holt ihn heraus.$(br2)Die Kammer heizt langsam auf, kühlt aber auch langsam ab. Eine offene Tür lässt die Hitze hinaus und hindert den Ofen am Aufheizen, also steh nicht davor und halt sie auf wie bei einem Kühlschrank."
+                  },
+                  {
+                      "type":  "patchouli:smelting",
+                      "recipe":  "immersivesmithing:firebrick",
+                      "text":  "Ein $(l)Schamottstein$() wird in einem gewöhnlichen Ofen aus Quarzton gebrannt. Quarzton wird im Mörser aus Quarzstaub und Ton zerstoßen."
+                  }
+              ]
+}

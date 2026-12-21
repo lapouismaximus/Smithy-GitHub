@@ -1,0 +1,25 @@
+{
+    "name":  "Abschrecken",
+    "icon":  "immersivesmithing:quench_tub",
+    "category":  "immersivesmithing:temper",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Das $(l)Abschrecken$() ist der letzte Schritt vor der Montage. Ein glühendes Teil wird in einer Flüssigkeit schlagartig abgekühlt, und das Metall wird härter und der Gegenstand daraus zäher.$(br2)Es ist der lauteste Moment in einer Schmiede: ein Zischen, Dampf und der erleichterte Seufzer des Schmieds, wenn nichts gerissen ist."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:quench_tub",
+                      "text":  "Der $(l)Abschreckbottich$(). Gieß einen Eimer Wasser oder Öl hinein: genug für zwei Härtungen. Mit einem leeren Eimer schöpfst du es heraus."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Erhitze ein poliertes Teil bis ins $(9)blaue Fenster$() der $(l:immersivesmithing:heat/windows)Skala$(/l) und klick mit der Zange rechts auf den Bottich: Das Teil sinkt auf den Grund.$(br2)Lass es dort abkühlen. Nimmst du es zu früh heraus, gibt es keine Härtung, aber die Flüssigkeit ist schon verbraucht. Shift + Rechtsklick mit der Zange holt es heraus."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Das Fenster verfehlt?$(br2)$(l)Kälter$(): Du bekommst nur eine $(l)oberflächliche$() Härtung, schwach, aber ohne Risiko;$(br2)$(l)heißer$(): Das Teil härtet nicht, und die Rissgefahr wächst mit jeder zusätzlichen Hitzestufe.$(br2)Die Flüssigkeit wird so oder so verbraucht."
+                  }
+              ]
+}

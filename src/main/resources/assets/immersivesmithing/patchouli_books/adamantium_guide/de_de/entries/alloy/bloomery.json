@@ -1,0 +1,16 @@
+{
+    "name":  "Legierung im Rennofen",
+    "icon":  "immersivesmithing:firebrick_masonry",
+    "category":  "immersivesmithing:alloy",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Der Rennofen nimmt dieselbe Beschickung, nur in größerem Maßstab. Jeder Satz sind zwei Mithrilbarren, Diamantstaub und Prismarinstaub. Bis zu vier Sätze: acht Adamantiumbarren in einer Schmelze.$(br2)Acht Mithrilbarren rein, acht Adamantium raus. Die Diamanten kommen leider nicht zurück."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Hitze ist dieselbe wie im Ofen: Lohenkohle und Blasebalg. Der Schacht ist groß und heizt langsam auf, also leg dir Geduld und Kohle auf Vorrat.$(br2)Die Schmelze wird in einen Quarztiegel abgestochen, zwei Barren auf einmal."
+                  }
+              ]
+}

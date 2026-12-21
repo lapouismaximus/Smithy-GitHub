@@ -1,0 +1,24 @@
+{
+    "name":  "Montage und Zerlegen",
+    "icon":  "immersivesmithing:iron_pickaxe_head",
+    "category":  "immersivesmithing:tools",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Ein $(l)Werkzeug$() besteht aus drei Teilen: Kopf, Keil und Stiel. Ein $(l)Schwert$() aus vier: Klinge, Parierstange, Griff und Knauf.$(br2)Zieh die Teile mit der Maus auf den Tisch; der Tisch entscheidet, wohin sie gehören. Fahr über ein Teil, und ein Schild zeigt, was es ist und wie gut."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Sobald der Gegenstand komplett ist, zeigt der Tisch, was du bekommst: Haltbarkeit, Härtungsboni und jeden Ärger durch unpolierte und nicht abgeschreckte Teile. Drück „Montieren“.$(br2)Gefällt es dir nicht? Ordne um. Ein Teil lässt sich wieder nach unten ziehen oder auf dem Tisch verschieben. Der Tisch ist geduldig, anders als die Esse."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Haltbarkeit eines Gegenstands setzt sich aus allem zusammen, was hineingegangen ist: der Härtung jedes Teils, der Politur und dem Material von Stiel oder Griff.$(br2)Ein Gegenstand aus guten Teilen und einer aus dem, was gerade herumlag, sind also zwei verschiedene Dinge, auch wenn sie gleich aussehen. Das Schild zeigt den Unterschied, bevor es zu spät ist."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Was montiert ist, lässt sich $(l)zerlegen$(). Leg den Gegenstand in die Mitte eines leeren Tisches und drück „Zerlegen“: Die Teile kommen zurück.$(br2)Die Abnutzung geht in das Arbeitsteil und kehrt zurück, wenn du den Gegenstand wieder montierst. So tauschst du einen Stiel, ohne einen gehärteten Kopf zu verlieren. Köpfe sind für immer; Stiele kommen und gehen."
+                  }
+              ]
+}

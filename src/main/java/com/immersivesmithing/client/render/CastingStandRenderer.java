@@ -94,10 +94,13 @@ public class CastingStandRenderer implements BlockEntityRenderer<CastingStandBlo
                 ModelData.EMPTY, RenderType.cutout());
         pose.popPose();
         boolean liquid = Crucible.isLiquid(data, temp) || t >= 0;
-        float[] tint = liquid ? CrucibleVisuals.moltenTint(data.alloy(), temp) : HeatVisuals.tint(temp);
+        // при разливке — металл, который льют: вылили всё — тигель пуст и «забыл» металл (пустой считается мифриловым),
+        // и струя с каплями шла бледно-голубой вместо цвета железа
+        var alloy = t >= 0 ? stand.getMoldAlloy() : data.alloy();
+        float[] tint = liquid ? CrucibleVisuals.moltenTint(alloy, temp) : HeatVisuals.tint(com.immersivesmithing.smithing.Heat.visual(alloy.ingot(), temp));
         int hot = liquid ? CrucibleVisuals.moltenLight(light, temp) : HeatVisuals.light(light, temp);
         VertexConsumer vc = CrucibleVisuals.metalBuffer(buffers);
-        var metal = CrucibleVisuals.sprite(liquid ? CrucibleVisuals.MOLTEN : data.alloy().metalTexture());
+        var metal = CrucibleVisuals.sprite(liquid ? CrucibleVisuals.MOLTEN : alloy.metalTexture());
         if (hasCrucible) {
             pose.pushPose();
             pose.translate(0, CRUCIBLE_Y, CRUCIBLE_SHIFT_Z);
@@ -118,6 +121,11 @@ public class CastingStandRenderer implements BlockEntityRenderer<CastingStandBlo
         float[] s = PourGeometry.surface(tilt, amount);
         if (s != null) {
             CrucibleVisuals.top(pose, vc, metal, CrucibleVisuals.IN0, s[1], CrucibleVisuals.IN1, s[2], s[0], tint, hot, -1, -1);
+            // расплав булькает, пока тигель стоит ровно (при разливке — не до того)
+            if (t < 0 && Crucible.isLiquid(data, temp) && s[2] - s[1] > 3) {
+                CrucibleVisuals.bubbles(pose, vc, CrucibleVisuals.IN0, s[1], CrucibleVisuals.IN1, s[2], s[0], s[0] + 3, tint, hot,
+                        stand.getBlockPos().asLong());
+            }
         }
         if (flowing) {
             // струя тоньше, когда металла почти не осталось
@@ -125,7 +133,7 @@ public class CastingStandRenderer implements BlockEntityRenderer<CastingStandBlo
             renderStream(stand, pose, vc, metal, tilt, w, tint, hot);
         }
         // после разливки с носика срываются две капли расплава — в цвет металла
-        if (t >= 0) renderDrips(pose, vc, metal, t, PourGeometry.angleFor(after), CrucibleVisuals.moltenTint(data.alloy(), temp),
+        if (t >= 0) renderDrips(pose, vc, metal, t, PourGeometry.angleFor(after), CrucibleVisuals.moltenTint(alloy, temp),
                 CrucibleVisuals.moltenLight(light, temp));
         pose.popPose();
     }

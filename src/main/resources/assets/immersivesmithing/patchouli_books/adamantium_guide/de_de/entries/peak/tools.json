@@ -1,0 +1,16 @@
+{
+    "name":  "Werkzeuge eines Meisters",
+    "icon":  "immersivesmithing:adamantium_pickaxe",
+    "category":  "immersivesmithing:peak",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Bei Werkzeugen ändert das Metall die Stärke einer Flüssigkeit nicht, der Härtegrad aber schon: Großmeister gibt ×1,8.$(br2)Eine Spitzhacke in Feuersud mit Lohenrute: Erz schmilzt direkt am Abbau.$(br)Eine Axt in Schillernder Tinte: Der ganze Baum fällt, und nachts gibt er auch Erfahrung."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Jedes Werkzeug in Chorus-Aufguss: Beute landet direkt in deiner Tasche.$(br)Ein Schwert oder eine Spitzhacke in Klage des Nethers: Sie reparieren sich selbst, während du arbeitest.$(br2)Und zum Schluss: Parierstangen, Knäufe und Keile werden auch abgeschreckt. Eine Flüssigkeit in einem Nebenteil gibt ein Viertel ihrer Stärke dazu."
+                  }
+              ]
+}

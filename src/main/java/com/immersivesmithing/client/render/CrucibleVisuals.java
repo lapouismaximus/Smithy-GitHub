@@ -270,8 +270,8 @@ public final class CrucibleVisuals {
     }
 
     /** Сколько пузырьков одновременно может быть на расплаве и как долго живёт каждый, секунды. */
-    private static final int BUBBLES = 3;
-    private static final float BUBBLE_PERIOD = 1.6F;
+    private static final int BUBBLES = 5;
+    private static final float BUBBLE_PERIOD = 1.3F;
 
     /**
      * Пузырьки на расплаве — как у магмы под водой, но цвета металла (ярче поверхности): всплывают куполом, растут и
@@ -287,7 +287,7 @@ public final class CrucibleVisuals {
             long cycle = (long) Math.floor(shifted / BUBBLE_PERIOD);
             float ph = (shifted % BUBBLE_PERIOD) / BUBBLE_PERIOD;
             java.util.Random r = new java.util.Random(seed * 341_873L + cycle * 7919L + i * 131L);
-            if (r.nextFloat() < 0.3F) continue; // иногда пауза
+            if (r.nextFloat() < 0.15F) continue; // иногда пауза
             float bx = x0 + 1.0F + r.nextFloat() * (x1 - x0 - 2.0F), bz = z0 + 1.0F + r.nextFloat() * (z1 - z0 - 2.0F);
             int tu = r.nextInt(16), tv = r.nextInt(16);
             if (ph < 0.75F) {

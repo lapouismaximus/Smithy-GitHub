@@ -1,0 +1,24 @@
+{
+    "name":  "Schmelzen im Rennofen",
+    "icon":  "immersivesmithing:quartz_crucible",
+    "category":  "immersivesmithing:bloomery",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Kohle und Beschickung kommen durch den Abstich hinein oder werden von oben durch die Gicht eingeworfen. Angezündet wird durch den Abstich mit dem Feuerzeug oder Lohenpulver.$(br2)Die Hitze ist dieselbe wie im Tiegelofen: Kohle, Blasebalg, Lohenkohle. Sie baut sich nur langsamer auf: Der Schacht ist groß und schwer zu erwärmen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Beschickungsrezepte sind dieselben wie im Tiegel:$(br)Erz- und Kohlenstaub zu gleichen Teilen;$(br)Barren und Schrott zum Umschmelzen;$(br)die Adamantiumlegierung;$(br)Lohenkohle.$(br2)Die Beschickung schmilzt langsamer, aber alles auf einmal. Misch nichts: Der Rennofen nimmt nichts an, was nicht zu dem passt, was schon drin ist."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Schmelze wird in einen Tiegel abgestochen. Stell den Tiegel vor dem Abstich auf den Boden, unter den Ausguss, und klick mit der Hand rechts auf den Abstich: Bis zu zwei Barren fließen in den Tiegel.$(br2)Gebackene Lohenkohle nimmst du mit leerer Hand aus dem Abstich."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mithril stich nur in einen Quarztiegel ab. Ein Tontiegel springt höchstwahrscheinlich, und die Hälfte des Metalls wird zu Schrott.$(br2)Und kletter nicht in die Gicht eines brennenden Rennofens. Wir verstehen ja, dass du neugierig bist, was drin ist. Es ist heiß."
+                  }
+              ]
+}

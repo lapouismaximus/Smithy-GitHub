@@ -1,0 +1,26 @@
+{
+    "name":  "Brennstoff und Blasebalg",
+    "icon":  "minecraft:coal",
+    "category":  "immersivesmithing:forge",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:coal",
+                      "text":  "Die Esse verbrennt $(l)Kohle$() oder $(l)Holzkohle$(): Stämme und Bretter qualmen darin nur. Kohle hält in der Esse $(l)doppelt so lange$() wie in einem Ofen. Sie fasst einen halben Stapel."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "In eine brennende Esse kannst du jederzeit Brennstoff nachlegen; in eine kalte nur auf volles Anzündmaterial, sonst gibt es nichts, womit man sie anzündet.$(br2)Eine erloschene Esse kühlt langsam ab: Die Kohlen halten die Hitze lange. Also prüf es nicht vorschnell mit der Hand. Die Esse hat es, anders als du, nicht eilig."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:bellows",
+                      "text":  "Ohne Blasebalg erreicht die Esse $(l)Orangeglut$(), und das reicht für Eisen. Jeder Pumpstoß hebt die Hitze, bis zur $(l)Weißglut$(), und heizt schneller."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Luft lässt schnell nach: Willst du Hitze, pump weiter. Aber übereil dich nicht: Der Blasebalg muss sich wieder aufblähen, und zusätzliche Stöße verpuffen.$(br2)Unter Gebläse brennt Kohle spürbar schneller. Eisen schmiedet sich bei Orange bestens, also pump nicht ohne Not. Kohle wächst nicht auf Bäumen. Na ja, fast."
+                  }
+              ]
+}

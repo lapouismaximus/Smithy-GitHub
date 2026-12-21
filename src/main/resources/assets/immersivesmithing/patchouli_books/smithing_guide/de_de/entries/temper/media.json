@@ -1,0 +1,20 @@
+{
+    "name":  "Wasser und Öl",
+    "icon":  "minecraft:water_bucket",
+    "category":  "immersivesmithing:temper",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Wasser$() gibt es überall, und es kostet nichts. Aber es schreckt hart ab, und schlecht ausgeglühte Teile reißen darin öfter.$(br2)$(l)Öl$() ist sanfter: Risse sind seltener, und ein in Öl abgeschrecktes Arbeitsteil wird sogar noch etwas zäher."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Öl wird im Mörser aus vier beliebigen Samen gepresst, das ergibt einen Eimer. Die Hühner werden verärgert sein, aber der Schmied weiß es besser.$(br2)Bei einem gut ausgeglühten Teil gibt es kaum einen Unterschied. Ein zweifelhaftes vertraut man aber besser dem Öl an: Es verzeiht, was Wasser nicht verzeiht."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Eine Härtung bleibt für immer am Teil, es sei denn, du verbrennst es in der Esse: Dann sind Härtung und Ausglühen beide verloren.$(br2)$(l)Kettengeflecht$() wird nie abgeschreckt.$(br2)Es gibt auch Flüssigkeiten mit besonderen Eigenschaften; davon erzählt dir das nächste Buch."
+                  }
+              ]
+}

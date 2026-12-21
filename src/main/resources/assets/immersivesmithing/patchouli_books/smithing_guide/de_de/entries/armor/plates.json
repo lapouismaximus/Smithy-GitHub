@@ -1,0 +1,29 @@
+{
+    "name":  "Platten",
+    "icon":  "immersivesmithing:iron_armor_plate",
+    "category":  "immersivesmithing:armor",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Rüstung ruht auf $(l)Platten$(). Es gibt drei Arten, und jede wird aus zwei der vorherigen verschweißt:$(br2)eine $(l)Platte$() für leichte Rüstung;$(br)eine $(l)verstärkte$() für mittlere;$(br)eine $(l)Verbundplatte$() für schwere."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:iron_armor_plate",
+                      "text":  "Eine $(l)Platte$() wird auf dem Amboss aus einem großen Rohling geschmiedet. Sie kommt rau herunter: Polier sie wie jedes Teil."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Verstärkt$(): zwei Platten auf dem Montagetisch mit Borax in der Mitte.$(br2)$(l)Verbund$(): zwei verstärkte Platten und Amethyststaub. Amethyst wird im $(l:immersivesmithing:casting/mortar)Mörser$(/l) zerstoßen. Hübsch, teuer und sehr schmiedig."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Beide kommen $(l)ungeschmiedet$() vom Tisch. Erhitze sie und bring sie zum Amboss: Hier streckst du kein Metall, du bearbeitest die ganze Fläche. Schlag auf die markierte Stelle; nach einem sauberen Treffer leuchtet die nächste auf.$(br2)Eine Verbundplatte dauert länger: Geduld ist auch ein Metall."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Schiefe Schläge und Fehlschläge zählen nicht. Nimmst du eine unfertige Platte herunter, merkt sie sich die Schläge.$(br2)Eine bearbeitete Platte kommt ebenfalls rau heraus und wird poliert. Eine ungeschmiedete nimmt der Tisch nicht an, so sehr du auch bittest."
+                  }
+              ]
+}

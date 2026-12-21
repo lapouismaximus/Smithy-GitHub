@@ -1,0 +1,29 @@
+{
+    "name":  "Ausglühen",
+    "icon":  "immersivesmithing:quench_barrel",
+    "category":  "immersivesmithing:annealing",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Metall frisch unter dem Hammer ist so angespannt wie ein Schmied vor dem Liefertermin. Wirf es sofort in den Bottich, und es härtet schlecht.$(br2)Darum wird das Teil zuerst $(l)ausgeglüht$(): Es kühlt langsam im Sand ab. Das Ausglühen entscheidet, wie gut das Teil später härtet."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Arbeitsreihenfolge:$(br)$(l)1.$() auf dem Amboss schmieden;$(br)$(l)2.$() im Fass ausglühen;$(br)$(l)3.$() mit dem Stein polieren;$(br)$(l)4.$() im Bottich abschrecken;$(br)$(l)5.$() auf dem Tisch montieren.$(br2)Du kannst Schritte auslassen, aber jeder ausgelassene rächt sich. Metall merkt sich alles und verzeiht nichts."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:quench_barrel",
+                      "text":  "Das $(l)Ausglühfass$(). Füll es mit Sand: Rechtsklick mit beliebigem Sand. Mit einer Schaufel leerst du es."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Erhitze das Teil bis ins $(6)Bernsteinfenster$() der $(l:immersivesmithing:heat/windows)Skala$(/l) und klick mit der Zange rechts auf das Fass: Das Teil steckt aufrecht im Sand. Das Fass fasst vier, eines pro Viertel.$(br2)Lass es liegen, bis es abgekühlt ist, etwa zwei Minuten. Nimmst du es zu früh heraus, ist das Ausglühen unterbrochen. Shift + Rechtsklick mit der Zange holt es heraus."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mit $(l)Handschuhen$() geht das Ausglühen doppelt so schnell: in einer Minute fertig.$(br2)Während das Teil im Sand steckt, nimm dir das nächste vor: Das Fass arbeitet von selbst, und die Esse hasst Stillstand. Eine gute Schmiede klingt so: Hammer, Zischen, wieder Hammer."
+                  }
+              ]
+}

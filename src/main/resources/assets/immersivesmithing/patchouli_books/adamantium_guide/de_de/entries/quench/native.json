@@ -1,0 +1,16 @@
+{
+    "name":  "Heimische Flüssigkeiten",
+    "icon":  "minecraft:magma_cream",
+    "category":  "immersivesmithing:quench",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Flüssigkeiten sind dieselben wie im Mithrilbuch: Rezepte, Eigenschaften, Sets und Paare stehen in seinen Kapiteln 5-7. Hier steht nur, was Adamantium ändert.$(br2)$(l)Heimische Flüssigkeiten von Adamantium$(): Feuersud und Tinte. Chorus-Aufguss und Klage des Nethers sind für Mithril und Adamantium heimisch."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Bei Werkzeugen und Waffen ändert das Metall die Stärke einer Flüssigkeit nicht: Nur der Härtegrad zählt. Die Zahlen des Mithrilbuchs gelten also auch für Adamantium. Eine Adamantiumspitzhacke härtet genau wie eine aus Mithril; sie hält nur länger.$(br2)Die Klage des Nethers nimmt wie zuvor nur Mithril und Adamantium an."
+                  }
+              ]
+}

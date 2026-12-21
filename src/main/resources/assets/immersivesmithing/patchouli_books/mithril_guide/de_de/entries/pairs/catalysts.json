@@ -1,0 +1,28 @@
+{
+    "name":  "Katalysatoren",
+    "icon":  "immersivesmithing:mithril_light_boots",
+    "category":  "immersivesmithing:pairs",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Gallert, Met, Schillernde Tinte und Spinnengift haben kein eigenes Set: keine Boni für 2 und 3 Teile, keine Fähigkeit. Das sind $(l)Katalysatoren$(): Sie entfalten sich nur in einem Paar mit einer Hauptflüssigkeit.$(br2)Und plötzlich erinnert sich die Rüstung, dass sie noch mehr kann."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Federnd$(): Gallert + Klage des Nethers. Weichere Stürze, weniger Rückstoß.$(br2)$(l)Abstoßung$(): Gallert + Dunkles Öl. Wer dich aus der Nähe trifft, wird zurückgestoßen.$(br2)$(l)Gummischritt$(): Gallert + Chorus-Aufguss. Perlen schaden nicht, und von hohen Stürzen federst du ab."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Honigtrunk$(): Met + Kaltes Wasser. Nahrung sättigt mehr.$(br2)$(l)Glühmet$(): Met + Feuersud. Iss und erhalte Feuerresistenz; du erfrierst nicht.$(br2)$(l)Heilhonig$(): Met + Klage des Nethers. Iss und regeneriere.$(br2)$(l)Halbschatten$(): Schillernde Tinte + Tinte. Kreaturen um dich leuchten."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Tiefenlaterne$(): Schillernde Tinte + Meeressole. Nachtsicht und leuchtende Kreaturen unter Wasser.$(br2)$(l)Polarlicht$(): Schillernde Tinte + Raureif. Im Dunkeln erhellt ein Blitz Feinde und verlangsamt sie.$(br2)$(l)Schwarze Witwe$(): Spinnengift + Tinte. Angriffe von hinten vergiften."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Giftiges Schmierfett$(): Spinnengift + Dunkles Öl. Wer dich aus der Nähe trifft, wird vergiftet.$(br2)$(l)Immunität$(): Spinnengift + Klage des Nethers. Gift wirkt nicht, Ausdörrung ist kürzer.$(br2)Zwei Katalysatoren zusammen ergeben kein Paar: Sie brauchen eine Hauptflüssigkeit, an die sie sich halten."
+                  }
+              ]
+}

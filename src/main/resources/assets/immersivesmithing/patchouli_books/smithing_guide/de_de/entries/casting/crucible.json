@@ -1,0 +1,25 @@
+{
+    "name":  "Tontiegel",
+    "icon":  "immersivesmithing:crucible",
+    "category":  "immersivesmithing:casting",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:raw_crucible",
+                      "text":  "Ein $(l)ungebrannter Tontiegel$() wird aus Ton geformt. Stell ihn auf die Kohlen der Esse und halt ihn in der Hitze: Er brennt und wird ein richtiger Tiegel."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Rechtsklick auf den Tiegel, um an ihn heranzutreten und ihn mit Pulvern zu füllen, aus deiner Tasche oder aus Gläsern in der Nähe.$(br2)$(l)Eisenerzstaub und Kohlenstaub$(), je einer, ergeben zwei Eisenbarren. Zwei Barren aus einem Erz: Dafür das ganze Theater mit dem Mörser."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Der Tiegel schmilzt auch fertige $(l)Barren$() um, bis zu zwei auf einmal, und $(l)Schrott$(): Zwei Stück ergeben einen Barren, eines einen halben. So kommt sogar das, was im Bottich gerissen ist, wieder zum Einsatz.$(br2)Den Tiegel fasst man mit der Zange. Shift + Rechtsklick mit leerer Hand hebt einen abgekühlten Tiegel samt Inhalt auf."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Stell den gefüllten Tiegel mit der Zange auf die Esse und pump den Blasebalg bis zur Weißglut: Eisen schmilzt erst an der äußersten Grenze der Esse. Ohne Blasebalg wartest du ewig auf eine Schmelze.$(br2)Die Schmelze bleibt flüssig, solange der Tiegel heiß ist. Erstarrt? Kein Problem: Erhitze ihn wieder, und das Metall fließt erneut."
+                  }
+              ]
+}

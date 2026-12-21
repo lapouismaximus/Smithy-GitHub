@@ -1,0 +1,17 @@
+{
+    "name":  "Schrott und Staub",
+    "icon":  "immersivesmithing:adamantium_scrap",
+    "category":  "immersivesmithing:alloy",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:adamantium_scrap",
+                      "text":  "Ein ruiniertes Teil wird zu $(l)Adamantiumschrott$(), einem halben Barren. Polieren hinterlässt $(l)Adamantiumstaub$(), einen Viertelbarren. Wirf nichts weg."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Schrott, Staub und fertige Barren werden in einem Quarztiegel umgeschmolzen, bis zu zwei Barren Metall auf einmal, im Rennofen bis zu acht. Die Hitze ist dieselbe wie für die Legierung, also hilft die Esse auch hier nicht.$(br2)Misch keine Metalle: Adamantium und Mithril vertragen sich nicht in einem Tiegel."
+                  }
+              ]
+}

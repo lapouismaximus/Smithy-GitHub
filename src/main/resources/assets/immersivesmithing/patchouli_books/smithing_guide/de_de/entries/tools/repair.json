@@ -1,0 +1,21 @@
+{
+    "name":  "Reparaturset",
+    "icon":  "immersivesmithing:iron_repair_kit",
+    "category":  "immersivesmithing:tools",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:iron_repair_kit",
+                      "text":  "Ein $(l)Reparaturset$() repariert abgenutzte Werkzeuge, Waffen und Rüstung aus seinem eigenen Metall. Ein Eisenset nur Eisensachen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Es gibt zwei Arten zu reparieren. Am Tisch: Leg den abgenutzten Gegenstand auf einen leeren Tisch und zieh das Set darauf.$(br2)Oder direkt in den Händen: das Set in der einen Hand, der Gegenstand in der anderen, und fünf Sekunden Rechtsklick halten. Praktisch in der Mine, wenn der Tisch weit weg ist und die Spitzhacke schon ächzt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Jede Reparatur stellt ein gutes Stück Haltbarkeit wieder her. Ist der Gegenstand wie neu, sagt dir das Set Bescheid.$(br2)Nur auf dem Montagetisch montierte Gegenstände lassen sich reparieren, und ein unbeschädigtes rührt das Set nicht an. Ein Set hält mehrere Reparaturen, dann ist der Beutel leer und weg."
+                  }
+              ]
+}

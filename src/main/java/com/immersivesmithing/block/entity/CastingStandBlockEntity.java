@@ -81,7 +81,10 @@ public class CastingStandBlockEntity extends BlockEntity {
 
     public ItemStack take() {
         ItemStack out = crucible;
-        if (!out.isEmpty()) Crucible.with(out, getData());
+        if (!out.isEmpty()) {
+            if (level != null) Crucible.with(out, getData(), level);
+            else Crucible.with(out, getData());
+        }
         crucible = ItemStack.EMPTY;
         changed();
         return out;
@@ -112,7 +115,7 @@ public class CastingStandBlockEntity extends BlockEntity {
         float temp = getTemperature();
         pourAlloy = getData().alloy();
         pourCost = getCasting().halves;
-        Crucible.with(crucible, Crucible.pour(getData(), pourCost));
+        Crucible.with(crucible, Crucible.pour(getData(), pourCost), level);
         pourStart = now;
         hasMetal = true;
         fillStart = now + TILT_TICKS;

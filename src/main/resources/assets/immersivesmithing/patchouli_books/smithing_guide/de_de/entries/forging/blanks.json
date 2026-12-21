@@ -1,0 +1,31 @@
+{
+    "name":  "Rohlinge",
+    "icon":  "immersivesmithing:iron_blank",
+    "category":  "immersivesmithing:forging",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Ein Barren kommt nie unter den Hammer: Er ist zu klein und zu stur. Er wird eingeschmolzen und zu einem $(l)Rohling$() gegossen, einem Stab, den man gut mit der Zange greifen kann.$(br2)Rohlinge gibt es in drei Größen, und jede hat ihren Zweck. Nimm den falschen, und die gewünschte Form ist nicht dabei."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:iron_blank",
+                      "text":  "Ein $(l)Rohling$() ist ein Barren. Daraus schmiedet man Werkzeugköpfe, eine Klinge, eine Parierstange und Kettengeflecht."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:small_iron_blank",
+                      "text":  "Ein $(l)kleiner Rohling$() ist ein halber Barren. Daraus schmiedet man einen Schwertknauf und einen Stielkeil. Kleinkram, aber ohne ihn kein Schwert und keine Spitzhacke."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:large_iron_blank",
+                      "text":  "Ein $(l)großer Rohling$() sind zwei Barren. Daraus schmiedet man eine Rüstungsplatte. Schwer, aber der Harnisch daraus ist solide."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Rohlinge werden nur gegossen: Geschmolzenes Metall aus einem Tiegel wird in eine Sandform gegossen. Wie das geht, steht im Kapitel über das Schmelzen.$(br2)Behandle einen Rohling wie jedes Metall: Erhitze ihn in der Esse, lies seine Hitze an der $(l:immersivesmithing:heat/scale)Skala$(/l) ab und nimm ihn heiß nur mit der Zange. Ein kalter Rohling ist bloß ein sehr teurer Ziegel."
+                  }
+              ]
+}

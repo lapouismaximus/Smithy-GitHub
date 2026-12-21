@@ -1,0 +1,20 @@
+{
+    "name":  "Ofenhitze",
+    "icon":  "immersivesmithing:blaze_coal",
+    "category":  "immersivesmithing:furnace",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Hitze des Ofens hängt von Brennstoff und Blasebalg ab:$(br2)$(l)Kohle$(): weniger, als Eisen braucht;$(br)$(l)Kohle und Blasebalg$(): genug für Eisen und Mithril;$(br)$(l)Lohenkohle$(): Mithril schmilzt auch ohne Blasebalg;$(br)$(l)Lohenkohle und Blasebalg$(): genug sogar für Adamantium."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die weiße Marke auf der Tiegelskala zeigt, wie weit der Ofen gerade kommt.$(br2)Ein Tontiegel hält Mithrilhitze nicht aus. Treib den Ofen an seine Grenze, und er springt samt Inhalt. Halt die Hitze für Eisen niedriger und nimm für Mithril einen Quarztiegel."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Lohenkohle$() wird im Tiegel gebacken: zwei Kohlenstaub und zwei Lohenpulver ergeben zwei Stück. Gewöhnliche Kohle reicht, sogar auf der Esse, und unter Blasebalg backt sie um ein Vielfaches schneller.$(br2)Lohenkohle befeuert Esse und Ofen. Sie brennt heißer als alles, was du je probiert hast, scharfe Soße eingeschlossen."
+                  }
+              ]
+}

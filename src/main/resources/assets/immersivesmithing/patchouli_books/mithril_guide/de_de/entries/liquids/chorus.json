@@ -1,0 +1,25 @@
+{
+    "name":  "Chorus-Aufguss",
+    "icon":  "minecraft:chorus_fruit",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  11,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:chorus_fruit",
+                      "text":  "Der $(l)Chorus-Aufguss$() ist Chorusfrucht in einem Wasserbottich. Heimische Flüssigkeit von Mithril und Adamantium.$(br2)$(l)Resonanz$(): Polsterung aus Phantomhaut."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schwert$(): durchdringt 25% der Rüstung des Ziels. Mit einer Böenrute doppelt so viel, bis zu 60%.$(br)$(l)Spitzhacke, Schaufel, Hacke$(): Beute und Erfahrung landen direkt im Inventar.$(br)$(l)Axt$(): durchdringt 25% der Rüstung, und gefällte Blöcke landen direkt im Inventar."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Rüstung$():$(br)2 - Einer aus dem End: Endermen ignorieren deinen Blick, Perlen schaden nicht, Chorusfrucht lädt 25% schneller.$(br)3 - Schritt nach hinten: getroffen oder beschossen, erscheinst du hinter dem Angreifer, einmal pro 12 s.$(br)4 - [V] Sprung: Teleport dorthin, wohin du schaust, bis zu 8 Blöcke. Abklingzeit 30 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Paare$():$(br)+ Tinte - Schattenschritt.$(br)+ Raureif - Nordwind.$(br)+ Gallert - Gummischritt.$(br)+ Klage des Nethers - Kehrseite: Ein tödlicher Schlag teleportiert dich 8 Blöcke weit, statt dich zu töten, einmal pro 15 min."
+                  }
+              ]
+}

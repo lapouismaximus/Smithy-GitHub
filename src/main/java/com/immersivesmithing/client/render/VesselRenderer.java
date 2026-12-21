@@ -35,13 +35,22 @@ public class VesselRenderer<T extends MetalVesselBlockEntity> implements BlockEn
         Level level = vessel.getLevel();
         ItemStack item = vessel.getItem();
         if (level != null && vessel instanceof QuenchTubBlockEntity tub) renderLiquid(tub, partialTick, poseStack, buffer, light);
+        if (level != null && vessel instanceof com.immersivesmithing.block.entity.SandBarrelBlockEntity barrel) {
+            // песок и детали в бочке затеняются, как блоки: у стенок бочки и в глубине — темнее, у стен вокруг — тень
+            var state = barrel.getBlockState();
+            if (state.hasProperty(SandBarrelBlock.SAND) && state.getValue(SandBarrelBlock.SAND)) {
+                float[] ao = com.immersivesmithing.client.WorldShade.topCorners(level, barrel.getBlockPos().above());
+                com.immersivesmithing.client.WorldShade.Field field = (x, y, z) -> barrelShade(ao, x, y, z);
+                renderSand(state, poseStack, com.immersivesmithing.client.WorldShade.wrap(buffer, barrel.getBlockPos(), field, 0), light);
+                if (!item.isEmpty()) {
+                    renderBarrel(barrel, level, (int) barrel.getBlockPos().asLong(), poseStack, buffer, light, field);
+                }
+            }
+            return;
+        }
         if (level == null || item.isEmpty()) return;
         float temperature = vessel.temperatureAt(level.getGameTime());
         int seed = (int) vessel.getBlockPos().asLong();
-        if (vessel instanceof com.immersivesmithing.block.entity.SandBarrelBlockEntity barrel) {
-            renderBarrel(barrel, level, seed, poseStack, buffer, light);
-            return;
-        }
         poseStack.pushPose();
         if (vessel instanceof QuenchTubBlockEntity) {
             // плашмя, в масштабе наковальни; середина детали — в центре чана, её длинная ось — вдоль длинной стенки
@@ -140,8 +149,44 @@ public class VesselRenderer<T extends MetalVesselBlockEntity> implements BlockEn
      * детали — малая торчит почти целиком. Вся деталь (и над песком, и под ним) помещается в своей четверти, не задевая
      * стенок и соседей, и не уходит ниже дна; линия песка проходит посередине пикселя детали, а не по его грани.
      */
+    /**
+     * Затенение внутри бочки: ванильная тень от блоков вокруг (по верхней грани бочки), у стенок бочки — темнее
+     * (стенки заслоняют свет), и чем глубже под краем — тем темнее.
+     */
+    private static float barrelShade(float[] ao, float x, float y, float z) {
+        float edge = Math.min(Math.min(x, 1 - x), Math.min(z, 1 - z)) * 16 - 1; // пикселей до внутренней стенки
+        float wall = 1 - 0.3F * Math.max(0, 1 - Math.max(0, edge) / 4.0F);
+        float depth = 1 - 0.012F * Math.max(0, 16 - y * 16);
+        return com.immersivesmithing.client.WorldShade.bilinear(ao, x, z) * wall * depth;
+    }
+
+    /**
+     * Песок в бочке (раньше — грань модели блока): сеткой по пикселю, чтобы тень у стенок шла плавно. Текстура — песок
+     * своего вида; свет — как у блока.
+     */
+    private static void renderSand(net.minecraft.world.level.block.state.BlockState state, PoseStack poseStack,
+                                   MultiBufferSource buffer, int light) {
+        var kind = state.getValue(SandBarrelBlock.KIND);
+        TextureAtlasSprite sp = Minecraft.getInstance().getTextureAtlas(InventoryMenu.BLOCK_ATLAS)
+                .apply(net.minecraft.resources.ResourceLocation.withDefaultNamespace("block/" + kind.getSerializedName()));
+        com.mojang.blaze3d.vertex.VertexConsumer vc = buffer.getBuffer(net.minecraft.client.renderer.RenderType.cutout());
+        PoseStack.Pose pose = poseStack.last();
+        float y = (float) SandBarrelBlock.SAND_Y;
+        for (int px = 1; px < 15; px++) {
+            for (int pz = 1; pz < 15; pz++) {
+                float x0 = px / 16F, x1 = (px + 1) / 16F, z0 = pz / 16F, z1 = (pz + 1) / 16F;
+                float u0 = sp.getU(x0), u1 = sp.getU(x1), v0 = sp.getV(z0), v1 = sp.getV(z1);
+                vc.addVertex(pose, x0, y, z0).setColor(255, 255, 255, 255).setUv(u0, v0).setLight(light).setNormal(pose, 0, 1, 0);
+                vc.addVertex(pose, x0, y, z1).setColor(255, 255, 255, 255).setUv(u0, v1).setLight(light).setNormal(pose, 0, 1, 0);
+                vc.addVertex(pose, x1, y, z1).setColor(255, 255, 255, 255).setUv(u1, v1).setLight(light).setNormal(pose, 0, 1, 0);
+                vc.addVertex(pose, x1, y, z0).setColor(255, 255, 255, 255).setUv(u1, v0).setLight(light).setNormal(pose, 0, 1, 0);
+            }
+        }
+    }
+
     private static void renderBarrel(com.immersivesmithing.block.entity.SandBarrelBlockEntity barrel, Level level, int seed,
-                                     PoseStack poseStack, MultiBufferSource buffer, int light) {
+                                     PoseStack poseStack, MultiBufferSource world, int light,
+                                     com.immersivesmithing.client.WorldShade.Field field) {
         long now = level.getGameTime();
         float s = BARREL_SCALE;
         float px = 16 * s; // пикселей блока в единице модели предмета
@@ -195,7 +240,10 @@ public class VesselRenderer<T extends MetalVesselBlockEntity> implements BlockEn
             poseStack.scale(s * k, s * k, s * k);
             poseStack.translate(-(x0 + x1) / 2, -y0, 0);
             poseStack.mulPose(Axis.ZP.rotation((float) r));
-            MetalRenderer.renderPart(item, barrel.temperatureAt(i, now), Scale.level(item), poseStack, buffer, light, level, itemSeed);
+            float temp = barrel.temperatureAt(i, now);
+            MultiBufferSource buffer = com.immersivesmithing.client.WorldShade.wrap(world, barrel.getBlockPos(), field,
+                    com.immersivesmithing.client.HeatVisuals.glow(temp));
+            MetalRenderer.renderPart(item, temp, Scale.level(item), poseStack, buffer, light, level, itemSeed);
             poseStack.popPose();
         }
     }

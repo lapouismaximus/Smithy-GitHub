@@ -1,0 +1,21 @@
+{
+    "name":  "Adamantiumrüstung",
+    "icon":  "immersivesmithing:adamantium_light_chestplate",
+    "category":  "immersivesmithing:items",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Rüstung entsteht genau wie aus Mithril: Polsterung, Platten, Montage. Platten werden aus einem großen Adamantiumrohling geschmiedet und mit Lohenpulver verschweißt.$(br2)Jede Adamantiumrüstung schlägt jede Mithrilrüstung: Sogar leichte schlägt schweres Mithril."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Was sie gut macht:$(br)sie steckt Treffer besser ein als alles im Spiel und mildert schwere Schläge;$(br)weniger Rückstoß, sogar bei der leichten;$(br)sie hält länger als Netherit;$(br)sie verbrennt nicht in Lava.$(br2)Der Preis ist das Gewicht. Mittlere und schwere bremsen deinen Schritt wie Eisen: Die Leichtigkeit des Mithrils ist nicht auf Adamantium übergegangen."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:adamantium_chainmail_sheet",
+                      "text":  "$(l)Adamantium-Kettengeflecht$() wird aus einem Adamantiumrohling geschmiedet und in Polsterung eingenäht: +1 Rüstung, +1 Härte, +5% Rückstoßresistenz. Es resoniert mit der Klage des Nethers."
+                  }
+              ]
+}

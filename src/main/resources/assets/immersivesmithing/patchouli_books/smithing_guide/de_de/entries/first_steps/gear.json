@@ -1,0 +1,22 @@
+{
+    "name":  "Schürze und Handschuhe",
+    "icon":  "immersivesmithing:smithing_apron",
+    "category":  "immersivesmithing:first_steps",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_apron",
+                      "text":  "Die $(l)Schürze$() ist der beste Freund des Schmieds. Mit ihr siehst du sofort, wie heiß das Metall ist, ob es dir die Hand verbrennt, wie viel Brennstoff übrig ist und ob die Arbeit erledigt ist."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:smithing_gloves",
+                      "text":  "Mit $(l)Handschuhen$() brennt Metall nicht in der Tasche, und solange es nicht glüht, kannst du es von Hand aufheben. Deine Finger werden es dir danken."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Hinweise der Schürze erscheinen, wenn du auf eine Esse, einen Amboss, einen Ofen oder einen Tiegel schaust.$(br2)Handschuhe beschleunigen auch das Ausglühen und verhindern, dass Regen heißes Metall in deiner Tasche abkühlt. Aber Metall in Schmiedehitze nimmt man nur mit der Zange, mit oder ohne Handschuhe: Handschuhe sind aus Leder, nicht aus Magie."
+                  }
+              ]
+}

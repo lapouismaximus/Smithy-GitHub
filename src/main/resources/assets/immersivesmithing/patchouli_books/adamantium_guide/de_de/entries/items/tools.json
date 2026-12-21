@@ -1,0 +1,21 @@
+{
+    "name":  "Werkzeuge und Waffen",
+    "icon":  "immersivesmithing:adamantium_pickaxe",
+    "category":  "immersivesmithing:items",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Adamantiumteile werden aus denselben Rohlingen geschmiedet und auf demselben Tisch montiert wie die aus Mithril. Derselbe Stiel, derselbe Keil, dieselbe Parierstange und derselbe Knauf.$(br2)Nur das Metall ändert sich, und hier ist es das beste."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Was Adamantium besser macht:$(br)es baut alles ab, was eine Netheritspitzhacke abbaut, und schneller;$(br)es hält spürbar länger als Netherit;$(br)es schneidet und hackt härter als alles, was du je in der Hand hattest;$(br)es verbrennt nicht in Lava, wie alles aus Adamantium, dieses Buch eingeschlossen.$(br2)Es lässt sich schlechter verzaubern als Mithril, etwa wie Netherit. Alles hat seinen Preis."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:adamantium_repair_kit",
+                      "text":  "Ein $(l)Adamantium-Reparaturset$() wird aus Leder und Adamantiumbarren gemacht. Es repariert Werkzeuge, Waffen und geschmiedete Rüstung aus Adamantium."
+                  }
+              ]
+}

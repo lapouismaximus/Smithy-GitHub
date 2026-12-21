@@ -1,0 +1,26 @@
+{
+    "name":  "Mithrilhitze",
+    "icon":  "immersivesmithing:mithril_blank",
+    "category":  "immersivesmithing:mithril",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mithril ist in allem heißer als Eisen. Schmieden, Ausglühen und Abschrecken sind alle Richtung Weißglut verschoben. Die Skala zeigt seine Fenster von selbst, sobald Mithril vor dir liegt."
+                  },
+                  {
+                      "type":  "immersivesmithing:heat_demo",
+                      "item":  "immersivesmithing:mithril_blank",
+                      "windows":  "true",
+                      "text":  "$(2)Schmieden$(), $(6)Ausglühen$() und $(9)Abschrecken$() von Mithril."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Das $(2)Schmieden$() beginnt bei Rotglut. Das Fenster ist bei Orange am breitesten, und dorthin kommt die Esse nur mit Blasebalg. Mithril lässt sich auch ohne Blasebalg schmieden, aber umständlich.$(br2)Gute Nachricht: Mithril verbrennt in der Esse nie. Dafür reicht die Hitze nicht."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(6)Ausglühen$() und $(9)Abschrecken$() geschehen bei Rotglut: Ausglühen etwas höher, Abschrecken etwas tiefer. Die Fenster sind genauso schmal wie beim Eisen.$(br2)Das Ausglühfass nimmt weiterhin jeden Sand. Handschuhe halten weiterhin nur, was nicht glüht, und Mithril glüht fast die ganze Zeit."
+                  }
+              ]
+}

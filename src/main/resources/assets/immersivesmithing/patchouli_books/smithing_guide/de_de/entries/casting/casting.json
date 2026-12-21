@@ -1,0 +1,31 @@
+{
+    "name":  "Gießen",
+    "icon":  "immersivesmithing:casting_stand",
+    "category":  "immersivesmithing:casting",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:casting_stand",
+                      "text":  "Der $(l)Gießständer$(): oben ein Rahmen für den Tiegel, hinten eine Sandform."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Füll die Form mit Sand: Rechtsklick mit beliebigem Sand. Dann drück einen $(l)Abdruck$() hinein: Rechtsklick mit einem Barren oder einer hölzernen Rohlingsform. Was du hineindrückst, wird gegossen.$(br2)Ein Besen wischt den Abdruck weg, eine Schaufel leert den Sand."
+                  },
+                  {
+                      "type":  "patchouli:stonecutting",
+                      "recipe":  "immersivesmithing:blank_form",
+                      "recipe2":  "immersivesmithing:large_blank_form",
+                      "text":  "Hölzerne $(l)Rohlingsformen$(), klein, normal und groß, werden am Steinschneider aus einem entrindeten Stamm geschnitten."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Stell mit der Zange einen Tiegel mit flüssigem Metall auf den Ständer und klick mit leerer Hand rechts: Das Metall fließt in die Form.$(br2)Ein Barren oder ein Rohling braucht einen Barren Metall, ein kleiner Rohling die Hälfte, ein großer zwei. Zu wenig Metall? Der Ständer gießt nicht: Ein großer Rohling braucht den ganzen Tiegel."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Sobald der Guss erstarrt ist, nimm ihn mit der Zange heraus, oder von Hand, wenn er abgekühlt ist.$(br2)Leg einen heißen Guss auf das Abkühlgestell und nimm dir den nächsten vor. Eine gute Gießerei läuft wie ein Uhrwerk, nur heißer."
+                  }
+              ]
+}

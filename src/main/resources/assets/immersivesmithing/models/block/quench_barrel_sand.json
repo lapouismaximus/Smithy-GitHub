@@ -58,11 +58,6 @@
         "west": { "texture": "#side", "uv": [1, 0, 15, 15] },
         "up":   { "texture": "#side", "uv": [1, 0, 15, 1], "rotation": 90, "cullface": "up" }
       }
-    },
-    {
-      "__comment": "песок",
-      "from": [1, 1, 1], "to": [15, 13, 15],
-      "faces": { "up": { "texture": "#sand", "uv": [1, 1, 15, 15] } }
     }
   ]
 }

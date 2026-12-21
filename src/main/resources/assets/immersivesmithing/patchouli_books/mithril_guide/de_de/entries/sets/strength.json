@@ -1,0 +1,20 @@
+{
+    "name":  "Setstärke",
+    "icon":  "immersivesmithing:mithril_heavy_chestplate",
+    "category":  "immersivesmithing:sets",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Zahlen in $(l:immersivesmithing:liquids/intro)Kapitel 5$(/l) gelten für Stärke ×1. Die Stärke eines Teils ist Metall × Rüstungsart.$(br2)Metall: Eisen ×0,5, Mithril ×1, Adamantium ×1,6.$(br)Art: leicht ×1, mittel ×1,25, schwer ×1,5.$(br2)Die Stärke hebt die Boni und verkürzt die Abklingzeit der Fähigkeit."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die $(l)heimische Flüssigkeit$() des Metalls: ×1,25. Für Mithril sind das Raureif und Meeressole, für Adamantium Feuersud und Tinte, für beide Chorus-Aufguss und Klage des Nethers. Eisen hat keine.$(br2)$(l)Resonanz der Polsterung$() mit der Härtung: ×1,2, und der eigene Bonus der Polsterung an diesem Teil verdoppelt sich."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Stärke eines Sets ist der Durchschnitt aller Teile dieser Flüssigkeit. Ein schwerer Adamantiumharnisch unter leichtem Eisen ändert nicht viel.$(br2)Über ×2 wächst die Stärke halb so schnell und stoppt bei ×2,6. Schweres Adamantium in seiner heimischen Flüssigkeit mit Resonanz käme auf ×3,6, aber die Natur weiß, wann Schluss ist."
+                  }
+              ]
+}

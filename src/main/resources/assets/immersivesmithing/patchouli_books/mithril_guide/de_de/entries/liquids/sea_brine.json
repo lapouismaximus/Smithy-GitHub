@@ -1,0 +1,25 @@
+{
+    "name":  "Meeressole",
+    "icon":  "minecraft:prismarine_crystals",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  5,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:prismarine_crystals",
+                      "text":  "Die $(l)Meeressole$() sind Prismarinkristalle in einem Wasserbottich. Heimische Flüssigkeit von Mithril.$(br2)$(l)Resonanz$(): Polsterung aus Mithrilkettengeflecht."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schwert$(): +2 Schaden gegen Wasserlebewesen.$(br)$(l)Spitzhacke$(): +50% Abbaugeschwindigkeit unter Wasser.$(br)$(l)Axt$(): +2 Schaden gegen Wasserlebewesen, hackt unter Wasser 50% schneller.$(br)$(l)Schaufel$(): gräbt unter Wasser 50% schneller.$(br)$(l)Hacke$(): Seetang, Meeresgurken und Korallen fallen in 50% der Fälle doppelt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Resonanz$() mit Prismarinscherbe oder Seetangumwicklung: alle Unterwassereigenschaften ×1,5.$(br2)$(l)Rüstung$():$(br)2 - Strömung: +15% Schwimmtempo.$(br)3 - Kiemen: +50% Luft unter Wasser.$(br)4 - [V] Vorstoß: ein Stoß über 6 Blöcke unter Wasser. Abklingzeit 15 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Paare$():$(br)+ Klage des Nethers - Meerestränen: heilt alle 3 s in Wasser und Regen, Rüstung repariert sich im Wasser.$(br)+ Raureif - Eismeer.$(br)+ Tinte - Tiefe: unter Wasser unsichtbar; bei Schaden blendet eine Tintenwolke den Angreifer für 3 s.$(br)+ Schillernde Tinte - Tiefenlaterne: Nachtsicht unter Wasser, Kreaturen im Umkreis von 12 Blöcken leuchten."
+                  }
+              ]
+}

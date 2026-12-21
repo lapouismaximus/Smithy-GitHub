@@ -1,0 +1,25 @@
+{
+    "name":  "Zunder, Borax und Lohenpulver",
+    "icon":  "immersivesmithing:wire_brush",
+    "category":  "immersivesmithing:forging",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "In der Esse setzt heißes Metall $(l)Zunder$() an, eine dunkle Kruste. Je heißer, desto schneller: Bei Weißglut wächst er vor deinen Augen. Solange die Kruste dran ist, kannst du nicht schmieden.$(br2)Zunder geht mit einer $(l)Drahtbürste$() ab: Rechtsklick auf das Metall auf dem Amboss. Ein paar Striche, und das Metall glänzt wie ein Diamant. Summen ist freiwillig."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Schläge schlagen Zunder in Schuppen ab, und er häuft sich auf dem Amboss. Ist der Amboss randvoll, stockt das Schmieden, bis du fegst: Rechtsklick mit einem $(l)Besen$() auf dem Amboss halten.$(br2)Bürsten und Fegen sind öde, aber auf eine Kruste zu hämmern ist noch öder. Die Rezepte für Bürste und Besen stehen unter $(l:immersivesmithing:first_steps/hand_tools)Handwerkzeug$(/l)."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:borax",
+                      "text":  "$(l)Borax$() verhindert, dass Zunder wächst. Streu es auf sauberes Metall auf dem Amboss, und eine Zeit lang bildet sich in der Esse keine Kruste. Das Metall muss mindestens dunkelrot glühen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Borax wird im Mörser aus Calcit und Knochenmehl zerstoßen und in einem $(l)Glas$() am Amboss aufbewahrt.$(br2)$(l)Lohenpulver$() ist stärker als Borax: Der Zunder muss nicht erst abgebürstet werden. Er brennt die Kruste weg, wärmt das Metall und schützt es vor neuem Zunder. Er lässt das Metall nicht verbrennen. Teurer, aber schneller."
+                  }
+              ]
+}

@@ -1,0 +1,25 @@
+{
+    "name":  "Kaltes Wasser",
+    "icon":  "minecraft:water_bucket",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:water_bucket",
+                      "text":  "$(l)Kaltes Wasser$() ist gewöhnliches Wasser im Bottich. So heißt es, wenn es um Rüstungssets geht.$(br2)$(l)Resonanz$(): Polsterung aus Stoff."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schwert, Spitzhacke, Axt, Schaufel$(): nur die Zähigkeit aus der Härtung.$(br)$(l)Hacke$(): Bestelltes Ackerland ist sofort feucht.$(br2)Wasser ist die bescheidenste Flüssigkeit der Schmiede. Dafür muss man es wenigstens nicht aus dem Nether holen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Rüstung$():$(br)2 - Frische: Hunger sinkt 15% langsamer.$(br)3 - Kühle Haut: Brennen erlischt nach 2 s.$(br)4 - [V] Eisige Dusche: löscht Feuer, entfernt schädliche Effekte, 4 s Regeneration. Abklingzeit 90 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Paare$():$(br)+ Dunkles Öl - Emulsion: schädliche Effekte 30% kürzer.$(br)+ Feuersud - Obsidian: Explosionsschaden -30%.$(br)+ Met - Honigtrunk: Nahrung gibt 30% mehr Sättigung."
+                  }
+              ]
+}

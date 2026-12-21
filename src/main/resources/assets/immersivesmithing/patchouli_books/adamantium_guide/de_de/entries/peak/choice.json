@@ -1,0 +1,16 @@
+{
+    "name":  "Set oder Paar",
+    "icon":  "immersivesmithing:adamantium_heavy_helmet",
+    "category":  "immersivesmithing:peak",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Adamantiumrüstung hat zwei Wege:$(br)vier Teile einer Flüssigkeit: beide Setboni und die Fähigkeit auf V;$(br)zwei Flüssigkeiten, je zwei Teile: beide 2-Teile-Boni und die Paareigenschaft.$(br2)Alles auf einmal geht nicht: Es sind vier Teile, nicht sechs. Wir haben nachgezählt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Stärke eines Paares ist der Durchschnitt aus vier Teilen. Sind beide Flüssigkeiten für Adamantium heimisch (Feuersud, Tinte, Chorus-Aufguss, Klage des Nethers), ist das Paar so stark wie ein Set.$(br2)Wähl also nach Geschmack, nicht nach Stärke."
+                  }
+              ]
+}

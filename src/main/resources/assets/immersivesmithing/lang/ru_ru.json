@@ -1,6 +1,6 @@
 {
   "guide.immersivesmithing.edition": "Первое издание",
-  "itemGroup.immersivesmithing": "Smithy",
+  "itemGroup.immersivesmithing": "Smithed & Smitten",
 
   "block.immersivesmithing.smithing_anvil": "Кузнечная наковальня",
   "block.immersivesmithing.smithing_forge": "Кузнечный горн",
@@ -805,7 +805,8 @@
   "ability.immersivesmithing.ghast_tear": "Слеза",
   "key.immersivesmithing.ability": "Способность брони",
   "key.immersivesmithing.hide_projection": "Скрыть проекцию постройки из книги",
-  "key.categories.immersivesmithing": "Smithy",
+  "pack.immersivesmithing.armor_16x": "Smithed & Smitten: броня 16x",
+  "key.categories.immersivesmithing": "Smithed & Smitten",
   "message.immersivesmithing.ability.none": "Способность даёт только набор из 4 деталей одной жидкости",
   "message.immersivesmithing.ability.passive": "Слеза Плача Незера срабатывает сама — вместо смерти",
   "message.immersivesmithing.ability.cooldown": "Способность перезаряжается",

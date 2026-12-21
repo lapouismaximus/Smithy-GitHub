@@ -173,6 +173,21 @@ public class CastingStandBlock extends BaseEntityBlock implements net.minecraft.
         return SHAPES.get(state.getValue(FACING));
     }
 
+    /** Расплав в тигле на подставке булькает: глухие хлопки пузырей и изредка — искорка с поверхности. */
+    @Override
+    public void animateTick(BlockState state, Level level, BlockPos pos, net.minecraft.util.RandomSource random) {
+        if (!(level.getBlockEntity(pos) instanceof CastingStandBlockEntity stand) || stand.getCrucible().isEmpty()) return;
+        if (!Crucible.isLiquid(stand.getData(), stand.getTemperature())) return;
+        if (random.nextInt(6) == 0) {
+            level.playLocalSound(pos.getX() + 0.5, pos.getY() + 0.6, pos.getZ() + 0.5, SoundEvents.LAVA_POP, SoundSource.BLOCKS,
+                    0.25F, 1.1F + random.nextFloat() * 0.4F, false);
+        }
+        if (random.nextInt(4) == 0) {
+            level.addParticle(com.immersivesmithing.registry.ModParticles.EMBER.get(), pos.getX() + 0.4 + random.nextDouble() * 0.2,
+                    pos.getY() + 0.75, pos.getZ() + 0.4 + random.nextDouble() * 0.2, 0, 0.03, 0);
+        }
+    }
+
     @Override
     protected RenderShape getRenderShape(BlockState state) {
         return RenderShape.MODEL;

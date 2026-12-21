@@ -1,0 +1,28 @@
+{
+    "name":  "Flüssigkeiten und ihre Stärke",
+    "icon":  "immersivesmithing:quench_tub",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Wasser und Öl machen ein Teil nur zäher. Andere Flüssigkeiten geben einem Gegenstand zusätzlich eine besondere Eigenschaft: Waffen beim Treffer, Werkzeuge beim Abbau, Rüstung Setboni.$(br2)Sie werden nicht aus einem Eimer gegossen, sondern direkt im Bottich gebraut. Die Schmiede wird zur Küche, nur dass die Suppe hier mit Schwertern gegessen wird."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Füll den Bottich mit Wasser und klick ihn mit dem richtigen Gegenstand rechts an: Das Wasser wird zu einer neuen Flüssigkeit. Ein voller Bottich reicht für zwei Härtungen. Ein leerer Eimer schöpft die Flüssigkeit ab, um sie in einen anderen Bottich zu gießen.$(br2)In diesen Flüssigkeiten reißen Teile genauso wie in Wasser."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Stärke hängt vom Härtegrad ab:$(br)Anfänger ×0,6;$(br)Einfach ×0,8;$(br)Verbessert ×1;$(br)Hervorragend ×1,2;$(br)Meister ×1,4;$(br)Großmeister ×1,8;$(br)Oberfläche ×0,4.$(br2)Alle Zahlen für Waffen und Werkzeuge hier gelten für eine verbesserte Härtung."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die volle Stärke kommt vom $(l)Arbeitsteil$(). Eine Parierstange, ein Knauf oder ein Keil gibt ein Viertel der Stärke seiner Flüssigkeit. Teile, die in derselben Flüssigkeit abgeschreckt sind, addieren sich.$(br2)Eine Axt schlägt und hackt zugleich, also bekommt sie die Eigenschaften von Schwert und Werkzeug."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Rüstung bekommt $(l)Setboni$() für 2, 3 und 4 Teile einer Flüssigkeit. Die Rüstungszahlen gelten für Stärke ×1, also leichte Mithrilrüstung. Wie die Stärke berechnet wird, steht im Kapitel $(l:immersivesmithing:sets/strength)„Rüstungssets“$(/l).$(br2)$(l)Resonanz$(): Ein Stiel oder eine Polsterung, die zur Flüssigkeit passt, macht sie stärker."
+                  }
+              ]
+}

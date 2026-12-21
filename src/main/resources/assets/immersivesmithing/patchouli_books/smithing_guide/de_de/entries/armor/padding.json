@@ -1,0 +1,45 @@
+{
+    "name":  "Polsterung",
+    "icon":  "immersivesmithing:leather_padding_chestplate",
+    "category":  "immersivesmithing:armor",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Geschmiedete Rüstung beginnt mit der $(l)Polsterung$(), dem, was unter das Metall kommt. Die Polsterung bestimmt, welches Teil du bekommst: Helm, Harnisch, Beinschutz oder Stiefel, und gibt der Rüstung einen eigenen Bonus.$(br2)Sie wird auf dem Montagetisch nach einem Papierschnitt genäht. Ein Schmied als Schneider klingt seltsam, funktioniert aber."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:padding_pattern_helmet",
+                      "text":  "Es gibt vier Schnitte: Helm, Harnisch, Beinschutz und Stiefel. Ein Schnitt verbraucht sich nie."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:padding_pattern_chestplate",
+                      "text":  "Leg den Schnitt auf den Tisch und das Material gestapelt daneben. Ein Helm braucht fünf, ein Harnisch acht."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:padding_pattern_leggings",
+                      "text":  "Beinschutz braucht sieben, Stiefel vier. Drück „Montieren“: Die Polsterung ist fertig, und der Schnitt bleibt auf dem Tisch."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:padding_pattern_boots",
+                      "text":  "Gewöhnliche Leder- oder Kettenrüstung desselben Teils taugt auch als Polsterung: Leder zählt als Leder, Kette als Eisenkettengeflecht."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Was die Polsterung je getragenem Teil gibt:$(br2)$(l)Leder$(): besseres Verzaubern;$(br)$(l)Kaninchenfell$(): schnellere Schritte, und Pulverschnee lässt dich nicht erfrieren;$(br)$(l)Faden$(): Sculk hört nicht jeden Schritt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Phantomhaut$(): Stürze schmerzen weniger;$(br)$(l)Gürteltier-Hornschild$(): Pfeile und Geschosse schmerzen weniger;$(br)$(l)Eisenkettengeflecht$(): etwas mehr Schutz.$(br2)Die Polsterung bleibt für immer in der Rüstung und geht in mittlere und schwere Rüstung über."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:iron_chainmail_sheet",
+                      "text":  "$(l)Kettengeflecht$() wird auf dem Amboss aus einem gewöhnlichen Rohling geschmiedet. Es wird nie poliert, ausgeglüht oder abgeschreckt: Es kommt direkt zum Einsatz."
+                  }
+              ]
+}

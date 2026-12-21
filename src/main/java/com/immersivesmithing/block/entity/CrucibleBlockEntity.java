@@ -80,6 +80,8 @@ public class CrucibleBlockEntity extends BlockEntity {
     }
 
     public void setData(Crucible.Data data) {
+        // жар — на «сейчас»: скорость остывания зависит от металла внутри и не должна лечь задним числом
+        if (heat != null && level != null) heat = new Heat(getTemperature(), level.getGameTime());
         this.data = data;
         changed();
     }

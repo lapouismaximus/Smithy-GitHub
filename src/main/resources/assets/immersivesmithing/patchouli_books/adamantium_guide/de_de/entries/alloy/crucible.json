@@ -1,0 +1,21 @@
+{
+    "name":  "Legierung im Tiegel",
+    "icon":  "immersivesmithing:quartz_crucible",
+    "category":  "immersivesmithing:alloy",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:adamantium_ingot",
+                      "text":  "In einen Quarztiegel: zwei Mithrilbarren, Diamantstaub und Prismarinstaub. Du bekommst zwei Adamantiumbarren. Mehr passt nicht hinein: Adamantium schätzt seinen persönlichen Freiraum."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Der Tooltip des Tiegels listet alles auf, was du brauchst:$(br)einen Tiegelofen;$(br)Hitze bis zur weißen Marke der Skala;$(br)Lohenkohle und vollen Blasebalg;$(br)einen Quarztiegel.$(br2)Fehlt auch nur eines, liegt die Beschickung einfach da und schaut dich vorwurfsvoll an."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Für die Legierung taugt die Esse nicht: So viel Hitze gibt sie nicht her. Ein Tontiegel auch nicht: Er springt lange bevor sich Adamantium zum Schmelzen herablässt.$(br2)Gieß die Schmelze schnell in eine Form. Mehr dazu in $(l:immersivesmithing:soul_sand/casting)Kapitel 3$(/l)."
+                  }
+              ]
+}

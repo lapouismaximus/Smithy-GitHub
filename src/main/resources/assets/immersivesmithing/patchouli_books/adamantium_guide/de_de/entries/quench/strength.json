@@ -1,0 +1,16 @@
+{
+    "name":  "Rüstungsstärke",
+    "icon":  "immersivesmithing:adamantium_heavy_chestplate",
+    "category":  "immersivesmithing:quench",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Bei Rüstung dagegen gibt Adamantium ×1,6, das Stärkste von allen. Teilstärke (leicht, mittel, schwer):$(br)andere Flüssigkeit: ×1,6, ×2, ×2,2;$(br)heimisch: ×2, ×2,25, ×2,5;$(br)heimisch mit Resonanz: ×2,2, ×2,5, ×2,6.$(br2)Über ×2,6 geht nichts."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Resonanz der Polsterung für die heimischen Flüssigkeiten:$(br)Feuersud: Eisenkettengeflecht;$(br)Tinte: Phantomhaut;$(br)Chorus-Aufguss: Phantomhaut;$(br)Klage des Nethers: Adamantiumkettengeflecht.$(br2)Ja, Eisenkettengeflecht unter Adamantium. Dem Feuersud ist das egal; er ist kein Snob."
+                  }
+              ]
+}

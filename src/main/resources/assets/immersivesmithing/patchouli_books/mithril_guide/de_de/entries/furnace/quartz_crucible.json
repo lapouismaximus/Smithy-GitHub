@@ -1,0 +1,25 @@
+{
+    "name":  "Quarztiegel",
+    "icon":  "immersivesmithing:quartz_crucible",
+    "category":  "immersivesmithing:furnace",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:raw_quartz_crucible",
+                      "text":  "Ein $(l)ungebrannter Quarztiegel$() wird aus Quarzton geformt, genau wie ein Tontiegel."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Gebrannt wird er nur im Tiegelofen: So heiß wird die Esse nicht. Du brauchst Kohle mit Blasebalg oder Lohenkohle. Halte die Hitze, bis der Tiegel gebrannt ist.$(br2)Ein Quarztiegel springt nie, wie heiß es auch wird. Teuer, aber für immer, wie Omas Porzellan."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mithril wird nur im Quarztiegel geschmolzen. Gib Mithrilerzstaub und Kohlenstaub zu gleichen Teilen hinein, bis zu zwei Paare. Mithrilbarren und Schrott zum Umschmelzen gehen auch.$(br2)Im Tontiegel schmilzt Mithril einfach nicht: Das Pulver bleibt Pulver."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Schmelze wird am Gießständer gegossen, genau wie Eisen. Der Abdruck ist derselbe: ein Barren oder eine hölzerne Rohlingsform.$(br2)Ein Mithrilguss kommt heißer heraus als ein eiserner, also nimm ihn mit der Zange."
+                  }
+              ]
+}

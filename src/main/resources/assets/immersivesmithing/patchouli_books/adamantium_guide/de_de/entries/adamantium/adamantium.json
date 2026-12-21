@@ -1,0 +1,20 @@
+{
+    "name":  "Adamantium",
+    "icon":  "immersivesmithing:adamantium_ingot",
+    "category":  "immersivesmithing:adamantium",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Wenn du dieses Buch hältst, hast du schon einen Adamantiumbarren. Das heißt, Eisen, Mithril, der Nether und ein Diamant im Mörser liegen hinter dir. Hut ab.$(br2)Adamantium wird genau wie Mithril geschmiedet, ausgeglüht und abgeschreckt. Dieses Buch handelt davon, worin es sich unterscheidet."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Was neu ist:$(br)Adamantium braucht die stärkste Hitze, also versuch es gar nicht erst ohne Lohenkohle;$(br)es wird nur in Seelensand gegossen und ausgeglüht;$(br)Adamantiumausrüstung ist zäher als Netherit und verbrennt nicht in Lava;$(br)seine heimischen Flüssigkeiten sind Feuersud und Tinte."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Wirf das Eisen- und das Mithrilbuch nicht weg: Alles darin gilt auch hier. Flüssigkeiten, Sets und Paare sind im Mithrilbuch ausführlich beschrieben; hier steht nur, was Adamantium ändert.$(br2)Dies ist das letzte Buch. Danach kommt kein Metall mehr, nur Meisterschaft."
+                  }
+              ]
+}

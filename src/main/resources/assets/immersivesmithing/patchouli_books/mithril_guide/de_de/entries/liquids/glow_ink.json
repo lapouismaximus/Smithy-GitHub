@@ -1,0 +1,29 @@
+{
+    "name":  "Schillernde Tinte",
+    "icon":  "minecraft:glow_ink_sac",
+    "category":  "immersivesmithing:liquids",
+    "sortnum":  9,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "minecraft:glow_ink_sac",
+                      "text":  "$(l)Schillernde Tinte$() ist ein Leuchttintenbeutel in einem Wasserbottich. Ein Katalysator: kein eigenes Rüstungsset.$(br2)$(l)Resonanz$(): Polsterung aus Stoff."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Schwert$(): Ein Treffer lässt das Ziel 5 s leuchten.$(br)$(l)Spitzhacke$(): Abgebautes Erz lässt dasselbe Erz im Umkreis von 16 Blöcken aufleuchten, sichtbar durch Stein.$(br)$(l)Schaufel$(): Ein Trampelpfad, den du anlegst, leuchtet und schimmert.$(br)$(l)Hacke$(): Geerntete Feldfrüchte lassen dieselben reifen Feldfrüchte im Umkreis von 16 Blöcken aufleuchten."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Axt$(): Ein Treffer lässt das Ziel 5 s leuchten.$(br2)$(l)Leuchtende Ader$(): Fäll einen Stamm, und der ganze Baum fällt samt Laub, bis zu 32 Stämme, mit Großmeisterhärtung bis zu 58. Jeder Stamm kostet einen Haltbarkeitspunkt. Schleich, um nur einen zu fällen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Sternenholz$(): Stämme fallen in 10% der Fälle doppelt und geben nachts Erfahrung.$(br2)Ein Holzfäller mit dieser Axt schafft die Arbeit eines ganzen Trupps. Denk nur daran, neue Bäume zu pflanzen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Resonanz mit Phantomhaut$(): Das Leuchten hält doppelt so lange und reicht doppelt so weit; die Axt verdoppelt Stämme und Nachterfahrung doppelt so oft.$(br2)$(l)Paare$():$(br)+ Tinte - Halbschatten.$(br)+ Meeressole - Tiefenlaterne.$(br)+ Raureif - Polarlicht."
+                  }
+              ]
+}

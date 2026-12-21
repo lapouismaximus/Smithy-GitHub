@@ -1,0 +1,24 @@
+{
+    "name":  "Härtegrade",
+    "icon":  "immersivesmithing:iron_pickaxe_head",
+    "category":  "immersivesmithing:temper",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Wie viel zäher der Gegenstand wird, hängt vom $(l)Härtegrad$() ab. Und der Grad folgt dem Ausglühen: Wie das Ausglühen, so die Härtung.$(br2)Darum strengt sich ein guter Schmied am Fass an, nicht am Bottich. Am Bottich ist es zu spät dafür."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Kein oder schlechtes Ausglühen: $(l)Anfänger$();$(br)mittelmäßig: $(l)einfach$();$(br)ordentlich: $(l)verbessert$();$(br)gut: $(l)hervorragend$();$(br)perfekt: $(l)Meister$().$(br2)Und nach perfektem Ausglühen gelingt die Härtung manchmal als $(l)Großmeister$(), das Beste, was es gibt. Das Glück ist mit den Vorbereiteten."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Das Abschrecken des Arbeitsteils, Kopf oder Klinge, gibt die meiste Haltbarkeit. Parierstange, Knauf und Keil geben je ein wenig, was trotzdem hilft.$(br2)Die Boni aller Teile eines Gegenstands addieren sich. Schreck alles ab, und deine Spitzhacke überlebt ein paar deiner Truhen."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Ein schlecht ausgeglühtes Teil kann $(4)reißen$(): Im Bottich bleibt Schrott, und von Knauf oder Keil nur ein Fetzen Eisen. An das Geräusch erinnern sich Schmiede lieber nicht.$(br2)Je schlechter das Ausglühen, desto höher die Chance. Teile mit gutem oder perfektem Ausglühen reißen nie."
+                  }
+              ]
+}

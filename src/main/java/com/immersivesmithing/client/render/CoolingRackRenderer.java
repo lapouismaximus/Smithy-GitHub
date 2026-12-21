@@ -21,11 +21,18 @@ public class CoolingRackRenderer implements BlockEntityRenderer<CoolingRackBlock
     public void render(CoolingRackBlockEntity rack, float partialTick, PoseStack pose, MultiBufferSource buffers,
                        int light, int overlay) {
         Minecraft mc = Minecraft.getInstance();
+        MultiBufferSource world = buffers;
+        // тень у стен и в углах — та же, что ванильная на верхней грани плиты под предметами
+        float[] ao = rack.getLevel() == null ? null
+                : com.immersivesmithing.client.WorldShade.topCorners(rack.getLevel(), rack.getBlockPos().above());
         pose.pushPose();
         pose.scale(1 / 16.0F, 1 / 16.0F, 1 / 16.0F);
         for (int i = 0; i < CoolingRackBlockEntity.SLOTS; i++) {
             var metal = rack.get(i);
             if (metal.isEmpty()) continue;
+            buffers = ao == null ? world : com.immersivesmithing.client.WorldShade.wrap(world, rack.getBlockPos(),
+                    (x, y, z) -> com.immersivesmithing.client.WorldShade.bilinear(ao, x, z),
+                    com.immersivesmithing.client.HeatVisuals.glow(rack.temperature(i)));
             boolean blade = CoolingRackBlockEntity.isLong(metal);
             // центр места: своя четверть; клинок — середина своей половины
             float cxPx = CoolingRackBlock.SLOT_X[i % 2];

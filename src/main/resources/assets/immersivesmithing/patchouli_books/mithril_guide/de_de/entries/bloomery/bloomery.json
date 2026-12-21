@@ -1,0 +1,82 @@
+{
+    "name":  "Rennofen",
+    "icon":  "immersivesmithing:firebrick_masonry",
+    "category":  "immersivesmithing:bloomery",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Der $(l)Rennofen$() ist ein großer Ofen für große Schmelzen. Seine Rezepte sind dieselben wie im Tiegel, aber er fasst ein Vielfaches an Beschickung: einen ganzen Haufen Erz und Kohle auf einmal.$(br2)Der Bau dauert, aber dann läuft deine Schmiede wie eine kleine Fabrik. Ohne Gewerkschaft."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:firebrick_masonry",
+                      "text":  "$(l)Schamottmauerwerk$() sind vier Schamottsteine. Daraus wird der Schacht gebaut."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:firebrick_wall",
+                      "text":  "Eine $(l)Schamottmauer$() kann an den Ecken des Schachts statt des Mauerwerks stehen, je nachdem, was dir besser gefällt."
+                  },
+                  {
+                      "type":  "patchouli:multiblock",
+                      "name":  "Rennofen",
+                      "text":  "Ein Sockel aus glattem Stein, ein vierstufiger Schacht aus Schamottmauerwerk, oben ein Ring aus Stufen. Innen hohl.",
+                      "enable_visualize":  true,
+                      "multiblock":  {
+                                         "pattern":  [
+                                                         [
+                                                             "   ",
+                                                             "   ",
+                                                             "   "
+                                                         ],
+                                                         [
+                                                             "SSS",
+                                                             "S0S",
+                                                             "SSS"
+                                                         ],
+                                                         [
+                                                             "WMW",
+                                                             "M M",
+                                                             "WMW"
+                                                         ],
+                                                         [
+                                                             "WMW",
+                                                             "M M",
+                                                             "WMW"
+                                                         ],
+                                                         [
+                                                             "WMW",
+                                                             "M M",
+                                                             "WMW"
+                                                         ],
+                                                         [
+                                                             "WMW",
+                                                             "M M",
+                                                             "WMW"
+                                                         ],
+                                                         [
+                                                             "BBB",
+                                                             "BBB",
+                                                             "BBB"
+                                                         ],
+                                                         [
+                                                             "   ",
+                                                             "   ",
+                                                             "   "
+                                                         ]
+                                                     ],
+                                         "mapping":  {
+                                                         "S":  "minecraft:smooth_stone_slab[type=bottom]",
+                                                         "M":  "immersivesmithing:firebrick_masonry",
+                                                         "W":  "immersivesmithing:firebrick_wall",
+                                                         "B":  "minecraft:smooth_stone"
+                                                     }
+                                     }
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Ist er gebaut, schlag mit dem Hammer auf einen seiner Blöcke. In der dir zugewandten Wand erscheint ein $(l)Abstich$() mit eisernem Ausguss.$(br2)Der Blasebalg kommt an den Sockel aus glattem Stein, an jede Seite außer der Vorderseite. Er schlägt sich seine eigene Düse."
+                  }
+              ]
+}

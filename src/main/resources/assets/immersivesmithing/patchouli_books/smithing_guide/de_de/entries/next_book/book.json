@@ -1,0 +1,21 @@
+{
+    "name":  "Schmiedenotizen: Mithril",
+    "icon":  "immersivesmithing:mithril_guide",
+    "category":  "immersivesmithing:next_book",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Füll den Quarztiegel mit Mithrilerzstaub und Kohlenstaub, stell ihn in den Ofen und pump den Blasebalg. Wird das Pulver zur Schmelze, bring den Tiegel zum $(l:immersivesmithing:casting/casting)Gießständer$(/l).$(br2)Drück einen Barren als Abdruck in den Sand und gieß einen $(l)Mithrilbarren$()."
+                  },
+                  {
+                      "type":  "patchouli:crafting",
+                      "recipe":  "immersivesmithing:mithril_guide",
+                      "text":  "Ein Mithrilbarren und ein Buch, und du hältst die $(l)Schmiedenotizen: Mithril$() in Händen. Jetzt besitzt du ein Buch, das schwerer ist als die meisten."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Das Eisenbuch veraltet nie: Alles darin gilt auch für Mithril. Das neue ergänzt, was hier fehlt: Mithrilhitze, besondere Abschreckflüssigkeiten und Rüstungssets.$(br2)Und ganz am Ende den Weg zum dritten Buch. Aber das ist eine andere Geschichte."
+                  }
+              ]
+}

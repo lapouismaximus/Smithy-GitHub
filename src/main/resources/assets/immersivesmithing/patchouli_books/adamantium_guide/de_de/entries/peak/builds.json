@@ -1,0 +1,20 @@
+{
+    "name":  "Builds für Mutige",
+    "icon":  "immersivesmithing:adamantium_heavy_chestplate",
+    "category":  "immersivesmithing:peak",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Herr des Nethers$(): vier schwere Teile in Feuersud auf Eisenkettengeflecht. Feuer schmerzt fast dreimal weniger, Angreifer brennen, und du gehst über Lava.$(br2)$(l)Phönix$(): Feuersud und Klage des Nethers, beide heimisch. Ein Totem löst aus, und ringsum fliegt alles in Flammen auseinander."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Geist$(): vier Teile in Tinte auf Phantomhaut. Unsichtbarkeit auf V, und Treffer gegen die, die dich nicht sehen, sitzen spürbar härter.$(br2)$(l)Kehrseite$(): Chorus-Aufguss und Klage des Nethers, beide heimisch. Ab und zu schiebt dich ein tödlicher Schlag einfach beiseite. Der Tod verfehlt."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Stille$() und $(l)Schwarze Witwe$(): Tinte mit Dunklem Öl oder mit Spinnengift. Für alle, die von hinten zuschlagen und sich nie entschuldigen.$(br2)$(l)Schattenschritt$(): Tinte und Chorus-Aufguss, beide heimisch. Wirf eine Perle und verschwinde."
+                  }
+              ]
+}

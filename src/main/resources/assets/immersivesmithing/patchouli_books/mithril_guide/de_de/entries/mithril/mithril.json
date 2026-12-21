@@ -1,0 +1,20 @@
+{
+    "name":  "Mithril",
+    "icon":  "immersivesmithing:mithril_ingot",
+    "category":  "immersivesmithing:mithril",
+    "sortnum":  0,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Wenn du dieses Buch hältst, hast du schon einen Mithrilbarren. Glückwunsch: Das Schwerste liegt hinter dir. Na ja, fast.$(br2)Mithril wird genau wie Eisen geschmiedet, ausgeglüht, poliert und abgeschreckt. Dieses Buch handelt davon, worin es sich unterscheidet, und von dem, was Eisen nicht kann."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Was neu ist:$(br)Mithril braucht mehr Hitze, also einen Blasebalg;$(br)es wird im Tiegelofen und im Rennofen geschmolzen, in einem Quarztiegel;$(br)Werkzeuge, Waffen und Rüstung aus Mithril sind zäher als eiserne;$(br)besondere Abschreckflüssigkeiten geben Gegenständen Eigenschaften, und Rüstungssets."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Am Ende des Buches beginnt der Weg zum $(l)Adamantium$(). Es ist das sturste Metall, das Schmiede kennen, und das dritte Buch handelt davon.$(br2)Wirf das Eisenbuch nicht weg: Alles darin gilt auch hier. Wir wiederholen uns nicht, außer für einen Witz."
+                  }
+              ]
+}

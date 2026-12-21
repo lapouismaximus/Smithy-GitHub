@@ -1,0 +1,20 @@
+{
+    "name":  "Wie das aussieht",
+    "icon":  "minecraft:ink_sac",
+    "category":  "immersivesmithing:quench",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Schweres Adamantium in einer heimischen Flüssigkeit, Stärke ×2,5.$(br2)$(l)Feuersud$(): Feuer und Lava schmerzen 63% weniger, Angreifer brennen 7,5 s. Lavagang 15 s, Abklingzeit 36 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Tinte$(): Im Dunkeln wirst du erst 63% näher bemerkt, Treffer gegen die, die nicht auf dich schauen, +63%. Unsichtbarkeit 12,5 s, Abklingzeit 30 s.$(br2)$(l)Chorus-Aufguss$(): Chorusfrucht 63% schneller, Schritt nach hinten alle 4,8 s. Sprung 20 Blöcke, Abklingzeit 12 s."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Klage des Nethers$(): Bei wenig Gesundheit 1 ❤ alle 1,6 s, +5 ❤ Gesundheit. Die Träne rettet dich mit 10 ❤ und lädt 8 Minuten auf.$(br2)Vergleich das mit den Zahlen im Mithrilbuch und lächle."
+                  }
+              ]
+}

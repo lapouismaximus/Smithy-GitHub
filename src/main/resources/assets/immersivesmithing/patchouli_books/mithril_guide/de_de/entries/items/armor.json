@@ -1,0 +1,21 @@
+{
+    "name":  "Mithrilrüstung",
+    "icon":  "immersivesmithing:mithril_light_chestplate",
+    "category":  "immersivesmithing:items",
+    "sortnum":  1,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Mithrilrüstung entsteht genau wie eiserne: Polsterung, Platten, Montage. Platten werden aus einem großen Mithrilrohling geschmiedet, mit Borax und Amethyst verschweißt und bearbeitet.$(br2)Alles wie beim Eisen, nur das Metall ist edler."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Was Mithrilrüstung dem Eisen voraushat:$(br)sie steckt Treffer besser ein und mildert schwere Schläge;$(br)sie hält spürbar länger;$(br)sie lässt sich viel besser verzaubern;$(br)mittlere und schwere bremsen deinen Schritt nur halb so stark wie Eisen. Leichtes Metall, leichter Schritt."
+                  },
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:mithril_chainmail_sheet",
+                      "text":  "$(l)Mithril-Kettengeflecht$() wird aus einem Mithrilrohling geschmiedet. Es wird in Polsterung eingenäht, und Rüstung damit hält länger. Mit welcher Flüssigkeit es sich verträgt, steht im Kapitel über Sets."
+                  }
+              ]
+}

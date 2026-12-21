@@ -1,0 +1,24 @@
+{
+    "name":  "Erhitzen und Abkühlen",
+    "icon":  "minecraft:campfire",
+    "category":  "immersivesmithing:heat",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Die Esse bringt Metall schnell an ihre $(l)Grenze$() und hält es dort. Der weiße Strich zeigt die Grenze: Heißer wird das Metall nicht, wie lange du auch wartest.$(br2)Ohne Blasebalg liegt die Grenze bei Orangeglut, genau richtig zum Schmieden. Der $(l:immersivesmithing:forge/fuel)Blasebalg$(/l) hebt sie bis Weiß und heizt schneller."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Nimm Metall aus der Esse, und es kühlt ab. An der Luft fällt Eisen schnell von Weiß- auf Rotglut: Das ist deine Schmiedezeit.$(br2)Auf dem Amboss kühlt Metall etwas langsamer ab, in einer erloschenen Esse noch langsamer und im Regen am schnellsten. Ein Tiegel hält die Hitze länger als Metall."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Warte nicht, bis der Rohling ganz verblasst: Solange er noch rot ist, schick ihn zurück in die Esse. Von Rot erreicht er die Schmiedehitze schneller als von kalt.$(br2)Bloße Hände nehmen nur kaltes Metall; mit $(l)Handschuhen$() auch heißes, solange es nicht glüht. Alles Glühende nur mit der $(l)Zange$()."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Alles in diesem Buch handelt von $(l)Eisen$(). Mithril und Adamantium haben eigene Fenster, und die Skala zeigt immer die Fenster des Metalls vor dir.$(br2)Doch das ist noch weit weg. Lern erst, Eisen nicht zu verbrennen: Es verzeiht mehr, als du denkst, und weniger, als dir lieb ist."
+                  }
+              ]
+}

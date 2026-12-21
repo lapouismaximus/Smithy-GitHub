@@ -333,12 +333,17 @@ public class SmithingForgeBlock extends BaseEntityBlock implements net.minecraft
         double x = pos.getX() + 0.2 + random.nextDouble() * 0.6;
         double y = pos.getY() + 11.5 / 16.0;
         double z = pos.getZ() + 0.2 + random.nextDouble() * 0.6;
-        level.addParticle(ParticleTypes.FLAME, x, y, z, 0, 0.01, 0);
+        // искорки жара взлетают над углями; с мехами — чаще и выше
+        float air = level.getBlockEntity(pos) instanceof SmithingForgeBlockEntity forge ? forge.getAir() : 0;
+        float embers = 0.45F + air * 1.2F;
+        for (int i = (int) embers + (random.nextFloat() < embers % 1 ? 1 : 0); i > 0; i--) {
+            level.addParticle(com.immersivesmithing.registry.ModParticles.EMBER.get(),
+                    pos.getX() + 0.2 + random.nextDouble() * 0.6, y + 0.02, pos.getZ() + 0.2 + random.nextDouble() * 0.6,
+                    (random.nextDouble() - 0.5) * 0.02, 0.03 + random.nextDouble() * 0.04 + air * 0.04,
+                    (random.nextDouble() - 0.5) * 0.02);
+        }
         if (random.nextInt(3) == 0) {
             level.addParticle(ParticleTypes.SMOKE, x, y + 0.2, z, 0, 0.03, 0);
-        }
-        if (random.nextInt(8) == 0) {
-            level.addParticle(ParticleTypes.LAVA, x, y, z, 0, 0, 0);
         }
         // тлеющие угли: мелкие огоньки и искорки из кучи
         if (random.nextInt(2) == 0) {

@@ -1,0 +1,25 @@
+{
+    "name":  "Rüstung montieren",
+    "icon":  "immersivesmithing:iron_light_chestplate",
+    "category":  "immersivesmithing:armor",
+    "sortnum":  2,
+    "pages":  [
+                  {
+                      "type":  "patchouli:spotlight",
+                      "item":  "immersivesmithing:iron_light_chestplate",
+                      "text":  "Rüstung wird auf dem Montagetisch in Schichten montiert: die Basis in der Mitte, je eine Platte an jeder Seite."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "$(l)Leicht$(): Polsterung und zwei Platten;$(br)$(l)mittel$(): leichte Rüstung und zwei verstärkte;$(br)$(l)schwer$(): mittlere und zwei Verbundplatten.$(br2)Schwere Eisenrüstung steckt Treffer so gut ein wie Diamant. Behalte die Diamanten für Ringe."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Je schwerer die Rüstung, desto langsamer dein Schritt: leichte bremst nicht, mittlere ein wenig, schwere spürbar.$(br2)Trägst du schwere Rüstung lange genug, gewöhnst du dich daran; dein Schritt wird flotter. Legst du sie lange ab, schwindet die Gewohnheit. Wie Frühsport."
+                  },
+                  {
+                      "type":  "patchouli:text",
+                      "text":  "Raue Platten in der Rüstung kosten Schutz und bremsen deinen Schritt: Polier sie vor der Montage.$(br2)Die Abnutzung der alten Rüstung geht auf die neue über. Montierte Rüstung lässt sich zerlegen: Leg sie auf einen leeren Tisch und drück „Zerlegen“; Basis und Platten kommen zurück."
+                  }
+              ]
+}
